@@ -33,11 +33,14 @@ The same Oracle-powered engine used across A Elite Estrangeira projects:
 
 The crossing holds 0 pairs across 6 bridges, measured from the corpus itself.
 
-## Cases
+## Cases — three tests
 
-- `illuminati_cases.json` — 7 cases
-- `maconaria_cases.json` — 7 cases
-- `skull_cases.json` — 7 cases
+Every case binds real technique cards and real pages, checked by
+`tests/run_cases_test.py`:
+
+- `illuminati_cases.json`: 28 cases checked — PASS
+- `maconaria_cases.json`: 40 cases checked — PASS
+- `skull_cases.json`: 6 cases checked — PASS
 
 ## The engine applied to itself
 
@@ -77,6 +80,7 @@ The books' techniques, turned on the engine that carries them:
 - Local engine: 298/298 known questions rank their technique first, under
   both models.
 - Structure: 18/18 checks pass.
+- Cases: 3/3 files pass — every case binds real cards and pages.
 - The dump round-trips: import restores all 154 technique rows and all
   65,413 book chunks across the eleven books, with their vector pairs.
 

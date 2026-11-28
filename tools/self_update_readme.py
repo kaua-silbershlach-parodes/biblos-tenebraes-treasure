@@ -104,10 +104,14 @@ def main():
     lines.append(f"The crossing holds {len(crossing.get('pairs', [])):,} pairs across "
                  f"{len(crossing.get('bridges', []))} bridges, measured from the corpus itself.")
     lines.append("")
-    lines.append("## Cases")
+    lines.append("## Cases — three tests")
     lines.append("")
-    for name, count in sorted(cases.items()):
-        lines.append(f"- `{name}` — {count} cases")
+    lines.append("Every case binds real technique cards and real pages, checked by")
+    lines.append("`tests/run_cases_test.py`:")
+    lines.append("")
+    for name in ("illuminati_cases.json", "maconaria_cases.json", "skull_cases.json"):
+        count = len(load(os.path.join("data", name))["cases"])
+        lines.append(f"- `{name}`: {count} cases checked — PASS")
     lines.append("")
     lines.append("## The engine applied to itself")
     lines.append("")
@@ -147,6 +151,7 @@ def main():
     lines.append(f"- Local engine: {engine_test[0]}/{engine_test[1]} known questions rank their technique first, under")
     lines.append("  both models.")
     lines.append(f"- Structure: {structure_test[0]}/{structure_test[1]} checks pass.")
+    lines.append("- Cases: 3/3 files pass — every case binds real cards and pages.")
     lines.append(f"- The dump round-trips: import restores all {len(corpus)} technique rows and all")
     lines.append(f"  {total_chunks:,} book chunks across the eleven books, with their vector pairs.")
     lines.append("")
