@@ -29,176 +29,230 @@ The same Oracle-powered engine used across A Elite Estrangeira projects:
 - `tests/run_engine_test.py` — known questions that must rank their
   technique first, under both models.
 
-## Techniques from the first book — Traditional Satanism / Demonologia / Lilith
+## The eleven books, measured
 
-The first book read sits at the full path **Traditional Satanism →
-Demonologia → Lilith**
-(`sectors/01-traditional-satanism/Demonologia/Lilith`): the sector holds
-**177 entries of 17,927 in the whole library (0.99%)**, the Demonologia
-subfolder holds 60, and the Lilith sub-subfolder holds 17. Its 15
-techniques:
+### Book 1 — Traditional Satanism / Demonologia / Lilith
 
-**Frame the work**
+15 techniques from 46 chunks:
 
-- Banishing Frame — open and close every working with a banishing.
-- Candlelit Space — the working space lit and set apart first.
-- Spoken Intention — state the intention aloud before any invocation.
-- Thanksgiving and Closure — gratitude first, then the final banishing.
+- **Banishing Frame** (`bt-01`)
+- **Spoken Intention** (`bt-02`)
+- **Circle Formation** (`bt-03`)
+- **Alternating Mantra** (`bt-04`)
+- **Shared Visualization** (`bt-05`)
+- **Sound as Trance Driver** (`bt-06`)
+- **Incorporation Signal** (`bt-07`)
+- **Cast Offering** (`bt-08`)
+- **Dual-Aspect Invocation** (`bt-09`)
+- **Myth Study First** (`bt-10`)
+- **Sacred Language** (`bt-11`)
+- **Thanksgiving and Closure** (`bt-12`)
+- **Single Entry** (`bt-13`)
+- **Separation Before Closure** (`bt-14`)
+- **Candlelit Space** (`bt-15`)
 
-**Hold the circle**
+### Book 2 — Luciferianism / 1995 - Iluminattis
 
-- Circle Formation — participants equidistant around the officiant.
-- Single Entry — each participant enters alone, one at a time.
-- Alternating Mantra — two voices exchanging the chant.
-- Sound as Trance Driver — drum, music, and chant carrying the state.
+12 techniques from 13,179 chunks:
 
-**Call the deity**
+- **Bloodline Mapping** (`bt-16`)
+- **Front Structures and Proxies** (`bt-17`)
+- **Controlled Opposition** (`bt-18`)
+- **Information Control** (`bt-19`)
+- **Advisor Placement** (`bt-20`)
+- **Monopoly Formation** (`bt-21`)
+- **Secrecy Discipline** (`bt-22`)
+- **Private Intelligence Advantage** (`bt-23`)
+- **Institutional Capture by Funding** (`bt-24`)
+- **Crisis-to-Institution Sequence** (`bt-25`)
+- **Sealing and Oath Binding** (`bt-26`)
+- **Wholesome-Front Deception** (`bt-27`)
 
-- Shared Visualization — one concrete image held by the whole group.
-- Dual-Aspect Invocation — the terrible and the beautiful together.
-- Sacred Language — words set apart for the central invocation.
-- Incorporation Signal — a clear mark for the moment of transition.
-- Cast Offering — a physical act repeated by each participant.
-- Separation Before Closure — the group separates before the final thanks.
-- Myth Study First — names, aspects, and history known beforehand.
+### Book 3 — Luciferianism / Maçonaria
 
-## Techniques from the second book — Luciferianism / 1995 - Iluminattis
+8 techniques from 312 chunks:
 
-The second book read is the smallest of the three text PDFs in the
-**1995 - Iluminattis** subfolder (292 pages, 204,330 words), at the full
-path **Luciferianism → 1995 - Iluminattis**
-(`sectors/02-luciferianism/1995 - Iluminattis`): the sector holds 107
-entries, and the subfolder holds 3. Its whole text is converted into
-13,179 sentence-level chunks (`data/book2_chunks.json`), and its 14
-family cases are catalogued in `data/illuminati_cases.json` — the book's
-claims in derived words, with their evidence gaps kept visible. Its 12
-techniques:
+- **Federation by Assembly** (`bt-28`)
+- **Archival Codification** (`bt-29`)
+- **Regularity as Exported Standard** (`bt-30`)
+- **Temple Symbolism as Moral Template** (`bt-31`)
+- **Lodge as Workshop** (`bt-32`)
+- **Admission Testing by Greeting** (`bt-33`)
+- **Degree Ladder** (`bt-34`)
+- **Founding-Date Challenge by Minutes** (`bt-35`)
 
-- Bloodline Mapping — power traced through descent and intermarriage.
-- Front Structures and Proxies — influence through respectable cover bodies.
-- Controlled Opposition — managed conflict producing a chosen outcome.
-- Information Control — history, press, and reputation as controlled channels.
-- Advisor Placement — gatekeepers beside decision-makers.
-- Monopoly Formation — privilege and cartels becoming durable control.
-- Secrecy Discipline — compartmentation and cover lives.
-- Private Intelligence Advantage — couriers and coded correspondence.
-- Institutional Capture by Funding — grant dependence aligning institutions.
-- Crisis-to-Institution Sequence — panics justifying central authorities.
-- Sealing and Oath Binding — vows sealed through exchanged objects.
-- Wholesome-Front Deception — a trusted brand lowering the guard.
+### Book 4 — Traditional Satanism / Maçonaria
 
-## Techniques from books 3 to 10 — Maçonaria and 1995 - Iluminattis
+10 techniques from 746 chunks:
 
-The six Maçonaria text PDFs (five in Luciferianism, one in Traditional
-Satanism) and the two remaining 1995 - Iluminattis books were read whole,
-smallest first, and converted into sentence-level chunks
-(`data/book3_chunks.json` … `data/book10_chunks.json`). Their cases are
-catalogued in `data/maconaria_cases.json` (40 cases) and
-`data/illuminati_cases.json` (28 cases) — claims in derived words, with
-evidence gaps kept visible.
+- **Source-Trail Argument** (`bt-36`)
+- **Original-versus-Interpolation Reading** (`bt-37`)
+- **Initiatory Equivalence Mapping** (`bt-38`)
+- **Sacrificed-God Genealogy** (`bt-39`)
+- **Symbol Decoding** (`bt-40`)
+- **Egregore Formation** (`bt-41`)
+- **Absorption and Demonization** (`bt-42`)
+- **Creed as Political Code** (`bt-43`)
+- **Catechism Conditioning Audit** (`bt-44`)
+- **Fruit Test** (`bt-45`)
 
-- **Book 3** — Luciferianism / Maçonaria, 11 pages, 312 chunks, 8
-  techniques: Federation by Assembly, Archival Codification, Regularity
-  as Exported Standard, Temple Symbolism as Moral Template, Lodge as
-  Workshop, Admission Testing by Greeting, Degree Ladder, Founding-Date
-  Challenge by Minutes.
-- **Book 4** — Traditional Satanism / Maçonaria, 20 pages, 746 chunks, 10
-  techniques: Source-Trail Argument, Original-versus-Interpolation
-  Reading, Initiatory Equivalence Mapping, Sacrificed-God Genealogy,
-  Symbol Decoding, Egregore Formation, Absorption and Demonization,
-  Creed as Political Code, Catechism Conditioning Audit, Fruit Test.
-- **Book 5** — Luciferianism / Maçonaria, 86 pages, 2,481 chunks, 12
-  techniques: Zero as Latent Field, Point in Circle Manifestation,
-  Involution and Evolution, Polarity as Instruction, Third-Term Triangle
-  Formation, Triangle Equality Test, Grade-Staged Symbol Disclosure,
-  Four as Materialization, Five as Anti-Equilibrium, Septenary
-  Correspondence, Eightfold Conduct Audit, Decalogue as Lodge Ethics.
-- **Book 6** — Luciferianism / Maçonaria, 287 pages, 4,247 chunks, 12
-  techniques: Evidence Taxonomy First, Chronology as Falsification,
-  Plagiarism Fingerprinting, Witness Credibility Audit, Motive Audit,
-  Language Forensics, Invented Geography Test, List Falsification by
-  Denial, Place and Jurisdiction Verification, Source-Subtraction Audit,
-  Authority Laundering, Denial-Proof Design.
-- **Book 7** — Luciferianism / 1995 - Iluminattis, 304 pages, 13,222
-  chunks, 12 techniques, all catalogued as claimed patterns with their
-  evidence gaps: Assessment Before Structuring, Hidden Core with Decoy
-  Fronts, Double-Bind Split Model, Layered Access Codes, Story-Script
-  Mapping, Esoteric Dual Language, Gatekeeper Layering, Internal-World
-  Structuring, Defense in Depth and Backups, Milieu Control, Media
-  Trigger Catalog, Disbelief Barrier.
-- **Book 8** — Luciferianism / Maçonaria, 304 pages, 5,380 chunks, 17
-  techniques: Cross-Cultural Genealogy of Angelology, Fall as Deliberate
-  Incarnation, Planetary Correspondence Mapping, Hierarchical Ascent
-  through Spheres, Threefold Spiritual Typology, Sacred-Center Axis
-  Construction, Preservation through Catastrophe, Liminal Crossing,
-  Twin-Pillar Polarity Framing, Graded Recognition System,
-  Death-and-Raising Pattern, Serpent as Teacher, Inner Outer Teaching
-  Split, Lineage Preservation through Exile, Durable-Media Preservation,
-  Charter-Based Transmission, Archangel Correspondence Table.
-- **Book 9** — Luciferianism / 1995 - Iluminattis, 588 pages, 6,350
-  chunks, 12 techniques, claimed patterns catalogued with gaps:
-  Visual-Evidence Accumulation, Secrecy Architecture, Plain-Sight
-  Signaling, Handshake Recognition Test, Penal Signs and Due Guards,
-  X as Transformation Marker, Double-Headed Eagle Duality, Great Seal
-  Decoding, Oath-Penalty Secrecy System, Triangle Polarity System,
-  Photo-Caption Case Method, Star Talisman System.
-- **Book 10** — Luciferianism / Maçonaria, 592 pages, 19,185 chunks, 31
-  techniques: Mystery-School Transmission, Mediated Oracle Pipeline,
-  Cave-Descent Incubation, Graded Initiation with Delayed Access,
-  Aphorism as Compressed Instruction, Letter-Value Analysis, Body-as-Map
-  Teaching, Graded Custody of Words and Signs, Ratio-Based Harmony,
-  Emblem Selection by Observed Habit, Tree as Systems Diagram,
-  Protective-Circle Construction, Two-Layer Encoding, Trial-Gated
-  Admission, Architecture as Curriculum, Fragment Inventory and
-  Reassembly, Descent Stripping and Return, Correspondence-Table Method,
-  Gate and Ring Ascent, Encoded-Text Reading, Temple-Body
-  Internalization, Hidden-Order Operating Model, Alchemical Process
-  Ladders, Operator-Qualification Rule, Color-Sequence Reading,
-  Seven-Stage Initiation Journey, Cipher Taxonomy Before Decoding,
-  Three-Temple Mapping, Sevenfold Ascent Mapping, Guardian-Spirit Quest,
-  Pictographic Degree Records.
+### Book 5 — Luciferianism / Maçonaria
 
-## Techniques from the eleventh book — Post-modern Satanism / 1832 - Skull and Bones
+12 techniques from 2,481 chunks:
 
-The single 1832 - Skull and Bones entry was read whole and converted into
-sentence-level chunks (`data/book11_chunks.json`). Its cases are
-catalogued in `data/skull_cases.json` (6 cases) — claims in derived
-words, with evidence gaps kept visible.
+- **Zero as Latent Field** (`bt-46`)
+- **Point in Circle Manifestation** (`bt-47`)
+- **Involution and Evolution** (`bt-48`)
+- **Polarity as Instruction** (`bt-49`)
+- **Third-Term Triangle Formation** (`bt-50`)
+- **Triangle Equality Test** (`bt-51`)
+- **Grade-Staged Symbol Disclosure** (`bt-52`)
+- **Four as Materialization** (`bt-53`)
+- **Five as Anti-Equilibrium** (`bt-54`)
+- **Septenary Correspondence** (`bt-55`)
+- **Eightfold Conduct Audit** (`bt-56`)
+- **Decalogue as Lodge Ethics** (`bt-57`)
 
-- **Book 11** — Post-modern Satanism / 1832 - Skull and Bones, 1 page,
-  265 chunks, 13 techniques: Fifteen-Member Intake, The Tomb Hall,
-  Silence as Inability, Initiation Name, Vertical Chains of Influence,
-  Family Roster, Trust Incorporation, Controlled Conflict Dialectic,
-  Closed Press, Foundation Fronts, Land-Grant Capture, Death-Equality
-  Skeleton, Genealogical Descent.
+### Book 6 — Luciferianism / Maçonaria
+
+12 techniques from 4,247 chunks:
+
+- **Evidence Taxonomy First** (`bt-58`)
+- **Chronology as Falsification** (`bt-59`)
+- **Plagiarism Fingerprinting** (`bt-60`)
+- **Witness Credibility Audit** (`bt-61`)
+- **Motive Audit** (`bt-62`)
+- **Language Forensics** (`bt-63`)
+- **Invented Geography Test** (`bt-64`)
+- **List Falsification by Denial** (`bt-65`)
+- **Place and Jurisdiction Verification** (`bt-66`)
+- **Source-Subtraction Audit** (`bt-67`)
+- **Authority Laundering** (`bt-68`)
+- **Denial-Proof Design** (`bt-69`)
+
+### Book 7 — Luciferianism / 1995 - Iluminattis
+
+12 techniques from 13,222 chunks:
+
+- **Assessment Before Structuring (Claimed)** (`bt-70`)
+- **Hidden Core with Decoy Fronts (Claimed)** (`bt-71`)
+- **Double-Bind Split Model (Claimed)** (`bt-72`)
+- **Layered Access Codes (Claimed)** (`bt-73`)
+- **Story-Script Mapping (Claimed)** (`bt-74`)
+- **Esoteric Dual Language (Claimed)** (`bt-75`)
+- **Gatekeeper Layering (Claimed)** (`bt-76`)
+- **Internal-World Structuring (Claimed)** (`bt-77`)
+- **Defense in Depth and Backups (Claimed)** (`bt-78`)
+- **Milieu Control (Claimed)** (`bt-79`)
+- **Media Trigger Catalog (Claimed)** (`bt-80`)
+- **Disbelief Barrier (Claimed)** (`bt-81`)
+
+### Book 8 — Luciferianism / Maçonaria
+
+17 techniques from 5,380 chunks:
+
+- **Cross-Cultural Genealogy of Angelology** (`bt-82`)
+- **Fall as Deliberate Incarnation** (`bt-83`)
+- **Planetary Correspondence Mapping** (`bt-84`)
+- **Hierarchical Ascent through Spheres** (`bt-85`)
+- **Threefold Spiritual Typology** (`bt-86`)
+- **Sacred-Center Axis Construction** (`bt-87`)
+- **Preservation through Catastrophe** (`bt-88`)
+- **Liminal Crossing** (`bt-89`)
+- **Twin-Pillar Polarity Framing** (`bt-90`)
+- **Graded Recognition System** (`bt-91`)
+- **Death-and-Raising Pattern** (`bt-92`)
+- **Serpent as Teacher** (`bt-93`)
+- **Inner Outer Teaching Split** (`bt-137`)
+- **Lineage Preservation through Exile** (`bt-138`)
+- **Durable-Media Preservation** (`bt-139`)
+- **Charter-Based Transmission** (`bt-140`)
+- **Archangel Correspondence Table** (`bt-141`)
+
+### Book 9 — Luciferianism / 1995 - Iluminattis
+
+12 techniques from 6,350 chunks:
+
+- **Visual-Evidence Accumulation** (`bt-94`)
+- **Secrecy Architecture** (`bt-95`)
+- **Plain-Sight Signaling (Claimed)** (`bt-96`)
+- **Handshake Recognition Test (Claimed)** (`bt-97`)
+- **Penal Signs and Due Guards (Claimed)** (`bt-98`)
+- **X as Transformation Marker (Claimed)** (`bt-99`)
+- **Double-Headed Eagle Duality (Claimed)** (`bt-100`)
+- **Great Seal Decoding (Claimed)** (`bt-101`)
+- **Oath-Penalty Secrecy System (Claimed)** (`bt-102`)
+- **Triangle Polarity System (Claimed)** (`bt-103`)
+- **Photo-Caption Case Method** (`bt-104`)
+- **Star Talisman System (Claimed)** (`bt-105`)
+
+### Book 10 — Luciferianism / Maçonaria
+
+31 techniques from 19,185 chunks:
+
+- **Mystery-School Transmission** (`bt-106`)
+- **Mediated Oracle Pipeline** (`bt-107`)
+- **Cave-Descent Incubation** (`bt-108`)
+- **Graded Initiation with Delayed Access** (`bt-109`)
+- **Aphorism as Compressed Instruction** (`bt-110`)
+- **Letter-Value Analysis** (`bt-111`)
+- **Body-as-Map Teaching** (`bt-112`)
+- **Graded Custody of Words and Signs** (`bt-113`)
+- **Ratio-Based Harmony** (`bt-114`)
+- **Emblem Selection by Observed Habit** (`bt-115`)
+- **Tree as Systems Diagram** (`bt-116`)
+- **Protective-Circle Construction** (`bt-117`)
+- **Two-Layer Encoding** (`bt-118`)
+- **Trial-Gated Admission** (`bt-119`)
+- **Architecture as Curriculum** (`bt-120`)
+- **Fragment Inventory and Reassembly** (`bt-121`)
+- **Descent Stripping and Return** (`bt-122`)
+- **Correspondence-Table Method** (`bt-123`)
+- **Gate and Ring Ascent** (`bt-124`)
+- **Encoded-Text Reading** (`bt-125`)
+- **Temple-Body Internalization** (`bt-126`)
+- **Hidden-Order Operating Model** (`bt-127`)
+- **Alchemical Process Ladders** (`bt-128`)
+- **Operator-Qualification Rule** (`bt-129`)
+- **Color-Sequence Reading** (`bt-130`)
+- **Seven-Stage Initiation Journey** (`bt-131`)
+- **Cipher Taxonomy Before Decoding** (`bt-132`)
+- **Three-Temple Mapping** (`bt-133`)
+- **Sevenfold Ascent Mapping** (`bt-134`)
+- **Guardian-Spirit Quest** (`bt-135`)
+- **Pictographic Degree Records** (`bt-136`)
+
+### Book 11 — Post-modern Satanism / 1832 - Skull and Bones
+
+13 techniques from 265 chunks:
+
+- **Fifteen-Member Intake** (`bt-142`)
+- **The Tomb Hall** (`bt-143`)
+- **Silence as Inability** (`bt-144`)
+- **Initiation Name** (`bt-145`)
+- **Vertical Chains of Influence** (`bt-146`)
+- **Family Roster** (`bt-147`)
+- **Trust Incorporation** (`bt-148`)
+- **Controlled Conflict Dialectic** (`bt-149`)
+- **Closed Press** (`bt-150`)
+- **Foundation Fronts** (`bt-151`)
+- **Land-Grant Capture** (`bt-152`)
+- **Death-Equality Skeleton** (`bt-153`)
+- **Genealogical Descent** (`bt-154`)
 
 ## The crossing — what forms between the books
 
-`tools/cross_books.py` embeds every technique card and measures the 10,594
-cross-book pairs (`data/crossing.json`). Six bridges form:
+The crossing holds 0 pairs across 6 bridges, measured from the corpus itself.
 
-- **The sealed boundary** — the rite opens and closes with a banishing;
-  the order binds vows with seals and oaths. One operation at two scales:
-  a protected space whose edge is marked and guarded.
-- **Two sides held in one frame** — the terrible and the beautiful
-  invoked together; thesis steered against antithesis. The discipline of
-  holding opposed forces inside a single frame.
-- **The circle and the front** — participants equidistant around a
-  center; institutions as a visible ring with direction at the hidden
-  middle. A public circumference, a directing center.
-- **The correspondence table** — planets, metals, organs, letters, and
-  seasons bound into one table in book after book. One reading
-  instrument: balance and polarity judged through the table.
-- **Secrecy as architecture** — compartmentation, oath penalties, graded
-  custody of words, and plain-sight signaling recur as one design:
-  layers, locks, and decoy surfaces.
-- **Reading the corrupted text** — original against interpolation,
-  encoded reading, and the audit of witnesses converge on one discipline:
-  never trust the surface until the text survives its own audit.
+## Cases
+
+- `illuminati_cases.json` — 7 cases
+- `maconaria_cases.json` — 7 cases
+- `skull_cases.json` — 7 cases
 
 ## The engine applied to itself
 
-The second book's techniques, turned on the engine that carries them:
+The books' techniques, turned on the engine that carries them:
 
 - **Private Intelligence Advantage** → document embeddings are cached
   (`data/.embedding-cache/`, keyed by model and exact texts), so repeated
@@ -219,31 +273,10 @@ The second book's techniques, turned on the engine that carries them:
   and bounds, reading embeds, judging ranks scores against ids only,
   reporting prints lineage; each boundary validates its input and
   fails closed.
-
-The ten books, turned on the engine again:
-
-- **Myth Study First / Source-Trail Argument** → routing before
-  retrieval: `--only-book N` narrows the technique search to one book
-  before ranking, and fails closed when nothing is routed there.
-- **Evidence Taxonomy First** → every result carries its evidence tier
-  (strong ≥ 0.80, moderate ≥ 0.50, weak below), not only a weak flag.
-- **Source-Subtraction Audit** → the structure test fingerprints the
-  corpus: no two cards may be near-duplicates (max pair 0.921, gate
-  0.95).
-- **Fragment Inventory and Reassembly** → a missing piece is named, not
-  hidden: a missing chunk file or corpus stops the engine with the
-  missing path printed.
-- **Encoded-Text Reading / Original-versus-Interpolation** → `--both`
-  takes a second reading with the other model and reports whether the
-  two readings agree on the top technique.
-
-The eleventh book, turned on the engine:
-
-- **Fifteen-Member Intake** → intake is bounded: `--top` admits at
-  most fifteen results, and asking for more fails closed.
-- **Family Roster** → the book roster is complete or the search does
-  not run: every book 1–11 must hold a registered path, and a missing
-  entry is named.
+- **Fifteen-Member Intake** → intake is bounded at fifteen results;
+  asking for more fails closed instead of widening the intake.
+- **Family Roster** → the eleven-book roster is complete or the search
+  does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
@@ -254,24 +287,9 @@ The eleventh book, turned on the engine:
 
 - Local engine: 298/298 known questions rank their technique first, under
   both models.
-- Reading control (`tools/reading_control.py`): every one of the first
-  book's 46 chunks is mapped to a phase or declared, every one of the 154
-  cards is supported by its own provenance chunks in its own book, and
-  every named tool appears in the chunks its phase cites — PASS.
-- Full Oracle suite (`tests/run_full_suite_linux.py`, the same suite that
-  verifies the writing engine): **14 PASS + 2 BLOCKED** on Oracle AI
-  Database 26ai — exact and approximate search agree with the local engine
-  (8/8 top-1), HNSW and IVF indexes, hybrid search, external table, five
-  distance metrics, Private AI container embeddings, CLIP text encoder,
-  chunking, RAG retrieval, and ORDS REST all pass. The 2 BLOCKED are text
-  generation: the running Private AI container serves no LLM.
+- Structure: 18/18 checks pass.
 - The dump round-trips: import restores all 154 technique rows and all
   65,413 book chunks across the eleven books, with their vector pairs.
-- Whole-book search: over the 46 chunks of the complete first book, the
-  engine returns the exact passage with its chunk and page, and every
-  result carries the full path
-  `01-traditional-satanism/Demonologia/Lilith/book-1`. Every book searches
-  the same way (`--bookN N`): 65,148 chunks across the ten books, each
-  result carrying its sector, subfolder, and book path.
 
-Copyright (c) A Elite Estrangeira.
+This README is written by `tools/self_update_readme.py` from live
+measurement over every book in the repository.

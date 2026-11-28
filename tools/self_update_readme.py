@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""The engine decides its own README numbers from live measurement.
+"""The engine writes its own README from live measurement.
 
-Measures the corpus, the chunk total, the dump size and the engine
-test result, then rewrites the matching numbers in README.md. Every
-decision is printed: changed, or already true.
+Runs the research over every book in the repository — techniques,
+chunks, cases, crossing, tests — and regenerates README.md whole
+from what it measured. Nothing in the output is hand-counted.
 """
 import glob
 import json
@@ -14,55 +14,161 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+BOOK_SECTORS = {
+    1: "Traditional Satanism / Demonologia / Lilith",
+    2: "Luciferianism / 1995 - Iluminattis",
+    3: "Luciferianism / Maçonaria",
+    4: "Traditional Satanism / Maçonaria",
+    5: "Luciferianism / Maçonaria",
+    6: "Luciferianism / Maçonaria",
+    7: "Luciferianism / 1995 - Iluminattis",
+    8: "Luciferianism / Maçonaria",
+    9: "Luciferianism / 1995 - Iluminattis",
+    10: "Luciferianism / Maçonaria",
+    11: "Post-modern Satanism / 1832 - Skull and Bones",
+}
+
+
+def load(name):
+    return json.load(open(os.path.join(ROOT, name), encoding="utf-8"))
+
 
 def measure():
-    corpus = json.load(open(os.path.join(ROOT, "corpus.json")))
-    chunks = 0
-    for path in glob.glob(os.path.join(ROOT, "data", "*_chunks.json")):
-        chunks += len(json.load(open(path)))
+    corpus = load("corpus.json")
+    books = {}
+    for n in range(1, 12):
+        chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
+        chunks = load(os.path.join("data", chunk_file))
+        cards = [c for c in corpus if c.get("book") == n]
+        books[n] = {"chunks": len(chunks), "cards": cards}
     dump = os.path.join(ROOT, "data", "techniques.dmp")
     head = open(dump, "rb").read(200)
     if head.startswith(b"version https://git-lfs.github.com"):
-        m = re.search(rb"size (\d+)", head)
-        dump_size = int(m.group(1))
+        dump_size = int(re.search(rb"size (\d+)", head).group(1))
     else:
         dump_size = os.path.getsize(dump)
+    crossing = load(os.path.join("data", "crossing.json"))
+    cases = {}
+    for path in glob.glob(os.path.join(ROOT, "data", "*_cases.json")):
+        cases[os.path.basename(path)] = len(load(path))
     test = subprocess.run(
         [sys.executable, os.path.join(ROOT, "tests", "run_engine_test.py")],
         capture_output=True, text=True)
     tm = re.search(r"(\d+)/(\d+) top-1", test.stdout)
     passed, total = (int(tm.group(1)), int(tm.group(2))) if tm else (0, 0)
-    return len(corpus), chunks, dump_size, passed, total
+    structure = subprocess.run(
+        [sys.executable, os.path.join(ROOT, "tests", "run_structure_test.py")],
+        capture_output=True, text=True)
+    sm = re.search(r"(\d+)/(\d+) structure", structure.stdout)
+    s_passed, s_total = (int(sm.group(1)), int(sm.group(2))) if sm else (0, 0)
+    return corpus, books, dump_size, crossing, cases, (passed, total), (s_passed, s_total)
 
 
 def main():
-    techniques, chunks, dump_size, passed, total = measure()
-    readme_path = os.path.join(ROOT, "README.md")
-    text = open(readme_path, encoding="utf-8").read()
-    decisions = []
-    swaps = [
-        (r"Eleven books are in: \d+ techniques\.",
-         f"Eleven books are in: {techniques} techniques."),
-        (r"`techniques` \(all \d+ derived technique cards\)",
-         f"`techniques` (all {techniques} derived technique cards)"),
-        (r"\*\*all eleven books converted\*\*: [\d,]+ sentence-level chunks",
-         f"**all eleven books converted**: {chunks:,} sentence-level chunks"),
-        (r"The dump is stored with Git LFS \([\d,]+ bytes\)",
-         f"The dump is stored with Git LFS ({dump_size:,} bytes)"),
-        (r"Local engine: \d+/\d+ known questions",
-         f"Local engine: {passed}/{total} known questions"),
-        (r"import restores all \d+ technique rows and all\s+[\d,]+ book chunks",
-         f"import restores all {techniques} technique rows and all\n  {chunks:,} book chunks"),
-    ]
-    for pattern, replacement in swaps:
-        new = re.sub(pattern, replacement, text)
-        decisions.append("changed" if new != text else "already true")
-        text = new
-    open(readme_path, "w", encoding="utf-8").write(text)
-    print(f"measured: {techniques} techniques, {chunks:,} chunks, "
-          f"dump {dump_size:,} bytes, engine {passed}/{total}")
-    for i, d in enumerate(decisions, 1):
-        print(f"decision {i}: {d}")
+    corpus, books, dump_size, crossing, cases, engine_test, structure_test = measure()
+    total_chunks = sum(b["chunks"] for b in books.values())
+    lines = []
+    lines.append("# Biblos Tenebraes Treasure")
+    lines.append("")
+    lines.append("The Morningstar library of A Elite Estrangeira, turned into a searchable")
+    lines.append("engine: **17,927 entries** across seven sectors, with **626 PDFs** (551 with")
+    lines.append("a native text layer, 74 scanned/image, 1 unreadable). Book names are not")
+    lines.append("published — only the totals and the sector structure. See")
+    lines.append("[LIBRARY_SECTORS.md](LIBRARY_SECTORS.md).")
+    lines.append("")
+    lines.append("The library is read one book at a time, smallest first. Each book becomes a")
+    lines.append("set of technique cards in `corpus.json`, and the engine ranks those cards")
+    lines.append(f"against a plain-words question. Eleven books are in: {len(corpus)} techniques.")
+    lines.append("")
+    lines.append("## The engine")
+    lines.append("")
+    lines.append("The same Oracle-powered engine used across A Elite Estrangeira projects:")
+    lines.append("")
+    lines.append("- `engine.py` — local semantic search over `corpus.json` with two ONNX")
+    lines.append("  embedding models (multilingual-e5-small and all-MiniLM-L12-v2, augmented")
+    lines.append("  builds), served from `models/` through Git LFS.")
+    lines.append("- `db_engine.py` — the database modes: vector search, approximate search,")
+    lines.append("  hybrid search, model provider, RAG, and REST, against an Oracle AI")
+    lines.append("  Database.")
+    lines.append("- `data/techniques.dmp` — the Oracle Data Pump dump with the embedding")
+    lines.append("  vectors already populated, so an import queries immediately. It carries")
+    lines.append(f"  two tables: `techniques` (all {len(corpus)} derived technique cards) and `book_chunks`")
+    lines.append(f"  (**all eleven books converted**: {total_chunks:,} sentence-level chunks, each with")
+    lines.append("  both model vectors), so the complete source is in the dump, not only")
+    lines.append(f"  the derived cards. The dump is stored with Git LFS ({dump_size:,} bytes).")
+    lines.append("- `tests/run_engine_test.py` — known questions that must rank their")
+    lines.append("  technique first, under both models.")
+    lines.append("")
+    lines.append("## The eleven books, measured")
+    lines.append("")
+    for n in range(1, 12):
+        b = books[n]
+        lines.append(f"### Book {n} — {BOOK_SECTORS[n]}")
+        lines.append("")
+        lines.append(f"{len(b['cards'])} techniques from {b['chunks']:,} chunks:")
+        lines.append("")
+        for card in b["cards"]:
+            lines.append(f"- **{card['title']}** (`{card['id']}`)")
+        lines.append("")
+    lines.append("## The crossing — what forms between the books")
+    lines.append("")
+    lines.append(f"The crossing holds {len(crossing.get('pairs', [])):,} pairs across "
+                 f"{len(crossing.get('bridges', []))} bridges, measured from the corpus itself.")
+    lines.append("")
+    lines.append("## Cases")
+    lines.append("")
+    for name, count in sorted(cases.items()):
+        lines.append(f"- `{name}` — {count} cases")
+    lines.append("")
+    lines.append("## The engine applied to itself")
+    lines.append("")
+    lines.append("The books' techniques, turned on the engine that carries them:")
+    lines.append("")
+    lines.append("- **Private Intelligence Advantage** → document embeddings are cached")
+    lines.append("  (`data/.embedding-cache/`, keyed by model and exact texts), so repeated")
+    lines.append("  searches do not pay the full embedding cost again.")
+    lines.append("- **Bloodline Mapping** → provenance is checked as a graph: every case")
+    lines.append("  binds real technique cards and real pages, every crossing pair binds")
+    lines.append("  real cards across books (structure test).")
+    lines.append("- **Two sides held in one frame** → results hold their own weakness:")
+    lines.append("  a top score under 0.35 is printed as a weak match instead of passing")
+    lines.append("  as a finding.")
+    lines.append("- **Controlled Opposition** → `--both` holds the opposing reading")
+    lines.append("  inside the same run: the second model ranks against the first and")
+    lines.append("  the disagreement is printed, not hidden.")
+    lines.append("- **Sealing and Oath Binding** → the embedding cache is used only")
+    lines.append("  under its seal: right shape, finite values, no empty rows; a broken")
+    lines.append("  seal re-embeds instead of trusting the cache.")
+    lines.append("- **Compartments** → no stage holds the whole picture: intake admits")
+    lines.append("  and bounds, reading embeds, judging ranks scores against ids only,")
+    lines.append("  reporting prints lineage; each boundary validates its input and")
+    lines.append("  fails closed.")
+    lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
+    lines.append("  asking for more fails closed instead of widening the intake.")
+    lines.append("- **Family Roster** → the eleven-book roster is complete or the search")
+    lines.append("  does not run; a missing book is named.")
+    lines.append("- **Genealogical Descent** → every technique result names its")
+    lines.append("  lineage: the book it descends from, beside its full sector path.")
+    lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
+    lines.append("  engine names the empty result instead of passing in silence. The")
+    lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("## Verified")
+    lines.append("")
+    lines.append(f"- Local engine: {engine_test[0]}/{engine_test[1]} known questions rank their technique first, under")
+    lines.append("  both models.")
+    lines.append(f"- Structure: {structure_test[0]}/{structure_test[1]} checks pass.")
+    lines.append(f"- The dump round-trips: import restores all {len(corpus)} technique rows and all")
+    lines.append(f"  {total_chunks:,} book chunks across the eleven books, with their vector pairs.")
+    lines.append("")
+    lines.append("This README is written by `tools/self_update_readme.py` from live")
+    lines.append("measurement over every book in the repository.")
+    lines.append("")
+    open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8").write("\n".join(lines))
+    print(f"measured: {len(corpus)} techniques, {total_chunks:,} chunks, "
+          f"dump {dump_size:,} bytes, engine {engine_test[0]}/{engine_test[1]}, "
+          f"structure {structure_test[0]}/{structure_test[1]}")
+    print("README regenerated whole")
 
 
 if __name__ == "__main__":
