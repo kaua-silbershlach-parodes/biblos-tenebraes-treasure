@@ -99,17 +99,6 @@ def main():
     lines.append("- `tests/run_engine_test.py` — known questions that must rank their")
     lines.append("  technique first, under both models.")
     lines.append("")
-    lines.append("## The eleven books, measured")
-    lines.append("")
-    for n in range(1, 12):
-        b = books[n]
-        lines.append(f"### Book {n} — {BOOK_SECTORS[n]}")
-        lines.append("")
-        lines.append(f"{len(b['cards'])} techniques from {b['chunks']:,} chunks:")
-        lines.append("")
-        for card in b["cards"]:
-            lines.append(f"- **{card['title']}** (`{card['id']}`)")
-        lines.append("")
     lines.append("## The crossing — what forms between the books")
     lines.append("")
     lines.append(f"The crossing holds {len(crossing.get('pairs', [])):,} pairs across "
