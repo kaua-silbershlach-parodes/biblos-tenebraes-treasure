@@ -227,6 +227,16 @@ The ten books, turned on the engine again:
   takes a second reading with the other model and reports whether the
   two readings agree on the top technique.
 
+The eleventh book, turned on the engine:
+
+- **Fifteen-Member Intake** → intake is bounded: `--top` admits at
+  most fifteen results, and asking for more fails closed.
+- **Family Roster** → the book roster is complete or the search does
+  not run: every book 1–11 must hold a registered path, and a missing
+  entry is named.
+- **Genealogical Descent** → every technique result names its
+  lineage: the book it descends from, beside its full sector path.
+
 ## Verified
 
 - Local engine: 298/298 known questions rank their technique first, under

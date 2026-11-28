@@ -138,6 +138,13 @@ def main():
     )
     args = parser.parse_args()
 
+    # Book 11's Fifteen-Member Intake, applied to the engine itself:
+    # intake is bounded — at most fifteen results are admitted, and
+    # asking for more fails closed instead of widening the intake.
+    if args.top < 1 or args.top > 15:
+        print("intake is bounded: --top must be between 1 and 15")
+        return 1
+
     session = load_session(MODELS[args.model])
     query_vec = embed(session, [args.query])[0]
     query_vec = query_vec / np.linalg.norm(query_vec)
@@ -155,7 +162,14 @@ def main():
             8: "02-luciferianism/Maçonaria/book-8",
             9: "02-luciferianism/1995 - Iluminattis/book-9",
             10: "02-luciferianism/Maçonaria/book-10",
+            11: "04-post-modern-satanism/1832 - Skull and Bones/book-11",
         }
+        # Book 11's Family Roster: the roster is complete or the search
+        # does not run — a book missing from the roster is named.
+        roster = [n for n in range(1, 12) if n not in book_paths]
+        if roster:
+            print(f"roster incomplete: book {roster[0]} has no registered path")
+            return 1
         if book_n not in book_paths:
             print(f"no chunks for book {book_n}")
             return 1
@@ -204,7 +218,8 @@ def main():
     order = np.argsort(-scores)[: args.top]
     for rank, idx in enumerate(order, 1):
         item = corpus[idx]
-        print(f"{rank}. [{item['id']}] {item['title']} — {scores[idx]:.3f} · {item['path']}")
+        # Book 11's Genealogical Descent: every result names its lineage.
+        print(f"{rank}. [{item['id']}] {item['title']} — {scores[idx]:.3f} · book {item['book']} · {item['path']}")
     print(f"Evidence: {evidence_tier(scores[order[0]])}")
     if scores[order[0]] < 0.35:
         print("Weak match: the best technique is only loosely related to the question.")
