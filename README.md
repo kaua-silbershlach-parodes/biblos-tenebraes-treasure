@@ -209,6 +209,12 @@ The second book's techniques, turned on the engine that carries them:
 - **Two sides held in one frame** → results hold their own weakness:
   a top score under 0.35 is printed as a weak match instead of passing
   as a finding.
+- **Controlled Opposition** → `--both` holds the opposing reading
+  inside the same run: the second model ranks against the first and
+  the disagreement is printed, not hidden.
+- **Sealing and Oath Binding** → the embedding cache is used only
+  under its seal: right shape, finite values, no empty rows; a broken
+  seal re-embeds instead of trusting the cache.
 
 The ten books, turned on the engine again:
 

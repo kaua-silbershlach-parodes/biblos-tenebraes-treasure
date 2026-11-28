@@ -76,7 +76,13 @@ def embed_cached(session, model_name, texts):
     cache_file = os.path.join(cache_dir, key + ".npy")
     if os.path.exists(cache_file):
         vecs = np.load(cache_file)
-        if vecs.shape == (len(texts), DIMS):
+        # Book 2's Sealing and Oath Binding: the cache is used only
+        # under its seal — right shape, finite values, no empty rows.
+        if (
+            vecs.shape == (len(texts), DIMS)
+            and np.isfinite(vecs).all()
+            and (np.linalg.norm(vecs, axis=1) > 0).all()
+        ):
             return vecs
     vecs = embed(session, texts)
     os.makedirs(cache_dir, exist_ok=True)
