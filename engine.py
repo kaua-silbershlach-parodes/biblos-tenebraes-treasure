@@ -116,6 +116,38 @@ def judge(scores, top):
     return np.argsort(-scores)[:top]
 
 
+BOOK_PATHS = {
+    1: "01-traditional-satanism/Demonologia/Lilith/book-1",
+    2: "02-luciferianism/1995 - Iluminattis/book-2",
+    3: "02-luciferianism/Maçonaria/book-3",
+    4: "01-traditional-satanism/Maçonaria/book-4",
+    5: "02-luciferianism/Maçonaria/book-5",
+    6: "02-luciferianism/Maçonaria/book-6",
+    7: "02-luciferianism/1995 - Iluminattis/book-7",
+    8: "02-luciferianism/Maçonaria/book-8",
+    9: "02-luciferianism/1995 - Iluminattis/book-9",
+    10: "02-luciferianism/Maçonaria/book-10",
+    11: "04-post-modern-satanism/1832 - Skull and Bones/book-11",
+}
+
+
+def route(book_n):
+    """Routing compartment: chooses the book before any reading.
+
+    Book 11's Family Roster: the roster is complete or the search
+    does not run — a book missing from the roster is named.
+    """
+    roster = [n for n in range(1, 12) if n not in BOOK_PATHS]
+    if roster:
+        print(f"roster incomplete: book {roster[0]} has no registered path")
+        return None
+    if book_n not in BOOK_PATHS:
+        print(f"no chunks for book {book_n}")
+        return None
+    chunk_file = "book_chunks.json" if book_n == 1 else f"book{book_n}_chunks.json"
+    return chunk_file, BOOK_PATHS[book_n]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", help="the question to match against the techniques")
@@ -174,30 +206,10 @@ def main():
 
     book_n = args.bookN or (2 if args.book2 else (1 if args.book else None))
     if book_n is not None:
-        book_paths = {
-            1: "01-traditional-satanism/Demonologia/Lilith/book-1",
-            2: "02-luciferianism/1995 - Iluminattis/book-2",
-            3: "02-luciferianism/Maçonaria/book-3",
-            4: "01-traditional-satanism/Maçonaria/book-4",
-            5: "02-luciferianism/Maçonaria/book-5",
-            6: "02-luciferianism/Maçonaria/book-6",
-            7: "02-luciferianism/1995 - Iluminattis/book-7",
-            8: "02-luciferianism/Maçonaria/book-8",
-            9: "02-luciferianism/1995 - Iluminattis/book-9",
-            10: "02-luciferianism/Maçonaria/book-10",
-            11: "04-post-modern-satanism/1832 - Skull and Bones/book-11",
-        }
-        # Book 11's Family Roster: the roster is complete or the search
-        # does not run — a book missing from the roster is named.
-        roster = [n for n in range(1, 12) if n not in book_paths]
-        if roster:
-            print(f"roster incomplete: book {roster[0]} has no registered path")
+        routed = route(book_n)
+        if routed is None:
             return 1
-        if book_n not in book_paths:
-            print(f"no chunks for book {book_n}")
-            return 1
-        chunk_file = "book_chunks.json" if book_n == 1 else f"book{book_n}_chunks.json"
-        chunk_path = book_paths[book_n]
+        chunk_file, chunk_path = routed
         chunk_full = os.path.join(ROOT, "data", chunk_file)
         if not os.path.exists(chunk_full):
             print(f"missing piece: data/{chunk_file}")
