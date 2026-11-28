@@ -12,7 +12,7 @@ def main():
     practices = json.load(open(os.path.join(ROOT, "practices.json")))
     chunks = json.load(open(os.path.join(ROOT, "data", "book_chunks.json")))
     chunk_sets = {1: {c["id"] for c in chunks}}
-    for n in range(2, 11):
+    for n in range(2, 12):
         path = os.path.join(ROOT, "data", f"book{n}_chunks.json")
         if os.path.exists(path):
             chunk_sets[n] = {c["id"] for c in json.load(open(path))}
@@ -36,6 +36,7 @@ def main():
             (5, "02-luciferianism"), (6, "02-luciferianism"),
             (7, "02-luciferianism"), (8, "02-luciferianism"),
             (9, "02-luciferianism"), (10, "02-luciferianism"),
+            (11, "04-post-modern-satanism"),
         }
         for c in corpus
     ))
@@ -97,6 +98,7 @@ def main():
 
     check("illuminati cases bind real techniques and pages", cases_ok("illuminati_cases.json"))
     check("maconaria cases bind real techniques and pages", cases_ok("maconaria_cases.json"))
+    check("skull cases bind real techniques and pages", cases_ok("skull_cases.json"))
     crossing = json.load(open(os.path.join(ROOT, "data", "crossing.json")))
     books = sorted({c["book"] for c in corpus})
     expected_pairs = sum(
@@ -120,7 +122,7 @@ def main():
     np.fill_diagonal(sims, 0.0)
     check("no duplicated card fingerprint", float(sims.max()) < 0.95)
 
-    print(f"{17 - failures}/17 structure checks pass")
+    print(f"{18 - failures}/18 structure checks pass")
     return 0 if failures == 0 else 1
 
 

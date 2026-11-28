@@ -1,0 +1,91 @@
+{
+ "books": [
+  11
+ ],
+ "sector": "04-post-modern-satanism",
+ "subfolder": "1832 - Skull and Bones",
+ "book_pages": {
+  "11": 1
+ },
+ "evidence_note": "Cases catalog the article's claims in own words; the text is a translated conspiratorial article resting on secondary sources, so each case keeps its gaps visible.",
+ "cases": [
+  {
+   "name": "German founding transfer",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "A founder studies abroad, forms ties with a foreign society, and returns with authority to found its local chapter.",
+   "techniques": [
+    "bt-154"
+   ]
+  },
+  {
+   "name": "Tomb break-in inventory",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "A rival order invades the hall and inventories its rooms, paintings, and mottoes, making the secret interior briefly legible.",
+   "techniques": [
+    "bt-143"
+   ]
+  },
+  {
+   "name": "Trust consolidation",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "Incorporation as a trust, followed by fourteen years of consolidation in the home city, converts a student society into a durable power holder.",
+   "techniques": [
+    "bt-148"
+   ]
+  },
+  {
+   "name": "Whitney-Stimson-Bundy chain",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "Office passes along a vertical chain: the secretary's hire succeeds him, and the next generation inherits posts in defense, state, and intelligence.",
+   "techniques": [
+    "bt-146"
+   ]
+  },
+  {
+   "name": "Iconoclasta protest",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "With the university press closed to free mention, critics publish a single-issue paper accusing the order of controlling the university's money and press.",
+   "techniques": [
+    "bt-150"
+   ]
+  },
+  {
+   "name": "Skeleton parallel",
+   "book": 11,
+   "pages": [
+    1,
+    1
+   ],
+   "pattern": "The regent-degree skeleton with crown and sword matches the tomb motto: fool or wise, beggar or king, all equal in death.",
+   "techniques": [
+    "bt-153"
+   ]
+  }
+ ],
+ "gaps": [
+  "The article is a translation of conspiratorial secondary literature; claims rest on cited books and researchers rather than documents shown in the text.",
+  "Several identifications and transfers are asserted without primary evidence in the text.",
+  "The extracted text carries website navigation and reference apparatus around the article body.",
+  "Ritual detail is limited to rooms, mottoes, and the initiation name; procedures are not described."
+ ]
+}

@@ -151,6 +151,14 @@ CASES = [
     ('why is forbidden knowledge engraved on metal or stone', 'bt-139'),
     ('how does a written charter transmit authority to found lodges', 'bt-140'),
     ('how are archangels organized by sefirah tarot element and color', 'bt-141'),
+    ('how many juniors do seniors choose each year for the next group', 'bt-142'),
+    ('how does a windowless stone hall with numbered rooms seal the meetings', 'bt-143'),
+    ('why does the member say he cannot speak rather than will not', 'bt-144'),
+    ('how is a new name given at initiation', 'bt-145'),
+    ('how do vertical chains carry office and loyalty across generations', 'bt-146'),
+    ('how does incorporation as a trust give the order a legal shell', 'bt-148'),
+    ('how does hegelian thesis against antithesis end in the absolute state', 'bt-149'),
+    ('how does the skeleton teach that rich and poor are equal in death', 'bt-153'),
 ]
 
 

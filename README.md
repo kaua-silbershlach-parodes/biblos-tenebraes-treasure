@@ -8,7 +8,7 @@ published — only the totals and the sector structure. See
 
 The library is read one book at a time, smallest first. Each book becomes a
 set of technique cards in `corpus.json`, and the engine ranks those cards
-against a plain-words question. Ten books are in: 141 techniques.
+against a plain-words question. Eleven books are in: 154 techniques.
 
 ## The engine
 
@@ -158,9 +158,23 @@ evidence gaps kept visible.
   Three-Temple Mapping, Sevenfold Ascent Mapping, Guardian-Spirit Quest,
   Pictographic Degree Records.
 
+## Techniques from the eleventh book — Post-modern Satanism / 1832 - Skull and Bones
+
+The single 1832 - Skull and Bones entry was read whole and converted into
+sentence-level chunks (`data/book11_chunks.json`). Its cases are
+catalogued in `data/skull_cases.json` (6 cases) — claims in derived
+words, with evidence gaps kept visible.
+
+- **Book 11** — Post-modern Satanism / 1832 - Skull and Bones, 1 page,
+  265 chunks, 13 techniques: Fifteen-Member Intake, The Tomb Hall,
+  Silence as Inability, Initiation Name, Vertical Chains of Influence,
+  Family Roster, Trust Incorporation, Controlled Conflict Dialectic,
+  Closed Press, Foundation Fronts, Land-Grant Capture, Death-Equality
+  Skeleton, Genealogical Descent.
+
 ## The crossing — what forms between the books
 
-`tools/cross_books.py` embeds every technique card and measures the 8,761
+`tools/cross_books.py` embeds every technique card and measures the 10,594
 cross-book pairs (`data/crossing.json`). Six bridges form:
 
 - **The sealed boundary** — the rite opens and closes with a banishing;
@@ -215,10 +229,10 @@ The ten books, turned on the engine again:
 
 ## Verified
 
-- Local engine: 282/282 known questions rank their technique first, under
+- Local engine: 298/298 known questions rank their technique first, under
   both models.
 - Reading control (`tools/reading_control.py`): every one of the first
-  book's 46 chunks is mapped to a phase or declared, every one of the 141
+  book's 46 chunks is mapped to a phase or declared, every one of the 154
   cards is supported by its own provenance chunks in its own book, and
   every named tool appears in the chunks its phase cites — PASS.
 - Full Oracle suite (`tests/run_full_suite_linux.py`, the same suite that
