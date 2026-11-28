@@ -98,6 +98,24 @@ def evidence_tier(score):
     return "weak"
 
 
+# Compartments: no stage holds the whole picture. Intake admits and
+# bounds; reading embeds; judging ranks scores against ids only;
+# reporting prints lineage. Each boundary validates its input and
+# fails closed, so a broken stage cannot leak into the next.
+def intake(top):
+    if top < 1 or top > 15:
+        print("intake is bounded: --top must be between 1 and 15")
+        return False
+    return True
+
+
+def judge(scores, top):
+    if scores is None or len(scores) == 0 or not np.isfinite(scores).all():
+        print("judging refused: scores outside the seal")
+        return None
+    return np.argsort(-scores)[:top]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("query", help="the question to match against the techniques")
@@ -147,8 +165,7 @@ def main():
     # Book 11's Fifteen-Member Intake, applied to the engine itself:
     # intake is bounded — at most fifteen results are admitted, and
     # asking for more fails closed instead of widening the intake.
-    if args.top < 1 or args.top > 15:
-        print("intake is bounded: --top must be between 1 and 15")
+    if not intake(args.top):
         return 1
 
     session = load_session(MODELS[args.model])
@@ -190,7 +207,9 @@ def main():
         doc_vecs = embed_cached(session, args.model, [c["text"] for c in chunks])
         doc_vecs = doc_vecs / np.linalg.norm(doc_vecs, axis=1, keepdims=True)
         scores = doc_vecs @ query_vec
-        order = np.argsort(-scores)[: args.top]
+        order = judge(scores, args.top)
+        if order is None:
+            return 1
         for rank, idx in enumerate(order, 1):
             c = chunks[idx]
             print(f"{rank}. [chunk {c['id']} · page {c['page']} · {chunk_path}] {scores[idx]:.3f}")
@@ -221,7 +240,9 @@ def main():
     doc_vecs = doc_vecs / np.linalg.norm(doc_vecs, axis=1, keepdims=True)
     scores = doc_vecs @ query_vec
 
-    order = np.argsort(-scores)[: args.top]
+    order = judge(scores, args.top)
+    if order is None:
+        return 1
     for rank, idx in enumerate(order, 1):
         item = corpus[idx]
         # Book 11's Genealogical Descent: every result names its lineage.

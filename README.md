@@ -215,6 +215,10 @@ The second book's techniques, turned on the engine that carries them:
 - **Sealing and Oath Binding** → the embedding cache is used only
   under its seal: right shape, finite values, no empty rows; a broken
   seal re-embeds instead of trusting the cache.
+- **Compartments** → no stage holds the whole picture: intake admits
+  and bounds, reading embeds, judging ranks scores against ids only,
+  reporting prints lineage; each boundary validates its input and
+  fails closed.
 
 The ten books, turned on the engine again:
 
