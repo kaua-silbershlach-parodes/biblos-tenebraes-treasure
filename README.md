@@ -236,6 +236,9 @@ The eleventh book, turned on the engine:
   entry is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
+- **Silence as Inability** → an empty ranking speaks: the database
+  engine names the empty result instead of passing in silence. The
+  intake bound holds there too.
 
 ## Verified
 

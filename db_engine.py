@@ -60,6 +60,11 @@ def connect():
 
 
 def print_ranking(rows):
+    # Book 11's Silence as Inability: an empty ranking speaks — it
+    # names the empty result instead of passing in silence.
+    if not rows:
+        print("no results: the ranking is empty")
+        return
     for i, (tid, title, sim) in enumerate(rows, 1):
         print(f"{i}. [{tid}] {title} — {float(sim):.4f}")
 
@@ -174,6 +179,10 @@ def main():
     )
     ap.add_argument("--top", type=int, default=3)
     args = ap.parse_args()
+
+    # Book 11's Fifteen-Member Intake: bounded intake, fail closed.
+    if args.top < 1 or args.top > 15:
+        ap.error("intake is bounded: --top must be between 1 and 15")
 
     if args.mode == "rest":
         mode_rest(args.top)
