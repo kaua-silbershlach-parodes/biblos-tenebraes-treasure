@@ -104,6 +104,31 @@ def main():
     lines.append(f"The crossing holds {len(crossing.get('pairs', [])):,} pairs across "
                  f"{len(crossing.get('bridges', []))} bridges, measured from the corpus itself.")
     lines.append("")
+    lines.append("## Use cases — questions and results")
+    lines.append("")
+    use_cases = [
+        ("ask the corpus a question",
+         [sys.executable, "engine.py", "how do I refuse unknown routes by default", "--top", "3"],
+         'python engine.py "how do I refuse unknown routes by default" --top 3'),
+        ("find the exact passage in one book",
+         [sys.executable, "engine.py", "how does the skeleton teach that rich and poor are equal in death", "--bookN", "11", "--top", "3"],
+         'python engine.py "how does the skeleton teach that rich and poor are equal in death" --bookN 11 --top 3'),
+        ("hold the opposing reading in the same run",
+         [sys.executable, "engine.py", "how do I refuse unknown routes by default", "--both", "--top", "3"],
+         'python engine.py "how do I refuse unknown routes by default" --both --top 3'),
+    ]
+    for i, (title, cmd, shown) in enumerate(use_cases, 1):
+        run = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+        lines.append(f"### Use case {i} — {title}")
+        lines.append("")
+        lines.append("```bash")
+        lines.append(shown)
+        lines.append("```")
+        lines.append("")
+        lines.append("```text")
+        lines.append(run.stdout.strip())
+        lines.append("```")
+        lines.append("")
     lines.append("## Cases — three tests")
     lines.append("")
     lines.append("Every case binds real technique cards and real pages, checked by")

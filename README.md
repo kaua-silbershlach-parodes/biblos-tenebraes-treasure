@@ -33,6 +33,48 @@ The same Oracle-powered engine used across A Elite Estrangeira projects:
 
 The crossing holds 0 pairs across 6 bridges, measured from the corpus itself.
 
+## Use cases — questions and results
+
+### Use case 1 — ask the corpus a question
+
+```bash
+python engine.py "how do I refuse unknown routes by default" --top 3
+```
+
+```text
+1. [bt-01] Banishing Frame — 0.822 · book 1 · 01-traditional-satanism/Demonologia/Lilith/book-1
+2. [bt-64] Invented Geography Test — 0.820 · book 6 · 02-luciferianism/Maçonaria/book-6
+3. [bt-139] Durable-Media Preservation — 0.819 · book 8 · 02-luciferianism/Maçonaria/book-8
+Evidence: strong
+```
+
+### Use case 2 — find the exact passage in one book
+
+```bash
+python engine.py "how does the skeleton teach that rich and poor are equal in death" --bookN 11 --top 3
+```
+
+```text
+1. [chunk 177 · page 1 · 04-post-modern-satanism/1832 - Skull and Bones/book-11] 0.843
+2. [chunk 51 · page 1 · 04-post-modern-satanism/1832 - Skull and Bones/book-11] 0.815
+3. [chunk 66 · page 1 · 04-post-modern-satanism/1832 - Skull and Bones/book-11] 0.813
+Evidence: strong
+```
+
+### Use case 3 — hold the opposing reading in the same run
+
+```bash
+python engine.py "how do I refuse unknown routes by default" --both --top 3
+```
+
+```text
+1. [bt-01] Banishing Frame — 0.822 · book 1 · 01-traditional-satanism/Demonologia/Lilith/book-1
+2. [bt-64] Invented Geography Test — 0.820 · book 6 · 02-luciferianism/Maçonaria/book-6
+3. [bt-139] Durable-Media Preservation — 0.819 · book 8 · 02-luciferianism/Maçonaria/book-8
+Evidence: strong
+Second reading (minilm): top bt-131 — disagrees
+```
+
 ## Cases — three tests
 
 Every case binds real technique cards and real pages, checked by
