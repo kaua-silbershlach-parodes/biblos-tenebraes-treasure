@@ -188,6 +188,14 @@ python -c "measure data/techniques.dmp"
 dump bytes: 217923584
 ```
 
+## Reading the books
+
+The library is read, not only ranked. Book 2, page 211, chunks
+9478–9480, describes a child of 3 or 4 put on a ride after pain,
+which "created dissociation from the pain" alongside a programming
+script — the book's claim, catalogued as a claim. The full passage
+lives in `data/book2_chunks.json` and in the source library.
+
 ## Cases — three tests
 
 Every case binds real technique cards and real pages, checked by
