@@ -106,17 +106,27 @@ def main():
     lines.append("")
     lines.append("## Use cases — questions and results")
     lines.append("")
-    use_cases = [
-        ("ask the corpus a question",
-         [sys.executable, "engine.py", "how do I refuse unknown routes by default", "--top", "3"],
-         'python engine.py "how do I refuse unknown routes by default" --top 3'),
-        ("find the exact passage in one book",
-         [sys.executable, "engine.py", "how does the skeleton teach that rich and poor are equal in death", "--bookN", "11", "--top", "3"],
-         'python engine.py "how does the skeleton teach that rich and poor are equal in death" --bookN 11 --top 3'),
-        ("hold the opposing reading in the same run",
-         [sys.executable, "engine.py", "how do I refuse unknown routes by default", "--both", "--top", "3"],
-         'python engine.py "how do I refuse unknown routes by default" --both --top 3'),
-    ]
+    sys.path.insert(0, os.path.join(ROOT, "tests"))
+    from run_engine_test import CASES
+    book_of = {c["id"]: c.get("book") for c in corpus}
+    first_question = {}
+    for question, tid in CASES:
+        book = book_of.get(tid)
+        if book and book not in first_question:
+            first_question[book] = (question, tid)
+    use_cases = []
+    for n in range(1, 12):
+        question, tid = first_question[n]
+        use_cases.append((
+            f"book {n} — {BOOK_SECTORS[n]}",
+            [sys.executable, "engine.py", question, "--bookN", str(n), "--top", "3"],
+            f'python engine.py "{question}" --bookN {n} --top 3'))
+    use_cases.append((
+        "the whole dump, measured",
+        [sys.executable, "-c",
+         "import os,re; d=open('data/techniques.dmp','rb'); h=d.read(200); "
+         "print('dump bytes:', int(re.search(rb'size (\\d+)', h).group(1)) if h.startswith(b'version https://git-lfs') else os.path.getsize('data/techniques.dmp'))"],
+        'python -c "measure data/techniques.dmp"'))
     for i, (title, cmd, shown) in enumerate(use_cases, 1):
         run = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
         lines.append(f"### Use case {i} — {title}")
