@@ -18,11 +18,21 @@
   16,
   17,
   18,
-  19
+  19,
+  20
  ],
  "model": "e5",
- "pairs_measured": 30588,
+ "pairs_measured": 33903,
  "strongest_pairs": [
+  {
+   "score": 0.928,
+   "a": "bt-210",
+   "a_title": "Know Yourself First",
+   "a_book": 16,
+   "b": "bt-256",
+   "b_title": "Knowledge of the Self First",
+   "b_book": 20
+  },
   {
    "score": 0.926,
    "a": "bt-01",
@@ -58,15 +68,6 @@
    "b": "bt-123",
    "b_title": "Correspondence-Table Method",
    "b_book": 10
-  },
-  {
-   "score": 0.9,
-   "a": "bt-01",
-   "a_title": "Banishing Frame",
-   "a_book": 1,
-   "b": "bt-245",
-   "b_title": "Clean Before Use",
-   "b_book": 19
   },
   {
    "score": 0.9,
@@ -106,6 +107,15 @@
   },
   {
    "score": 0.899,
+   "a": "bt-01",
+   "a_title": "Banishing Frame",
+   "a_book": 1,
+   "b": "bt-245",
+   "b_title": "Clean Before Use",
+   "b_book": 19
+  },
+  {
+   "score": 0.899,
    "a": "bt-22",
    "a_title": "Secrecy Discipline",
    "a_book": 2,
@@ -114,22 +124,13 @@
    "b_book": 15
   },
   {
-   "score": 0.897,
-   "a": "bt-170",
-   "a_title": "Emotional Charge Activates",
-   "a_book": 13,
-   "b": "bt-222",
-   "b_title": "Emotional Charge by Design",
-   "b_book": 17
-  },
-  {
-   "score": 0.897,
-   "a": "bt-188",
-   "a_title": "Self-Inventory and Natural Fit",
-   "a_book": 14,
-   "b": "bt-195",
-   "b_title": "Principles over Inventory",
-   "b_book": 15
+   "score": 0.898,
+   "a": "bt-254",
+   "a_title": "Mastery Through Repetition",
+   "a_book": 19,
+   "b": "bt-257",
+   "b_title": "Continuous Self-Improvement",
+   "b_book": 20
   }
  ],
  "bridges": [

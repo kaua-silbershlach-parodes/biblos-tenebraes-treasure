@@ -59,7 +59,11 @@ def main():
                  ("intake", "route", "judge", "evidence_tier", "main"))
     check("five stages stand", stages)
 
-    total = 22
+    # Book 20's Recognize Your Errors: a non-text intention is an
+    # error the intake recognizes and refuses, never answers.
+    check("intake refuses non-text intention", engine.intake(None, 3) is False)
+
+    total = 23
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

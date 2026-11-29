@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 20):
+    for n in range(1, 21):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,13 +98,22 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the nineteen-book roster is complete or the search")
+    lines.append("- **Family Roster** → the twenty-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
     lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
     lines.append("  engine names the empty result instead of passing in silence. The")
     lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("### Book 20 · Luciferianism / 2003 - Assembly of Light Bearers")
+    lines.append("")
+    lines.append("- **Recognize Your Errors** → a non-text intention is an error")
+    lines.append("  the intake recognizes and refuses; the fault test measures it.")
+    lines.append("- **Adversary as Friction** → fault injection is the friction")
+    lines.append("  against the engine's boundaries that drives its evolution.")
+    lines.append("- **Audit** → 11 of 13 techniques applied to the whole project;")
+    lines.append("  2 audited not applicable without inventing features.")
     lines.append("")
     lines.append("### Book 19 · Basic Books")
     lines.append("")
