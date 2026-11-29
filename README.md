@@ -74,12 +74,20 @@ book by book:
 - **Audit** → 11 of 13 techniques applied to the whole project;
   2 audited not applicable without inventing features.
 
-### Book 31 · Traditional Satanism / Demonologia
+### Books 24, 26, 31 · Traditional Satanism / Demonologia
 
-- **Systematic Work Requirement** → the book cycle proceeds
-  systematically, one verified unit at a time.
-- **Audit** → 10 of 13 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
+- **Systematic Work Requirement** (Book 31) → the book cycle
+  proceeds systematically, one verified unit at a time.
+- **First Impression Verified** (Book 26) → the first ranking
+  is checked by the second model in `--both`.
+- **Zones Cannot Overlap** (Book 24) → the two newest books
+  hold distinct territories, never the same path; the fault
+  test measures it.
+- **Will Test Governs Control** (Book 24) → the reading
+  control's test governs whether a card stands.
+- **Audit** → Book 31: 10 of 13 applied, 3 not applicable;
+  Book 26: 8 of 15 applied, 7 not applicable; Book 24: 11 of
+  14 applied, 3 not applicable — without inventing features.
 
 ### Book 30 · Post-modern Satanism / Chaos Magick
 
@@ -95,42 +103,44 @@ book by book:
 - **Audit** → 9 of 12 techniques applied to the whole project;
   3 audited not applicable without inventing features.
 
-### Book 28 · Post-modern Satanism / 1980 - O9A
+### Books 21, 22, 27, 28 · Post-modern Satanism / 1980 - O9A
 
-- **Sequence Gives Path Model** → routing gives the path model
-  before any reading begins.
-- **Audit** → 11 of 14 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
+- **Sequence Gives Path Model** (Book 28) → routing gives the
+  path model before any reading begins.
+- **Finite Representation Limit** (Book 27) → evidence tiers
+  name what a finite score cannot claim; weak attraction is
+  printed weak.
+- **Judged Individually** (Book 22) → the newest book routes
+  on its own audit, and an unregistered book is refused on
+  its own; the fault test measures both.
+- **Method That Produces Results** (Book 22) → this section
+  exists only where the method produced a measured result.
+- **Most Delude Themselves** (Book 21) → a zero score is named
+  weak by both engines, never dressed as a finding; the
+  fault test measures it.
+- **Reality Cannot Be Taught** (Book 21) → every claim here is
+  experienced on the real engine before it is written.
+- **Audit** → Book 28: 11 of 14 applied, 3 not applicable;
+  Book 27: 12 of 14 applied, 2 not applicable; Book 22: 10
+  of 15 applied, 5 not applicable; Book 21: 12 of 15 applied,
+  3 not applicable — without inventing features.
 
-### Book 27 · Post-modern Satanism / 1980 - O9A
+### Books 17, 25 · Traditional Satanism / - Outros
 
-- **Finite Representation Limit** → evidence tiers name what a
-  finite score cannot claim; weak attraction is printed weak.
-- **Audit** → 12 of 14 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
-
-### Book 26 · Traditional Satanism / Demonologia
-
-- **First Impression Verified** → the first ranking is checked
-  by the second model in `--both`.
-- **Audit** → 8 of 15 techniques applied to the whole project;
-  7 audited not applicable without inventing features.
-
-### Book 25 · Traditional Satanism / - Outros
-
-- **Formula Matched to Purpose** → every card is catalogued by
-  book and sector, matched to its source.
-- **Audit** → 7 of 14 techniques applied to the whole project;
-  7 audited not applicable without inventing features.
-
-### Book 24 · Traditional Satanism / Demonologia
-
-- **Zones Cannot Overlap** → the two newest books hold distinct
-  territories, never the same path; the fault test measures it.
-- **Will Test Governs Control** → the reading control's test
-  governs whether a card stands.
-- **Audit** → 11 of 14 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
+- **Formula Matched to Purpose** (Book 25) → every card is
+  catalogued by book and sector, matched to its source.
+- **Present-Tense Formula** (Book 17) → the engine reports
+  the measured present state of every ranking, never a
+  promised future state.
+- **One Formula Until Satisfied** (Book 17) → one verification
+  per unit: the next unit starts only when the current one
+  is proven.
+- **Small Targets First** (Book 17) → hardening aims at the
+  engine's own code first; grand objectives wait for larger
+  works.
+- **Audit** → Book 25: 7 of 14 applied, 7 not applicable;
+  Book 17: 9 of 12 applied, 3 not applicable — without
+  inventing features.
 
 ### Book 23 · To Organize
 
@@ -141,26 +151,6 @@ book by book:
   measures each card's support, so no card is mere repetition.
 - **Audit** → 10 of 12 techniques applied to the whole project;
   2 audited not applicable without inventing features.
-
-### Book 22 · Post-modern Satanism / 1980 - O9A
-
-- **Judged Individually** → the newest book routes on its own
-  audit, and an unregistered book is refused on its own; the
-  fault test measures both.
-- **Method That Produces Results** → this section exists only
-  where the method produced a measured result.
-- **Audit** → 10 of 15 techniques applied to the whole project;
-  5 audited not applicable without inventing features.
-
-### Book 21 · Post-modern Satanism / 1980 - O9A
-
-- **Most Delude Themselves** → a zero score is named weak by
-  both engines, never dressed as a finding; the fault test
-  measures it.
-- **Reality Cannot Be Taught** → every claim here is experienced
-  on the real engine before it is written.
-- **Audit** → 12 of 15 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
 
 ### Book 20 · Luciferianism / 2003 - Assembly of Light Bearers
 
@@ -190,17 +180,6 @@ book by book:
   work so each stage can fail closed on its own boundary.
 - **Audit** → 9 of 12 techniques applied to the whole project;
   3 audited not applicable without inventing features.
-
-### Book 17 · Traditional Satanism / - Outros
-
-- **Present-Tense Formula** → the engine reports the measured
-  present state of every ranking, never a promised future state.
-- **One Formula Until Satisfied** → one verification per unit:
-  the next unit starts only when the current one is proven.
-- **Audit** → 9 of 12 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
-- **Small Targets First** → hardening aims at the engine's own
-  code first; grand objectives wait for larger works.
 
 ### Book 16 · Luciferianism / Gnosticismo
 
