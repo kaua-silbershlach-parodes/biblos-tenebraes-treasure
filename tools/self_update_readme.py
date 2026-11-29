@@ -134,7 +134,7 @@ def main():
     lines.append("")
     lines.append(f"- {len(brain['positions'])} particles, {len(clusters)} clusters")
     lines.append("")
-    lines.append("![Particle brain](data/particle_brain.svg)")
+    lines.append("![Particle brain](data/particle_brain.gif)")
     lines.append(f"- the largest cluster holds {len(biggest)} techniques: {', '.join(biggest[:6])}")
     lines.append("- investigating the dissociation claims of Book 2 (page 211):")
     lines.append("  Internal-World Structuring and Milieu Control sit inside that")
