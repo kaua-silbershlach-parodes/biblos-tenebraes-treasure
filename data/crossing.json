@@ -19,10 +19,11 @@
   17,
   18,
   19,
-  20
+  20,
+  21
  ],
  "model": "e5",
- "pairs_measured": 33903,
+ "pairs_measured": 37923,
  "strongest_pairs": [
   {
    "score": 0.928,
@@ -50,6 +51,15 @@
    "b": "bt-151",
    "b_title": "Foundation Fronts",
    "b_book": 11
+  },
+  {
+   "score": 0.909,
+   "a": "bt-168",
+   "a_title": "External and Internal Work",
+   "a_book": 13,
+   "b": "bt-271",
+   "b_title": "Internal Work Changes Perception",
+   "b_book": 21
   },
   {
    "score": 0.906,
@@ -122,15 +132,6 @@
    "b": "bt-197",
    "b_title": "Compartmented Local Secrecy",
    "b_book": 15
-  },
-  {
-   "score": 0.898,
-   "a": "bt-254",
-   "a_title": "Mastery Through Repetition",
-   "a_book": 19,
-   "b": "bt-257",
-   "b_title": "Continuous Self-Improvement",
-   "b_book": 20
   }
  ],
  "bridges": [

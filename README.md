@@ -28,13 +28,23 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the twenty-book roster is complete or the search
+- **Family Roster** → the twenty-one-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 21 · Post-modern Satanism / 1980 - O9A
+
+- **Most Delude Themselves** → a zero score is named weak by
+  both engines, never dressed as a finding; the fault test
+  measures it.
+- **Reality Cannot Be Taught** → every claim here is experienced
+  on the real engine before it is written.
+- **Audit** → 12 of 15 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
 
 ### Book 20 · Luciferianism / 2003 - Assembly of Light Bearers
 

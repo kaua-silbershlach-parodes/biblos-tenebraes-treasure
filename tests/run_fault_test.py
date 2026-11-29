@@ -63,7 +63,12 @@ def main():
     # error the intake recognizes and refuses, never answers.
     check("intake refuses non-text intention", engine.intake(None, 3) is False)
 
-    total = 23
+    # Book 21's Most Delude Themselves: a zero score is named weak
+    # by both engines, never dressed as a finding.
+    check("engine zero is weak", engine.evidence_tier(0.0) == "weak")
+    check("db zero is weak", db_engine.evidence_tier(0.0) == "weak")
+
+    total = 25
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 
