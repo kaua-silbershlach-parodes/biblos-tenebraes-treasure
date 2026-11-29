@@ -1,0 +1,185 @@
+{
+ "nodes": [
+  {
+   "id": "c0",
+   "type": "text",
+   "text": "Cluster 1: 9 techniques",
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c1",
+   "type": "text",
+   "text": "Cluster 2: 4 techniques",
+   "x": 320,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c2",
+   "type": "text",
+   "text": "Cluster 3: 2 techniques",
+   "x": 640,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c3",
+   "type": "text",
+   "text": "Cluster 4: 2 techniques",
+   "x": 960,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c4",
+   "type": "text",
+   "text": "Cluster 5: 2 techniques",
+   "x": 1280,
+   "y": 0,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c5",
+   "type": "text",
+   "text": "Cluster 6: 2 techniques",
+   "x": 0,
+   "y": 200,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c6",
+   "type": "text",
+   "text": "Cluster 7: 1 techniques",
+   "x": 320,
+   "y": 200,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c7",
+   "type": "text",
+   "text": "Cluster 8: 1 techniques",
+   "x": 640,
+   "y": 200,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c8",
+   "type": "text",
+   "text": "Cluster 9: 1 techniques",
+   "x": 960,
+   "y": 200,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c9",
+   "type": "text",
+   "text": "Cluster 10: 1 techniques",
+   "x": 1280,
+   "y": 200,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c10",
+   "type": "text",
+   "text": "Cluster 11: 1 techniques",
+   "x": 0,
+   "y": 400,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c11",
+   "type": "text",
+   "text": "Cluster 12: 1 techniques",
+   "x": 320,
+   "y": 400,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c12",
+   "type": "text",
+   "text": "Cluster 13: 1 techniques",
+   "x": 640,
+   "y": 400,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c13",
+   "type": "text",
+   "text": "Cluster 14: 1 techniques",
+   "x": 960,
+   "y": 400,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c14",
+   "type": "text",
+   "text": "Cluster 15: 1 techniques",
+   "x": 1280,
+   "y": 400,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c15",
+   "type": "text",
+   "text": "Cluster 16: 1 techniques",
+   "x": 0,
+   "y": 600,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c16",
+   "type": "text",
+   "text": "Cluster 17: 1 techniques",
+   "x": 320,
+   "y": 600,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c17",
+   "type": "text",
+   "text": "Cluster 18: 1 techniques",
+   "x": 640,
+   "y": 600,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c18",
+   "type": "text",
+   "text": "Cluster 19: 1 techniques",
+   "x": 960,
+   "y": 600,
+   "width": 280,
+   "height": 120
+  },
+  {
+   "id": "c19",
+   "type": "text",
+   "text": "Cluster 20: 1 techniques",
+   "x": 1280,
+   "y": 600,
+   "width": 280,
+   "height": 120
+  }
+ ],
+ "edges": []
+}
