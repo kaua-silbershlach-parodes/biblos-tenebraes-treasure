@@ -8,7 +8,7 @@ files (documents, data, audio, archives, shortcuts). Book
 names are not published — only the totals and the sector
 structure. See [LIBRARY_SECTORS.md](LIBRARY_SECTORS.md).
 
-## File types
+## The library
 
 Every entry in the library, by type. The PDFs are the books and
 feed the engine; the images are identified, not opened; the
@@ -46,9 +46,19 @@ The same Oracle-powered engine used across A Elite Estrangeira projects:
 - `tests/run_engine_test.py` — known questions that must rank their
   technique first, under both models.
 
-## The crossing — what forms between the books
+## The full library in Oracle
 
-The crossing holds 10,594 pairs across 6 bridges, measured from the corpus itself.
+The whole source library was read into the database, page by
+page: 626 PDFs, 65,387 pages, 119,914,698 characters, held as
+99,257 chunks with book and page provenance. Six PDFs are
+image-only and stay identified for a later OCR choice; 3,844
+library images are identified, not opened. The full text and
+its dump stay local; only the measurements are published here.
+
+Real-time search runs inside the database: the query is
+embedded in-database and ranked over the chunk vectors.
+Measured on the first 24,800 embedded chunks (E5): top scores
+0.849 to 0.867, warm queries at 114 to 181 ms.
 
 ## Use cases — questions and results
 
@@ -64,6 +74,19 @@ python engine.py "how does the skeleton teach that rich and poor are equal in de
 3. [chunk 66 · page 1 · 04-post-modern-satanism/1832 - Skull and Bones/book-11] 0.813
 Evidence: strong
 ```
+
+## The crossing — what forms between the books
+
+The crossing holds 10,594 pairs across 6 bridges, measured from the corpus itself.
+
+## Cases — three tests
+
+Every case binds real technique cards and real pages, checked by
+`tests/run_cases_test.py`:
+
+- `illuminati_cases.json`: 28 cases checked — PASS
+- `maconaria_cases.json`: 40 cases checked — PASS
+- `skull_cases.json`: 6 cases checked — PASS
 
 ## The particle brain
 
@@ -91,20 +114,6 @@ repels lightly, and clusters emerge from the settled positions
   Book 7, where the largest cluster first reaches 8; 154
   particles and 139 clusters after Book 10, largest 9.
 
-## The full library in Oracle
-
-The whole source library was read into the database, page by
-page: 626 PDFs, 65,387 pages, 119,914,698 characters, held as
-99,257 chunks with book and page provenance. Six PDFs are
-image-only and stay identified for a later OCR choice; 3,844
-library images are identified, not opened. The full text and
-its dump stay local; only the measurements are published here.
-
-Real-time search runs inside the database: the query is
-embedded in-database and ranked over the chunk vectors.
-Measured on the first 24,800 embedded chunks (E5): top scores
-0.849 to 0.867, warm queries at 114 to 181 ms.
-
 ## Reading the books
 
 The library is read, not only ranked. Book 2, page 211, chunks
@@ -112,15 +121,6 @@ The library is read, not only ranked. Book 2, page 211, chunks
 which "created dissociation from the pain" alongside a programming
 script — the book's claim, catalogued as a claim. The full passage
 lives in `data/book2_chunks.json` and in the source library.
-
-## Cases — three tests
-
-Every case binds real technique cards and real pages, checked by
-`tests/run_cases_test.py`:
-
-- `illuminati_cases.json`: 28 cases checked — PASS
-- `maconaria_cases.json`: 40 cases checked — PASS
-- `skull_cases.json`: 6 cases checked — PASS
 
 ## The engine applied to itself
 
