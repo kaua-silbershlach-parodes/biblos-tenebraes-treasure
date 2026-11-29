@@ -1,8 +1,8 @@
 # Biblos Tenebraes Treasure
 
 The Morningstar library of A Elite Estrangeira, turned into a searchable
-engine: **17,927 entries** across seven sectors, with **626 PDFs** (551 with
-a native text layer, 74 scanned/image, 1 unreadable). Book names are not
+engine: **17,927 entries** across seven sectors, with **626 PDFs** (620 with
+extracted text, 6 image-only). Book names are not
 published — only the totals and the sector structure. See
 [LIBRARY_SECTORS.md](LIBRARY_SECTORS.md).
 

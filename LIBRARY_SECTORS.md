@@ -144,14 +144,14 @@ aggregates. The machine-readable measurement is
 
 | Sector | Entries | Size | PDFs | PDF pages | Text | Scanned | Unreadable | Materialized dirs | Mirror dirs | Generated dirs | Max depth |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Traditional Satanism (base) | 177 | 973.3 MB | 164 | 19,652 | 137 | 27 | 0 | 27 | 0 | 0 | 3 |
-| Luciferianism (path of light) | 107 | 323.2 MB | 80 | 11,539 | 74 | 6 | 0 | 25 | 0 | 0 | 4 |
-| Modern Satanism (middle path) | 16,406 | 1,163.4 MB | 139 | 12,570 | 126 | 12 | 1 | 30 | 3,460 | 0 | 14 |
-| Post-modern Satanism (sinister path) | 225 | 517.2 MB | 151 | 9,449 | 133 | 18 | 0 | 43 | 0 | 0 | 4 |
+| Traditional Satanism (base) | 177 | 973.3 MB | 164 | 19,652 | 160 | 4 | 0 | 27 | 0 | 0 | 3 |
+| Luciferianism (path of light) | 107 | 323.2 MB | 80 | 11,539 | 80 | 0 | 0 | 25 | 0 | 0 | 4 |
+| Modern Satanism (middle path) | 16,406 | 1,163.4 MB | 139 | 12,632 | 138 | 1 | 0 | 30 | 3,460 | 0 | 14 |
+| Post-modern Satanism (sinister path) | 225 | 517.2 MB | 151 | 9,449 | 150 | 1 | 0 | 43 | 0 | 0 | 4 |
 | Basic books | 11 | 6.1 MB | 7 | 668 | 7 | 0 | 0 | 0 | 0 | 0 | 1 |
-| Magazines | 240 | 244.6 MB | 25 | 2,088 | 23 | 2 | 0 | 6 | 0 | 105 | 6 |
-| To organize | 759 | 487.6 MB | 60 | 9,359 | 51 | 9 | 0 | 5 | 0 | 54 | 8 |
-| **Library total** | **17,927** | **3,719.2 MB** | **626** | **65,325** | **551** | **74** | **1** | **136** | **3,460** | **159** | **14** |
+| Magazines | 240 | 244.6 MB | 25 | 2,088 | 25 | 0 | 0 | 6 | 0 | 105 | 6 |
+| To organize | 759 | 487.6 MB | 60 | 9,359 | 60 | 0 | 0 | 5 | 0 | 54 | 8 |
+| **Library total** | **17,927** | **3,719.2 MB** | **626** | **65,387** | **620** | **6** | **0** | **136** | **3,460** | **159** | **14** |
 
 Directory accounting: 3,762 directories = 7 sector roots + 136
 materialized library subfolders + 3,460 website-mirror archive
@@ -241,14 +241,14 @@ change.
 
 ## PDF types
 
-Of the 626 PDFs in the library, measured by extracting text from the first
-pages of each file:
+Of the 626 PDFs in the library, measured by extracting the full text of
+every page of each file (65,387 pages, 119,914,698 characters):
 
 | Type | PDFs | Share | Engine status |
 | --- | ---: | ---: | --- |
-| Text (native text layer) | 551 | 88.02% | Feeds the engine directly |
-| Scanned/image (no text layer) | 74 | 11.82% | Needs OCR before it can feed the engine |
-| Unreadable | 1 | 0.16% | Excluded until repaired |
+| Text (extracted) | 620 | 99.04% | Feeds the engine directly |
+| Scanned/image (no text layer) | 6 | 0.96% | Needs OCR before it can feed the engine |
+| Unreadable | 0 | 0% | — |
 | **PDF total** | **626** | **100%** | |
 
 ## Coverage
@@ -258,11 +258,11 @@ sector. Coverage is measured in books read and techniques extracted:
 
 | Measure | Count |
 | --- | ---: |
-| Books read | 10 |
-| Techniques extracted | 141 |
-| Sectors covered | 2 of 7 (Traditional Satanism, Luciferianism) |
-| Subfolders covered | Demonologia / Lilith; 1995 - Iluminattis (3 books); Maçonaria (6 books) |
-| Whole-book chunks | 65,148 |
+| Books read | 11 |
+| Techniques extracted | 154 |
+| Sectors covered | 3 of 7 (Traditional Satanism, Luciferianism, Post-modern Satanism) |
+| Subfolders covered | Demonologia / Lilith; 1995 - Iluminattis (3 books); Maçonaria (6 books); 1832 - Skull and Bones (1 book) |
+| Whole-book chunks | 65,413 |
 
 ## Scope and restrictions
 
