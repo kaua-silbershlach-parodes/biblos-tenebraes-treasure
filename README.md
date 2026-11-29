@@ -28,13 +28,23 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the seventeen-book roster is complete or the search
+- **Family Roster** → the eighteen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 18 · Post-modern Satanism / 2018 - BTF / Debates
+
+- **Sovereign Other Side** → the database engine governs itself
+  on its own stack, yet both sides name the same score alike;
+  the fault test measures the agreement.
+- **Division as Growth** → the engine's compartments divide the
+  work so each stage can fail closed on its own boundary.
+- **Audit** → 9 of 12 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
 
 ### Book 17 · Traditional Satanism / - Outros
 

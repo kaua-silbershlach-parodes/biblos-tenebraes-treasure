@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 18):
+    for n in range(1, 19):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,13 +98,23 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the seventeen-book roster is complete or the search")
+    lines.append("- **Family Roster** → the eighteen-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
     lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
     lines.append("  engine names the empty result instead of passing in silence. The")
     lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("### Book 18 · Post-modern Satanism / 2018 - BTF / Debates")
+    lines.append("")
+    lines.append("- **Sovereign Other Side** → the database engine governs itself")
+    lines.append("  on its own stack, yet both sides name the same score alike;")
+    lines.append("  the fault test measures the agreement.")
+    lines.append("- **Division as Growth** → the engine's compartments divide the")
+    lines.append("  work so each stage can fail closed on its own boundary.")
+    lines.append("- **Audit** → 9 of 12 techniques applied to the whole project;")
+    lines.append("  3 audited not applicable without inventing features.")
     lines.append("")
     lines.append("### Book 17 · Traditional Satanism / - Outros")
     lines.append("")

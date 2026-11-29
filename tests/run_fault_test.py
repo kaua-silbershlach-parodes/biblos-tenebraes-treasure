@@ -47,7 +47,13 @@ def main():
     check("db tier edge 0.50 moderate", db_engine.evidence_tier(0.50) == "moderate")
     check("db tier edge 0.499 weak", db_engine.evidence_tier(0.499) == "weak")
 
-    total = 18
+    # Book 18's Sovereign Other Side: the database engine governs
+    # itself, yet both sovereign sides name the same score alike.
+    for sample in (0.90, 0.60, 0.20):
+        check(f"tier agreement at {sample}",
+              engine.evidence_tier(sample) == db_engine.evidence_tier(sample))
+
+    total = 21
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

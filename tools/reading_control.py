@@ -29,7 +29,7 @@ def main():
     practices = json.load(open(os.path.join(ROOT, "practices.json")))
     chunks = json.load(open(os.path.join(ROOT, "data", "book_chunks.json")))
     chunk_sets = {1: {c["id"]: c for c in chunks}}
-    for n in range(2, 18):
+    for n in range(2, 19):
         path = os.path.join(ROOT, "data", f"book{n}_chunks.json")
         if os.path.exists(path):
             loaded = json.load(open(path))
