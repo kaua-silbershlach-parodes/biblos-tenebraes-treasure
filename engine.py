@@ -102,7 +102,12 @@ def evidence_tier(score):
 # bounds; reading embeds; judging ranks scores against ids only;
 # reporting prints lineage. Each boundary validates its input and
 # fails closed, so a broken stage cannot leak into the next.
-def intake(top):
+def intake(query, top):
+    # Book 13: a search runs only with its intention stated and its
+    # charge bounded — an empty question is refused, not answered.
+    if not query or not query.strip():
+        print("intake refused: a search needs a stated intention")
+        return False
     if top < 1 or top > 15:
         print("intake is bounded: --top must be between 1 and 15")
         return False
@@ -205,7 +210,7 @@ def main():
     # Book 11's Fifteen-Member Intake, applied to the engine itself:
     # intake is bounded — at most fifteen results are admitted, and
     # asking for more fails closed instead of widening the intake.
-    if not intake(args.top):
+    if not intake(args.query, args.top):
         return 1
 
     session = load_session(MODELS[args.model])

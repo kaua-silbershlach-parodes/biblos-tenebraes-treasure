@@ -45,6 +45,14 @@ book by book:
   checking instead of trusting that its pieces are present; no
   search runs on an unverified book.
 
+### Book 13 · Modern Satanism / 1966 - Church Of Satan
+
+- **Clear Intention** → intake admits a search only with its
+  intention stated: an empty question is refused, not answered.
+- **Three Factors** → a search runs only with its factors present:
+  the stated question, a chosen model, and a bounded charge
+  (`--top` between 1 and 15).
+
 ### The crossing between the books
 
 - **Two sides held in one frame** → results hold their own weakness:
