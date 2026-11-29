@@ -28,13 +28,22 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the sixteen-book roster is complete or the search
+- **Family Roster** → the seventeen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 17 · Traditional Satanism / - Outros
+
+- **Present-Tense Formula** → the engine reports the measured
+  present state of every ranking, never a promised future state.
+- **One Formula Until Satisfied** → one verification per unit:
+  the next unit starts only when the current one is proven.
+- **Small Targets First** → hardening aims at the engine's own
+  code first; grand objectives wait for larger works.
 
 ### Book 16 · Luciferianism / Gnosticismo
 

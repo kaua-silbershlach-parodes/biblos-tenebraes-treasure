@@ -15,10 +15,11 @@
   13,
   14,
   15,
-  16
+  16,
+  17
  ],
  "model": "e5",
- "pairs_measured": 22272,
+ "pairs_measured": 24900,
  "strongest_pairs": [
   {
    "score": 0.914,
@@ -58,6 +59,15 @@
   },
   {
    "score": 0.9,
+   "a": "bt-42",
+   "a_title": "Absorption and Demonization",
+   "a_book": 4,
+   "b": "bt-226",
+   "b_title": "Ignored God Becomes Demon",
+   "b_book": 17
+  },
+  {
+   "score": 0.9,
    "a": "bt-80",
    "a_title": "Media Trigger Catalog (Claimed)",
    "a_book": 7,
@@ -85,6 +95,15 @@
   },
   {
    "score": 0.897,
+   "a": "bt-170",
+   "a_title": "Emotional Charge Activates",
+   "a_book": 13,
+   "b": "bt-222",
+   "b_title": "Emotional Charge by Design",
+   "b_book": 17
+  },
+  {
+   "score": 0.897,
    "a": "bt-188",
    "a_title": "Self-Inventory and Natural Fit",
    "a_book": 14,
@@ -109,24 +128,6 @@
    "b": "bt-183",
    "b_title": "Doubt Accumulation",
    "b_book": 14
-  },
-  {
-   "score": 0.893,
-   "a": "bt-70",
-   "a_title": "Assessment Before Structuring (Claimed)",
-   "a_book": 7,
-   "b": "bt-96",
-   "b_title": "Plain-Sight Signaling (Claimed)",
-   "b_book": 9
-  },
-  {
-   "score": 0.893,
-   "a": "bt-166",
-   "a_title": "Clear Intention",
-   "a_book": 13,
-   "b": "bt-196",
-   "b_title": "Forked-Path Decision",
-   "b_book": 15
   }
  ],
  "bridges": [
