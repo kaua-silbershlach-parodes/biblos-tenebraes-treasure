@@ -16,22 +16,12 @@ feed the engine; the images are identified, not opened; the
 remaining files are loose documents, catalog data, audio,
 archives and shortcuts, measured and left as they are.
 
-| Type | Files | Size |
-| --- | ---: | ---: |
-| `.z` (mirror data) | 6,454 | 80.8 MB |
-| `.html` (mirror pages) | 6,403 | 146.9 MB |
-| `.jpg` | 2,152 | 28.7 MB |
-| `.png` | 1,215 | 202.6 MB |
-| `.pdf` | 626 | 2,843.9 MB |
-| `.gif` | 471 | 7.5 MB |
-| `.json` | 270 | 3.1 MB |
-| `.txt` | 57 | 19.4 MB |
-| `.jfif` | 40 | 6.8 MB |
-| `.js` | 20 | 0.5 MB |
-| `.url` | 18 | 0.0 MB |
-| `.rtf` | 18 | 2.2 MB |
-| All other types (101 extensions) | 183 | 376.8 MB |
-| **Total** | **17,927** | **3,719.2 MB** |
+By extension: `.z` 6,454 (80.8 MB), `.html` 6,403 (146.9 MB),
+`.jpg` 2,152 (28.7 MB), `.png` 1,215 (202.6 MB), `.pdf` 626
+(2,843.9 MB), `.gif` 471 (7.5 MB), `.json` 270 (3.1 MB),
+`.txt` 57 (19.4 MB), `.jfif` 40 (6.8 MB), `.js` 20 (0.5 MB),
+`.url` 18, `.rtf` 18 (2.2 MB), and 183 files across 101 other
+extensions (376.8 MB) — 17,927 files, 3,719.2 MB in total.
 
 The library is read one book at a time, smallest first. Each book becomes a
 set of technique cards in `corpus.json`, and the engine ranks those cards
