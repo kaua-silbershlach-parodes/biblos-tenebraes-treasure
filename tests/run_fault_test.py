@@ -68,7 +68,12 @@ def main():
     check("engine zero is weak", engine.evidence_tier(0.0) == "weak")
     check("db zero is weak", db_engine.evidence_tier(0.0) == "weak")
 
-    total = 25
+    # Book 22's Judged Individually: the newest book routes on its
+    # own audit, and an unregistered book is refused on its own.
+    check("book 22 routes", engine.route(22) is not None)
+    check("book 99 refused", engine.route(99) is None)
+
+    total = 27
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

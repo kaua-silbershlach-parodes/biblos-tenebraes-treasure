@@ -12,7 +12,7 @@ def main():
     practices = json.load(open(os.path.join(ROOT, "practices.json")))
     chunks = json.load(open(os.path.join(ROOT, "data", "book_chunks.json")))
     chunk_sets = {1: {c["id"] for c in chunks}}
-    for n in range(2, 22):
+    for n in range(2, 23):
         path = os.path.join(ROOT, "data", f"book{n}_chunks.json")
         if os.path.exists(path):
             chunk_sets[n] = {c["id"] for c in json.load(open(path))}
@@ -47,6 +47,7 @@ def main():
             (19, "05-basic-books"),
             (20, "02-luciferianism"),
             (21, "04-post-modern-satanism"),
+            (22, "04-post-modern-satanism"),
         }
         for c in corpus
     ))
