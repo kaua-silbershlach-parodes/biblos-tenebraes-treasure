@@ -25,7 +25,7 @@ The books' techniques, turned on the engine that carries them:
   fails closed.
 - **Fifteen-Member Intake** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → the eleven-book roster is complete or the search
+- **Family Roster** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → the twelve-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → every technique result names its
   lineage: the book it descends from, beside its full sector path.

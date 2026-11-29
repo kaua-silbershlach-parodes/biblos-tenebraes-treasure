@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 12):
+    for n in range(1, 13):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -95,7 +95,7 @@ def main():
     lines.append("  fails closed.")
     lines.append("- **Fifteen-Member Intake** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → the eleven-book roster is complete or the search")
+    lines.append("- **Family Roster** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → the twelve-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")

@@ -10,13 +10,14 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "model": "e5",
- "pairs_measured": 10594,
+ "pairs_measured": 11826,
  "strongest_pairs": [
   {
-   "score": 0.915,
+   "score": 0.914,
    "a": "bt-17",
    "a_title": "Front Structures and Proxies",
    "a_book": 2,
