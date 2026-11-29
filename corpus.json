@@ -6183,5 +6183,293 @@
     89
    ]
   }
+ },
+ {
+  "id": "bt-311",
+  "title": "Will Test Governs Control",
+  "text": "Control is decided by a test on the will, with a modifier per level from the second onward.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chunks": [
+    5,
+    7,
+    9,
+    21
+   ]
+  }
+ },
+ {
+  "id": "bt-312",
+  "title": "Pact Precondition",
+  "text": "Summoning requires the being already summoned before, controlled, and bound by a pact with the caster.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "chunks": [
+    4,
+    38,
+    47
+   ]
+  }
+ },
+ {
+  "id": "bt-313",
+  "title": "Service Bounded by Level",
+  "text": "Controlled service lasts one hour per level of the caster, then returns to its own plane.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chunks": [
+    2,
+    3,
+    5,
+    7
+   ]
+  }
+ },
+ {
+  "id": "bt-314",
+  "title": "Caster Death Ends It",
+  "text": "If the one who launched the working is killed, the summoned thing disappears immediately.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3
+   ],
+   "chunks": [
+    2,
+    6,
+    11,
+    14
+   ]
+  }
+ },
+ {
+  "id": "bt-315",
+  "title": "Levels Gate Power",
+  "text": "Workings are ordered by levels, higher levels carrying greater cost and effect.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chunks": [
+    2,
+    3,
+    5,
+    7
+   ]
+  }
+ },
+ {
+  "id": "bt-316",
+  "title": "Cost in Points and Time",
+  "text": "Each working states learning time, magic points, range, duration, and ingredients.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "chunks": [
+    3,
+    6,
+    8,
+    10
+   ]
+  }
+ },
+ {
+  "id": "bt-317",
+  "title": "Requisite Chain",
+  "text": "Higher workings require the lower working as a requisite first.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    4,
+    5
+   ],
+   "chunks": [
+    16,
+    66,
+    71,
+    95
+   ]
+  }
+ },
+ {
+  "id": "bt-318",
+  "title": "Zones Cannot Overlap",
+  "text": "Two protection zones cannot be overlapped, otherwise they destroy each other.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    3
+   ],
+   "chunks": [
+    43
+   ]
+  }
+ },
+ {
+  "id": "bt-319",
+  "title": "Maintaining Blocks Casting",
+  "text": "A character maintaining a zone cannot cast any working or recover points by meditation.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    4
+   ],
+   "chunks": [
+    77
+   ]
+  }
+ },
+ {
+  "id": "bt-320",
+  "title": "Portal Uncontrolled",
+  "text": "A portal admits uncontrolled hordes; the opener will not control the creatures that materialize.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    3
+   ],
+   "chunks": [
+    50
+   ]
+  }
+ },
+ {
+  "id": "bt-321",
+  "title": "Transformation Stages Timed",
+  "text": "Transformation proceeds in timed stages: mind first, then body, complete at thirty days.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    1,
+    2,
+    5
+   ],
+   "chunks": [
+    6,
+    28,
+    29,
+    30
+   ]
+  }
+ },
+ {
+  "id": "bt-322",
+  "title": "Interruption Leaves Marks",
+  "text": "Interrupting within twenty days does not cancel acquired points nor restore the original appearance.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    30
+   ]
+  }
+ },
+ {
+  "id": "bt-323",
+  "title": "Dialogue Without Future",
+  "text": "Dialogue may ask any kind of information, but the future cannot be known.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    33
+   ]
+  }
+ },
+ {
+  "id": "bt-324",
+  "title": "Cost of Learning",
+  "text": "Learning such workings grants a lasting diminishment, and each casting adds a point.",
+  "book": 24,
+  "sector": "01-traditional-satanism",
+  "subfolder": "Demonologia",
+  "path": "01-traditional-satanism/Demonologia/book-24",
+  "provenance": {
+   "pages": [
+    4,
+    5
+   ],
+   "chunks": [
+    65,
+    82,
+    83
+   ]
+  }
  }
 ]

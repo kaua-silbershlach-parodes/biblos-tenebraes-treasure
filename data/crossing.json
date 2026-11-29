@@ -22,10 +22,11 @@
   20,
   21,
   22,
-  23
+  23,
+  24
  ],
  "model": "e5",
- "pairs_measured": 45744,
+ "pairs_measured": 50084,
  "strongest_pairs": [
   {
    "score": 0.928,

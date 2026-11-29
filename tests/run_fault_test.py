@@ -81,7 +81,11 @@ def main():
     check("book 23 cards stand beside originals",
           bool(_b23) and all(c["provenance"]["chunks"] for c in _b23))
 
-    total = 28
+    # Book 24's Zones Cannot Overlap: the two newest books hold
+    # distinct territories, never the same path.
+    check("book routes do not overlap", engine.route(24) != engine.route(23))
+
+    total = 29
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 
