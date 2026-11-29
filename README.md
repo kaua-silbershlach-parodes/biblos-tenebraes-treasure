@@ -24,6 +24,23 @@ book by book:
   reporting prints lineage; each boundary validates its input and
   fails closed.
 
+### Books 1–10 · Traditional, Luciferianism and Masonry sectors
+
+- **Routing Before Retrieval** → `--only-book` narrows the search
+  before ranking; an unregistered book fails closed, named.
+- **Evidence Tiers** → scores are named strong, moderate, or
+  weak on every ranking path, never dressed above their tier.
+- **Duplicate Fingerprint Gate** → no two cards may stand as
+  near-duplicates; the structure test measures the closest pair.
+- **Missing Piece Named** → a missing book file or empty result
+  is named, not passed over in silence.
+- **Second Reading** → `--both` ranks with the second model and
+  prints the disagreement.
+- **Audit** → the whole-project audit applied routing, tiers, the
+  fingerprint gate, missing-piece naming, and the second reading;
+  the remaining techniques were audited not applicable without
+  inventing features.
+
 ### Book 11 · Post-modern Satanism / 1832 - Skull and Bones
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
@@ -36,13 +53,75 @@ book by book:
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
 
-### Books 25–34 · Batch 1
+### Book 34 · Traditional Satanism / Rituais
 
-- **Batch Routing** → every book of the batch routes on its own
-  audit, and the next unregistered book is refused; the fault
-  test measures both.
-- **Audit** → 95 of 131 techniques applied to the whole project;
-  36 audited not applicable without inventing features.
+- **Note Every Thought** → provenance records pages and chunks
+  for every card, so each claim can be examined later.
+- **Audit** → 8 of 11 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
+
+### Book 33 · Traditional Satanism / Demonologia / Lilith
+
+- **Close And Claim** → each book is closed with its tests
+  before the next one opens.
+- **Audit** → 9 of 11 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
+
+### Book 32 · Traditional Satanism / Demonologia / Belial
+
+- **Record Observations Daily** → every run records its
+  measured counts in this section.
+- **Audit** → 11 of 13 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
+
+### Book 31 · Traditional Satanism / Demonologia
+
+- **Systematic Work Requirement** → the book cycle proceeds
+  systematically, one verified unit at a time.
+- **Audit** → 10 of 13 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
+
+### Book 30 · Post-modern Satanism / Chaos Magick
+
+- **Only Requirement: Works** → tests gate every claim; only
+  measured results stand.
+- **Audit** → 10 of 14 techniques applied to the whole project;
+  4 audited not applicable without inventing features.
+
+### Book 29 · Post-modern Satanism / 2018 - BTF
+
+- **Opposition From Within** → `--both` prints the disagreement
+  inside the same run instead of hiding it.
+- **Audit** → 9 of 12 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
+
+### Book 28 · Post-modern Satanism / 1980 - O9A
+
+- **Sequence Gives Path Model** → routing gives the path model
+  before any reading begins.
+- **Audit** → 11 of 14 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
+
+### Book 27 · Post-modern Satanism / 1980 - O9A
+
+- **Finite Representation Limit** → evidence tiers name what a
+  finite score cannot claim; weak attraction is printed weak.
+- **Audit** → 12 of 14 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
+
+### Book 26 · Traditional Satanism / Demonologia
+
+- **First Impression Verified** → the first ranking is checked
+  by the second model in `--both`.
+- **Audit** → 8 of 15 techniques applied to the whole project;
+  7 audited not applicable without inventing features.
+
+### Book 25 · Traditional Satanism / - Outros
+
+- **Formula Matched to Purpose** → every card is catalogued by
+  book and sector, matched to its source.
+- **Audit** → 7 of 14 techniques applied to the whole project;
+  7 audited not applicable without inventing features.
 
 ### Book 24 · Traditional Satanism / Demonologia
 
