@@ -12,6 +12,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+import db_engine  # noqa: E402
 import engine  # noqa: E402
 
 
@@ -34,7 +35,10 @@ def main():
     check("None scores refused", engine.judge(None, 1) is None)
     check("infinite scores refused", engine.judge(np.array([np.inf]), 1) is None)
 
-    total = 10
+    check("db tier strong at 0.85", db_engine.evidence_tier(0.85) == "strong")
+    check("db tier weak at 0.30", db_engine.evidence_tier(0.30) == "weak")
+
+    total = 12
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

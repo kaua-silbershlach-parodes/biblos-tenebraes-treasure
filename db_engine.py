@@ -59,6 +59,16 @@ def connect():
     return oracledb.connect(user=USER, password=PW, dsn=DSN)
 
 
+def evidence_tier(score):
+    # Book 15's attraction, completed across the code: the pull of
+    # every ranking is measured and named, here as in engine.py.
+    if score >= 0.80:
+        return "strong"
+    if score >= 0.50:
+        return "moderate"
+    return "weak"
+
+
 def print_ranking(rows):
     # Book 11's Silence as Inability: an empty ranking speaks — it
     # names the empty result instead of passing in silence.
@@ -67,6 +77,10 @@ def print_ranking(rows):
         return
     for i, (tid, title, sim) in enumerate(rows, 1):
         print(f"{i}. [{tid}] {title} — {float(sim):.4f}")
+    top = float(rows[0][2])
+    print(f"Evidence: {evidence_tier(top)}")
+    if top < 0.35:
+        print("weak match: the top score is under 0.35")
 
 
 def mode_search(cur, query, model, top, fetch):
