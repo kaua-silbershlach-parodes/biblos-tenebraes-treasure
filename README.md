@@ -28,13 +28,21 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the twenty-four-book roster is complete or the search
+- **Family Roster** → the thirty-four-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Books 25–34 · Batch 1
+
+- **Batch Routing** → every book of the batch routes on its own
+  audit, and the next unregistered book is refused; the fault
+  test measures both.
+- **Audit** → 95 of 131 techniques applied to the whole project;
+  36 audited not applicable without inventing features.
 
 ### Book 24 · Traditional Satanism / Demonologia
 

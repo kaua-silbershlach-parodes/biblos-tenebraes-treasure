@@ -146,6 +146,16 @@ BOOK_PATHS = {
     22: "04-post-modern-satanism/1980 - O9A/book-22",
     23: "07-to-organize/book-23",
     24: "01-traditional-satanism/Demonologia/book-24",
+    25: "01-traditional-satanism/- Outros/book-25",
+    26: "01-traditional-satanism/Demonologia/book-26",
+    27: "04-post-modern-satanism/1980 - O9A/book-27",
+    28: "04-post-modern-satanism/1980 - O9A/book-28",
+    29: "04-post-modern-satanism/2018 - BTF/book-29",
+    30: "04-post-modern-satanism/Chaos Magick/book-30",
+    31: "01-traditional-satanism/Demonologia/book-31",
+    32: "01-traditional-satanism/Demonologia/Belial/book-32",
+    33: "01-traditional-satanism/Demonologia/Lilith/book-33",
+    34: "01-traditional-satanism/Rituais/book-34",
 }
 
 
@@ -155,7 +165,7 @@ def route(book_n):
     Book 11's Family Roster: the roster is complete or the search
     does not run — a book missing from the roster is named.
     """
-    roster = [n for n in range(1, 25) if n not in BOOK_PATHS]
+    roster = [n for n in range(1, 35) if n not in BOOK_PATHS]
     if roster:
         print(f"roster incomplete: book {roster[0]} has no registered path")
         return None

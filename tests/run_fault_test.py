@@ -85,7 +85,12 @@ def main():
     # distinct territories, never the same path.
     check("book routes do not overlap", engine.route(24) != engine.route(23))
 
-    total = 29
+    # Batch 1 (Books 25-34): every batch book routes on its own
+    # audit, and the next unregistered book is refused.
+    check("batch books 25-34 route", all(engine.route(n) is not None for n in range(25, 35)))
+    check("book 35 refused", engine.route(35) is None)
+
+    total = 31
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

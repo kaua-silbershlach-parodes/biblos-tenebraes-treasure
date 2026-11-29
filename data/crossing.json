@@ -23,10 +23,20 @@
   21,
   22,
   23,
-  24
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
  ],
  "model": "e5",
- "pairs_measured": 50084,
+ "pairs_measured": 100242,
  "strongest_pairs": [
   {
    "score": 0.928,
@@ -56,6 +66,15 @@
    "b_book": 11
   },
   {
+   "score": 0.913,
+   "a": "bt-254",
+   "a_title": "Mastery Through Repetition",
+   "a_book": 19,
+   "b": "bt-420",
+   "b_title": "Persistence Through Failure",
+   "b_book": 31
+  },
+  {
    "score": 0.909,
    "a": "bt-168",
    "a_title": "External and Internal Work",
@@ -63,6 +82,15 @@
    "b": "bt-271",
    "b_title": "Internal Work Changes Perception",
    "b_book": 21
+  },
+  {
+   "score": 0.908,
+   "a": "bt-257",
+   "a_title": "Continuous Self-Improvement",
+   "a_book": 20,
+   "b": "bt-420",
+   "b_title": "Persistence Through Failure",
+   "b_book": 31
   },
   {
    "score": 0.906,
@@ -83,58 +111,40 @@
    "b_book": 10
   },
   {
-   "score": 0.9,
-   "a": "bt-22",
-   "a_title": "Secrecy Discipline",
-   "a_book": 2,
-   "b": "bt-102",
-   "b_title": "Oath-Penalty Secrecy System (Claimed)",
-   "b_book": 9
+   "score": 0.905,
+   "a": "bt-379",
+   "a_title": "Hold Relevant Sigil",
+   "a_book": 28,
+   "b": "bt-425",
+   "b_title": "Sigil Memorization Threshold",
+   "b_book": 32
   },
   {
-   "score": 0.9,
-   "a": "bt-42",
-   "a_title": "Absorption and Demonization",
-   "a_book": 4,
-   "b": "bt-226",
-   "b_title": "Ignored God Becomes Demon",
-   "b_book": 17
+   "score": 0.904,
+   "a": "bt-192",
+   "a_title": "Invest, Then Release",
+   "a_book": 15,
+   "b": "bt-429",
+   "b_title": "Separate Then Integrate",
+   "b_book": 32
   },
   {
-   "score": 0.9,
-   "a": "bt-80",
-   "a_title": "Media Trigger Catalog (Claimed)",
-   "a_book": 7,
-   "b": "bt-96",
-   "b_title": "Plain-Sight Signaling (Claimed)",
-   "b_book": 9
+   "score": 0.903,
+   "a": "bt-317",
+   "a_title": "Requisite Chain",
+   "a_book": 24,
+   "b": "bt-413",
+   "b_title": "Systematic Work Requirement",
+   "b_book": 31
   },
   {
-   "score": 0.9,
-   "a": "bt-158",
-   "a_title": "Signed Daily, Not in Ceremony",
-   "a_book": 12,
-   "b": "bt-206",
-   "b_title": "Script Permission",
-   "b_book": 15
-  },
-  {
-   "score": 0.899,
-   "a": "bt-01",
-   "a_title": "Banishing Frame",
-   "a_book": 1,
-   "b": "bt-245",
-   "b_title": "Clean Before Use",
-   "b_book": 19
-  },
-  {
-   "score": 0.899,
-   "a": "bt-22",
-   "a_title": "Secrecy Discipline",
-   "a_book": 2,
-   "b": "bt-197",
-   "b_title": "Compartmented Local Secrecy",
-   "b_book": 15
+   "score": 0.902,
+   "a": "bt-426",
+   "a_title": "Let Vision Flow",
+   "a_book": 32,
+   "b": "bt-447",
+   "b_title": "Unforced Vision Arises",
+   "b_book": 34
   }
  ],
  "bridges": [
