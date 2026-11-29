@@ -64,8 +64,9 @@ def main():
                  card.get("text", ""), ""]
         if partners.get(card["id"]):
             lines.append("## Crossing")
+            titles = {c["id"]: c["title"] for c in corpus}
             for other in partners[card["id"]]:
-                lines.append(f"- [[{other}]]")
+                lines.append(f"- [[{other} {slug(titles.get(other, ''))}]]")
             lines.append("")
         if cases_of.get(card["id"]):
             lines.append("## Cases")

@@ -12,4 +12,4 @@ Book 4 · 01-traditional-satanism/Maçonaria/book-4
 Texts are read in layers: the original stratum is separated from later interpolations. What was inserted later is not allowed to speak for the source.
 
 ## Crossing
-- [[bt-125]]
+- [[bt-125 Encoded-Text-Reading]]
