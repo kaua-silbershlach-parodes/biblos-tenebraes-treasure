@@ -122,7 +122,8 @@ The books' techniques, turned on the engine that carries them:
   lineage: the book it descends from, beside its full sector path.
 - **Crossing, measured and refused** (the crossing between the books) → a cluster
   boost from the particle brain was tested against the known
-  questions: 107/149 against the base 146/149. The crossing
+  questions under both models: e5 107/149 against the base
+  146/149; MiniLM 147/149 against the base 146/149. The crossing
   informs the reading; it does not bend the ranking.
 - **Silence as Inability** (Book 11 · Post-modern Satanism / 1832 - Skull and Bones) → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
