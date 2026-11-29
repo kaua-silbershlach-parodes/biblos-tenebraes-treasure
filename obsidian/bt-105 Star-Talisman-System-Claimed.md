@@ -7,7 +7,7 @@ cluster: 92
 
 # Star Talisman System (Claimed)
 
-Book 9 · 02-luciferianism/1995 - Iluminattis/book-9
+[[Book 9]] · 02-luciferianism/1995 - Iluminattis/book-9
 
 Five- and six-pointed stars are classified by orientation and use: initiation mark, blazing star, protective charm, national emblem. Orientation decides the reading.
 

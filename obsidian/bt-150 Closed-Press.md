@@ -7,7 +7,7 @@ cluster: 135
 
 # Closed Press
 
-Book 11 · 04-post-modern-satanism/1832 - Skull and Bones/book-11
+[[Book 11]] · 04-post-modern-satanism/1832 - Skull and Bones/book-11
 
 Keep the institutional press closed to those who would name the order freely. When the campus press refuses the subject, critics must found their own single-issue publication to speak at all.
 

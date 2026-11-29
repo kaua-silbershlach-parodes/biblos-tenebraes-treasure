@@ -7,7 +7,7 @@ cluster: 109
 
 # Descent Stripping and Return
 
-Book 10 · 02-luciferianism/Maçonaria/book-10
+[[Book 10]] · 02-luciferianism/Maçonaria/book-10
 
 The candidate descends into lower conditions, accumulates distortions, then returns by surrendering those accretions level by level. Return is subtraction, not addition.
 

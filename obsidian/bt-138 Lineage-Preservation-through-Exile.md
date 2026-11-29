@@ -7,7 +7,7 @@ cluster: 124
 
 # Lineage Preservation through Exile
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 A sacred family line survives by flight, migration, guardianship of children, and settlement in new sacred geographies. Exile becomes the preservation vehicle.
 

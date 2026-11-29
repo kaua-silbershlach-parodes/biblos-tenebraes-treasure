@@ -7,7 +7,7 @@ cluster: 53
 
 # Septenary Correspondence
 
-Book 5 · 02-luciferianism/Maçonaria/book-5
+[[Book 5]] · 02-luciferianism/Maçonaria/book-5
 
 Seven organizes a correspondence system: planets, notes, colors, and stages of ascent align in sevens. The ascent curriculum climbs three, five, seven.
 

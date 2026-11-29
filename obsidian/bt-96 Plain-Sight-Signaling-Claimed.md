@@ -7,7 +7,7 @@ cluster: 1
 
 # Plain-Sight Signaling (Claimed)
 
-Book 9 · 02-luciferianism/1995 - Iluminattis/book-9
+[[Book 9]] · 02-luciferianism/1995 - Iluminattis/book-9
 
 The book reads public gestures in media as recognition signals among insiders, repeated until they build a collective effect. Catalogued as a claim; intent is inferred from pose, not documented.
 

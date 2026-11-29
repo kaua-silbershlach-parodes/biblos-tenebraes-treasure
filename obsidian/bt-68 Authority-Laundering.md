@@ -7,7 +7,7 @@ cluster: 66
 
 # Authority Laundering
 
-Book 6 · 02-luciferianism/Maçonaria/book-6
+[[Book 6]] · 02-luciferianism/Maçonaria/book-6
 
 A hoax launders authority by borrowing respected names, approvals, and imprints until the invention looks certified. Each borrowed endorsement is checked at its origin.
 

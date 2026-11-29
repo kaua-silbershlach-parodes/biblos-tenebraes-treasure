@@ -7,7 +7,7 @@ cluster: 6
 
 # Preservation through Catastrophe
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Sacred knowledge survives floods and collapse through chosen lineages, arks, pillars, and symbols. Catastrophe is the filter; transmission is the ark.
 

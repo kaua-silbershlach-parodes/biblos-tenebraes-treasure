@@ -7,6 +7,6 @@ cluster: 1
 
 # Internal-World Structuring (Claimed)
 
-Book 7 · 02-luciferianism/1995 - Iluminattis/book-7
+[[Book 7]] · 02-luciferianism/1995 - Iluminattis/book-7
 
 The book describes internal worlds organized with grids, maps, color codes, and balancing parts. Catalogued as a claim pattern; medical and physics assertions in the book lack controlled evidence.

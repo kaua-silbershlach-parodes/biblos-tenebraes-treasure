@@ -7,6 +7,6 @@ cluster: 2
 
 # Shared Visualization
 
-Book 1 · 01-traditional-satanism/Demonologia/Lilith/book-1
+[[Book 1]] · 01-traditional-satanism/Demonologia/Lilith/book-1
 
 Visualize the deity's form while chanting. A concrete image, held by every participant at once, gives the invocation a single shared target instead of scattered private impressions.

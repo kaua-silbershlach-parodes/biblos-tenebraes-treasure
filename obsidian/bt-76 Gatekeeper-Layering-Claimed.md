@@ -7,7 +7,7 @@ cluster: 71
 
 # Gatekeeper Layering (Claimed)
 
-Book 7 · 02-luciferianism/1995 - Iluminattis/book-7
+[[Book 7]] · 02-luciferianism/1995 - Iluminattis/book-7
 
 The book describes guard personas placed at successive depths that must be passed to reach deeper material. Catalogued as a claimed architecture, not a practice.
 

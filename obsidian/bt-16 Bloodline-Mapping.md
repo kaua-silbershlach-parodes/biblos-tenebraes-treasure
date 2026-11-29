@@ -7,7 +7,7 @@ cluster: 14
 
 # Bloodline Mapping
 
-Book 2 · 02-luciferianism/1995 - Iluminattis/book-2
+[[Book 2]] · 02-luciferianism/1995 - Iluminattis/book-2
 
 Trace power through descent, intermarriage, adoption-out, and surname changes rather than public office alone. A surname by itself proves nothing; the map is built from marriages and alliances across generations.
 

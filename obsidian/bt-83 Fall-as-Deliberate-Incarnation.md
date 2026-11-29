@@ -7,7 +7,7 @@ cluster: 73
 
 # Fall as Deliberate Incarnation
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 The descent of the Watchers is reframed as deliberate incarnation: a sacrificial entry into matter meant to awaken human consciousness, not a simple moral failure.
 

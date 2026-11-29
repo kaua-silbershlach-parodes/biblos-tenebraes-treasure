@@ -7,7 +7,7 @@ cluster: 18
 
 # Advisor Placement
 
-Book 2 · 02-luciferianism/1995 - Iluminattis/book-2
+[[Book 2]] · 02-luciferianism/1995 - Iluminattis/book-2
 
 Power sits with advisers, staff directors, foundation heads, and gatekeepers around presidents and institutions. Placing trusted people beside decision-makers steers outcomes without holding office.
 

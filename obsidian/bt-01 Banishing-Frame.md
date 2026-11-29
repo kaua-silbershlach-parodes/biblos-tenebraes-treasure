@@ -7,6 +7,6 @@ cluster: 7
 
 # Banishing Frame
 
-Book 1 · 01-traditional-satanism/Demonologia/Lilith/book-1
+[[Book 1]] · 01-traditional-satanism/Demonologia/Lilith/book-1
 
 Open and close every working with a banishing. The banishing clears the space before the rite begins and seals it again when the rite ends, so the work has a defined boundary in both directions.

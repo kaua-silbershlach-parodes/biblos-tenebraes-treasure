@@ -7,6 +7,6 @@ cluster: 77
 
 # Liminal Crossing
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Work at borders — desert, outside-space, the time between years — loosens fixed divisions between life and death, inside and outside. The threshold is where categories dissolve.

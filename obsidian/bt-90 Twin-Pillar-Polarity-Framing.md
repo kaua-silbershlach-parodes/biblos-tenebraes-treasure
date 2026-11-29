@@ -7,7 +7,7 @@ cluster: 78
 
 # Twin-Pillar Polarity Framing
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Paired poles such as the two lands, sun and moon, or the twin pillars frame the work, and the tension between them is the engine. Neither pole is abolished.
 

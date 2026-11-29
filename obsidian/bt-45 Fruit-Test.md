@@ -7,7 +7,7 @@ cluster: 43
 
 # Fruit Test
 
-Book 4 · 01-traditional-satanism/Maçonaria/book-4
+[[Book 4]] · 01-traditional-satanism/Maçonaria/book-4
 
 A teaching is judged by its fruits: the conduct and institutions it actually produces. Claims of purity do not survive a rotten harvest.
 

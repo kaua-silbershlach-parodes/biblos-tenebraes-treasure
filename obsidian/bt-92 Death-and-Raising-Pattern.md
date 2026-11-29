@@ -7,7 +7,7 @@ cluster: 80
 
 # Death-and-Raising Pattern
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 The master is lost, searched for, found under a marker, and raised: loss and recovery enact renewal. The raising completes what the death interrupted.
 

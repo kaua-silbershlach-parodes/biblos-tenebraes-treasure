@@ -7,6 +7,6 @@ cluster: 75
 
 # Threefold Spiritual Typology
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Human states are sorted threefold: material-bound, psychically awakening, and spiritually liberated, tied to Salt, Sulfur, and Mercury. The typology diagnoses where a person stands.

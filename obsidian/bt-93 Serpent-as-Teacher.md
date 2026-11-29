@@ -7,6 +7,6 @@ cluster: 81
 
 # Serpent as Teacher
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 The serpent is read as teacher and healing key rather than tempter only: serpent on the tree joins knowledge to cure. The symbol carries instruction for those who read it.

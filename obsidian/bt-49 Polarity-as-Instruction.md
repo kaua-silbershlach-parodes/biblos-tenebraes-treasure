@@ -7,6 +7,6 @@ cluster: 47
 
 # Polarity as Instruction
 
-Book 5 · 02-luciferianism/Maçonaria/book-5
+[[Book 5]] · 02-luciferianism/Maçonaria/book-5
 
 Polarity instructs by opposition: each pole teaches the nature of the other. The pair is a teaching device, not a war to be won by one side.

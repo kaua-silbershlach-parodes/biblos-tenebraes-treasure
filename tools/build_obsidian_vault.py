@@ -60,7 +60,7 @@ def main():
                  f"sector: {SECTORS.get(card.get('book'), '')}",
                  f"cluster: {cluster_of.get(card['id'], '')}", "---", "",
                  f"# {card['title']}", "",
-                 f"Book {card.get('book')} · {SECTORS.get(card.get('book'), '')}", "",
+                 f"[[Book {card.get('book')}]] · {SECTORS.get(card.get('book'), '')}", "",
                  card.get("text", ""), ""]
         if partners.get(card["id"]):
             lines.append("## Crossing")

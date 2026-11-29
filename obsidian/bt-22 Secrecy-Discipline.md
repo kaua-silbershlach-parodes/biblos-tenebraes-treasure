@@ -7,7 +7,7 @@ cluster: 20
 
 # Secrecy Discipline
 
-Book 2 · 02-luciferianism/1995 - Iluminattis/book-2
+[[Book 2]] · 02-luciferianism/1995 - Iluminattis/book-2
 
 Compartmentation, oral orders, memorized procedure, and respectable cover lives protect the structure. Defectors are punished or discredited so silence holds across generations.
 

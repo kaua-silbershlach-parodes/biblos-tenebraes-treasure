@@ -7,6 +7,6 @@ cluster: 54
 
 # Eightfold Conduct Audit
 
-Book 5 · 02-luciferianism/Maçonaria/book-5
+[[Book 5]] · 02-luciferianism/Maçonaria/book-5
 
 Conduct is audited against an eightfold rubric: eight checks the member applies to daily action. The audit turns doctrine into measurable behavior.

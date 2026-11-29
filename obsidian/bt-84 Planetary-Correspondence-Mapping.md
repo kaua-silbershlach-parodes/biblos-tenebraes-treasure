@@ -7,7 +7,7 @@ cluster: 5
 
 # Planetary Correspondence Mapping
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Angelic teachers and bodies of knowledge are assigned to planets, spheres, metals, weather, and plants. The map lets one domain be read through another.
 

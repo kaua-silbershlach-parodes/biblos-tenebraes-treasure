@@ -7,7 +7,7 @@ cluster: 125
 
 # Charter-Based Transmission
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Authority to found lodges and orders passes by written charter, then recombines into new bodies. The charter carries legitimacy across generations.
 

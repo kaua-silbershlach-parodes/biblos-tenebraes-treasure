@@ -7,7 +7,7 @@ cluster: 58
 
 # Plagiarism Fingerprinting
 
-Book 6 · 02-luciferianism/Maçonaria/book-6
+[[Book 6]] · 02-luciferianism/Maçonaria/book-6
 
 Copied passages, images, and rituals are fingerprinted back to their earlier authors. A text that reproduces another text cannot claim independent revelation.
 

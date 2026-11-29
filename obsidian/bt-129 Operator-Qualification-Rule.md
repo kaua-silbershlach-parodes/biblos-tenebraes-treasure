@@ -7,7 +7,7 @@ cluster: 115
 
 # Operator-Qualification Rule
 
-Book 10 · 02-luciferianism/Maçonaria/book-10
+[[Book 10]] · 02-luciferianism/Maçonaria/book-10
 
 The same vessels and operations fail for an unprepared operator: the missing element is inward regeneration and understanding, not only chemistry. Formulas deliberately omit the key element.
 

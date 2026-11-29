@@ -7,6 +7,6 @@ cluster: 11
 
 # Sacred Language
 
-Book 1 · 01-traditional-satanism/Demonologia/Lilith/book-1
+[[Book 1]] · 01-traditional-satanism/Demonologia/Lilith/book-1
 
 Use a sacred or constructed language for the central invocation. Words set apart from daily speech mark the threshold between ordinary talk and the act of calling.

@@ -7,7 +7,7 @@ cluster: 76
 
 # Sacred-Center Axis Construction
 
-Book 8 · 02-luciferianism/Maçonaria/book-8
+[[Book 8]] · 02-luciferianism/Maçonaria/book-8
 
 Towers, temples, lodges, and arks are built as axes linking underworld, earth, and heaven. The sacred center is a map of ascent made in stone.
 
