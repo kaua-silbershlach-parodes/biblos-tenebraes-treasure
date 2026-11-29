@@ -106,27 +106,11 @@ def main():
     lines.append("")
     lines.append("## Use cases — questions and results")
     lines.append("")
-    sys.path.insert(0, os.path.join(ROOT, "tests"))
-    from run_engine_test import CASES
-    book_of = {c["id"]: c.get("book") for c in corpus}
-    first_question = {}
-    for question, tid in CASES:
-        book = book_of.get(tid)
-        if book and book not in first_question:
-            first_question[book] = (question, tid)
-    use_cases = []
-    for n in range(1, 12):
-        question, tid = first_question[n]
-        use_cases.append((
-            f"book {n} — {BOOK_SECTORS[n]}",
-            [sys.executable, "engine.py", question, "--bookN", str(n), "--top", "3"],
-            f'python engine.py "{question}" --bookN {n} --top 3'))
-    use_cases.append((
-        "the whole dump, measured",
-        [sys.executable, "-c",
-         "import os,re; d=open('data/techniques.dmp','rb'); h=d.read(200); "
-         "print('dump bytes:', int(re.search(rb'size (\\d+)', h).group(1)) if h.startswith(b'version https://git-lfs') else os.path.getsize('data/techniques.dmp'))"],
-        'python -c "measure data/techniques.dmp"'))
+    use_cases = [
+        ("find the exact passage in one book",
+         [sys.executable, "engine.py", "how does the skeleton teach that rich and poor are equal in death", "--bookN", "11", "--top", "3"],
+         'python engine.py "how does the skeleton teach that rich and poor are equal in death" --bookN 11 --top 3'),
+    ]
     for i, (title, cmd, shown) in enumerate(use_cases, 1):
         run = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
         lines.append(f"### Use case {i} — {title}")
@@ -139,6 +123,18 @@ def main():
         lines.append(run.stdout.strip())
         lines.append("```")
         lines.append("")
+    lines.append("## The particle brain")
+    lines.append("")
+    brain = load(os.path.join("data", "particle_brain.json"))
+    clusters = brain["clusters"]
+    biggest = max(clusters, key=len)
+    lines.append("The techniques are particles: crossing pairs attract, the rest")
+    lines.append("repels lightly, and clusters emerge from the settled positions")
+    lines.append("(`tools/particle_brain.py`). Measured:")
+    lines.append("")
+    lines.append(f"- {len(brain['positions'])} particles, {len(clusters)} clusters")
+    lines.append(f"- the largest cluster holds {len(biggest)} techniques: {', '.join(biggest[:6])}")
+    lines.append("")
     lines.append("## Reading the books")
     lines.append("")
     lines.append("The library is read, not only ranked. Book 2, page 211, chunks")
