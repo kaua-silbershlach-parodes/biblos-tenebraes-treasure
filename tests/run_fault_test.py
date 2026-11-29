@@ -1,0 +1,43 @@
+"""Adversarial fault injection against the engine's own boundaries.
+
+Book 15 turned on the engine: destruction as deliberate attack.
+Each attack tries to break a boundary; the boundary must refuse.
+"""
+
+import os
+import sys
+
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+import engine  # noqa: E402
+
+
+def main():
+    failures = 0
+
+    def check(name, held):
+        nonlocal failures
+        failures += 0 if held else 1
+        print(f"{'HELD' if held else 'BROKE'} {name}")
+
+    check("empty intention refused", engine.intake("   ", 3) is False)
+    check("top 0 refused", engine.intake("q", 0) is False)
+    check("top 16 refused", engine.intake("q", 16) is False)
+    check("top 15 admitted", engine.intake("q", 15) is True)
+    check("unregistered book refused", engine.route(99) is None)
+    check("registered book admitted", engine.route(15) is not None)
+    check("NaN scores refused", engine.judge(np.array([np.nan, 0.5]), 1) is None)
+    check("empty scores refused", engine.judge(np.array([]), 1) is None)
+    check("None scores refused", engine.judge(None, 1) is None)
+    check("infinite scores refused", engine.judge(np.array([np.inf]), 1) is None)
+
+    total = 10
+    print(f"{total - failures}/{total} boundaries held")
+    return 1 if failures else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
