@@ -73,7 +73,15 @@ def main():
     check("book 22 routes", engine.route(22) is not None)
     check("book 99 refused", engine.route(99) is None)
 
-    total = 27
+    # Book 23's Prayer With Translation: every card of the newest
+    # book stands beside its original chunks, never alone.
+    import json as _json
+    _corpus = _json.load(open(engine.ROOT + "/corpus.json"))
+    _b23 = [c for c in _corpus if c["book"] == 23]
+    check("book 23 cards stand beside originals",
+          bool(_b23) and all(c["provenance"]["chunks"] for c in _b23))
+
+    total = 28
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

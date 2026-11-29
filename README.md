@@ -28,13 +28,23 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the twenty-two-book roster is complete or the search
+- **Family Roster** → the twenty-three-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 23 · To Organize
+
+- **Prayer With Translation** → every card of the newest book
+  stands beside its original chunks, never alone; the fault
+  test measures it.
+- **Mechanical Repetition Warned** → the reading control
+  measures each card's support, so no card is mere repetition.
+- **Audit** → 10 of 12 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
 
 ### Book 22 · Post-modern Satanism / 1980 - O9A
 

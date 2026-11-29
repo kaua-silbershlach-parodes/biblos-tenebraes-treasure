@@ -144,6 +144,7 @@ BOOK_PATHS = {
     20: "02-luciferianism/2003 - Assembly of Light Bearers/book-20",
     21: "04-post-modern-satanism/1980 - O9A/book-21",
     22: "04-post-modern-satanism/1980 - O9A/book-22",
+    23: "07-to-organize/book-23",
 }
 
 
@@ -153,7 +154,7 @@ def route(book_n):
     Book 11's Family Roster: the roster is complete or the search
     does not run — a book missing from the roster is named.
     """
-    roster = [n for n in range(1, 23) if n not in BOOK_PATHS]
+    roster = [n for n in range(1, 24) if n not in BOOK_PATHS]
     if roster:
         print(f"roster incomplete: book {roster[0]} has no registered path")
         return None

@@ -5978,5 +5978,210 @@
     131
    ]
   }
+ },
+ {
+  "id": "bt-299",
+  "title": "Oral Transmission Preserved",
+  "text": "An eminently oral religion preserved a great part of its rituals, chants, and liturgy across time.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "bt-300",
+  "title": "Recover the Language",
+  "text": "Recover, spread, teach, and translate the language so everything transmitted is understood.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    11
+   ]
+  }
+ },
+ {
+  "id": "bt-301",
+  "title": "Mechanical Repetition Warned",
+  "text": "Most followers repeat empirically and mechanically, limiting themselves to memorizing the essential.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    9
+   ]
+  }
+ },
+ {
+  "id": "bt-302",
+  "title": "Own Language, Own Expression",
+  "text": "A spirituality with its own personality, features, and expression, in its own varied language.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "bt-303",
+  "title": "Conversation Through the Language",
+  "text": "It is through the language that one converses with the orishas: the oral tradition.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    14
+   ]
+  }
+ },
+ {
+  "id": "bt-304",
+  "title": "Four Speech Forms",
+  "text": "Chants, prayers, incantations, and praises stand as distinct speech forms.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    15
+   ]
+  }
+ },
+ {
+  "id": "bt-305",
+  "title": "Prayer With Translation",
+  "text": "Each prayer stands beside its translation, original and meaning together.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    16
+   ]
+  }
+ },
+ {
+  "id": "bt-306",
+  "title": "Address by Name and Deed",
+  "text": "Each prayer addresses its orisha by name and characteristic deeds.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    20,
+    21
+   ]
+  }
+ },
+ {
+  "id": "bt-307",
+  "title": "Repetition as Structure",
+  "text": "Lines repeat in pairs, the repetition carrying the form of the prayer.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    19
+   ]
+  }
+ },
+ {
+  "id": "bt-308",
+  "title": "Petition by Need",
+  "text": "To who wants money, children, or health, the prayer asks accordingly.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    6
+   ],
+   "chunks": [
+    73
+   ]
+  }
+ },
+ {
+  "id": "bt-309",
+  "title": "Witness of Destiny",
+  "text": "Orunmila is the witness of destiny who postpones the day of death.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    7
+   ],
+   "chunks": [
+    94
+   ]
+  }
+ },
+ {
+  "id": "bt-310",
+  "title": "Greeting the Ancestor",
+  "text": "The father of ancestors is greeted and asked to bring good luck.",
+  "book": 23,
+  "sector": "07-to-organize",
+  "subfolder": "",
+  "path": "07-to-organize/book-23",
+  "provenance": {
+   "pages": [
+    7
+   ],
+   "chunks": [
+    89
+   ]
+  }
  }
 ]

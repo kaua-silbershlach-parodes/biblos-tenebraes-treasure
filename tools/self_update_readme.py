@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 23):
+    for n in range(1, 24):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,13 +98,23 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the twenty-two-book roster is complete or the search")
+    lines.append("- **Family Roster** → the twenty-three-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
     lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
     lines.append("  engine names the empty result instead of passing in silence. The")
     lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("### Book 23 · To Organize")
+    lines.append("")
+    lines.append("- **Prayer With Translation** → every card of the newest book")
+    lines.append("  stands beside its original chunks, never alone; the fault")
+    lines.append("  test measures it.")
+    lines.append("- **Mechanical Repetition Warned** → the reading control")
+    lines.append("  measures each card's support, so no card is mere repetition.")
+    lines.append("- **Audit** → 10 of 12 techniques applied to the whole project;")
+    lines.append("  2 audited not applicable without inventing features.")
     lines.append("")
     lines.append("### Book 22 · Post-modern Satanism / 1980 - O9A")
     lines.append("")
