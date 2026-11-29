@@ -64,6 +64,9 @@ repels lightly, and clusters emerge from the settled positions
   Applied to itself, the engine keeps the compartment half:
   sealed stages, no split. The trauma half stays a catalogued
   claim, never a method.
+- checkpoints at steps 30/60/90/120: 139 clusters and a largest
+  cluster of 9 at every checkpoint; the mean radius settles at
+  0.069 — the brain holds its shape through every compartment.
 
 ## Reading the books
 
