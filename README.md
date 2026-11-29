@@ -28,7 +28,7 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the twelve-book roster is complete or the search
+- **Family Roster** → the thirteen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.

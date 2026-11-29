@@ -11,10 +11,11 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "model": "e5",
- "pairs_measured": 11826,
+ "pairs_measured": 13770,
  "strongest_pairs": [
   {
    "score": 0.914,

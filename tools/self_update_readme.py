@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 13):
+    for n in range(1, 14):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,7 +98,7 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the twelve-book roster is complete or the search")
+    lines.append("- **Family Roster** → the thirteen-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
