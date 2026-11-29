@@ -17,11 +17,21 @@
   15,
   16,
   17,
-  18
+  18,
+  19
  ],
  "model": "e5",
- "pairs_measured": 27672,
+ "pairs_measured": 30588,
  "strongest_pairs": [
+  {
+   "score": 0.926,
+   "a": "bt-01",
+   "a_title": "Banishing Frame",
+   "a_book": 1,
+   "b": "bt-244",
+   "b_title": "Opening and Closing Frame",
+   "b_book": 19
+  },
   {
    "score": 0.914,
    "a": "bt-17",
@@ -48,6 +58,15 @@
    "b": "bt-123",
    "b_title": "Correspondence-Table Method",
    "b_book": 10
+  },
+  {
+   "score": 0.9,
+   "a": "bt-01",
+   "a_title": "Banishing Frame",
+   "a_book": 1,
+   "b": "bt-245",
+   "b_title": "Clean Before Use",
+   "b_book": 19
   },
   {
    "score": 0.9,
@@ -111,24 +130,6 @@
    "b": "bt-195",
    "b_title": "Principles over Inventory",
    "b_book": 15
-  },
-  {
-   "score": 0.896,
-   "a": "bt-192",
-   "a_title": "Invest, Then Release",
-   "a_book": 15,
-   "b": "bt-227",
-   "b_title": "Remove Time and Space",
-   "b_book": 17
-  },
-  {
-   "score": 0.895,
-   "a": "bt-76",
-   "a_title": "Gatekeeper Layering (Claimed)",
-   "a_book": 7,
-   "b": "bt-96",
-   "b_title": "Plain-Sight Signaling (Claimed)",
-   "b_book": 9
   }
  ],
  "bridges": [

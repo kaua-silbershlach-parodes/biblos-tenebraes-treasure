@@ -5034,5 +5034,212 @@
     100
    ]
   }
+ },
+ {
+  "id": "bt-244",
+  "title": "Opening and Closing Frame",
+  "text": "One rite precedes and ends every other work, unless the work itself advises otherwise.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "bt-245",
+  "title": "Clean Before Use",
+  "text": "The rite cleans the temple so it can be used: a consecration of the working space before the work.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    20
+   ]
+  }
+ },
+ {
+  "id": "bt-246",
+  "title": "Study Before Execution",
+  "text": "Study the work carefully before executing it; never approach the chamber lightly.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    7
+   ]
+  }
+ },
+ {
+  "id": "bt-247",
+  "title": "Five-Stage Structure",
+  "text": "The work divides into five named stages, from establishment to closing.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    29
+   ]
+  }
+ },
+ {
+  "id": "bt-248",
+  "title": "Posture Before Work",
+  "text": "The opening revitalizes the practitioner and sets the adequate mental posture before the main work.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    1
+   ],
+   "chunks": [
+    14
+   ]
+  }
+ },
+ {
+  "id": "bt-249",
+  "title": "Direction by Mode",
+  "text": "The same figure traced from one side attracts; traced from the other side it banishes.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    4
+   ],
+   "chunks": [
+    65
+   ]
+  }
+ },
+ {
+  "id": "bt-250",
+  "title": "Give the Desire a Form",
+  "text": "First give a visible form to what is sought, or to the obsession to be expelled.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    5
+   ],
+   "chunks": [
+    76
+   ]
+  }
+ },
+ {
+  "id": "bt-251",
+  "title": "Absorb as Part of Self",
+  "text": "Accept the form as part of one's inner universe, a reality inherent to it.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    5
+   ],
+   "chunks": [
+    73,
+    74
+   ]
+  }
+ },
+ {
+  "id": "bt-252",
+  "title": "Four Directions Covered",
+  "text": "Each cardinal direction is addressed in turn, with its own regent named.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    4
+   ],
+   "chunks": [
+    60
+   ]
+  }
+ },
+ {
+  "id": "bt-253",
+  "title": "Personal Identification",
+  "text": "The imagined form matters by personal identification with the archetype, not by fixed iconography.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    7
+   ],
+   "chunks": [
+    92
+   ]
+  }
+ },
+ {
+  "id": "bt-254",
+  "title": "Mastery Through Repetition",
+  "text": "At first the process seems confused; with time the practitioner acquires mastery and perfection of results.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    2
+   ],
+   "chunks": [
+    30
+   ]
+  }
+ },
+ {
+  "id": "bt-255",
+  "title": "Closing Seals the Work",
+  "text": "The closing seals mind, emotions, and physical body to the communion of the work.",
+  "book": 19,
+  "sector": "05-basic-books",
+  "subfolder": "",
+  "path": "05-basic-books/book-19",
+  "provenance": {
+   "pages": [
+    2,
+    9
+   ],
+   "chunks": [
+    32,
+    98
+   ]
+  }
  }
 ]

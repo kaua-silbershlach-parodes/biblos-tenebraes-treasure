@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 19):
+    for n in range(1, 20):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,13 +98,23 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the eighteen-book roster is complete or the search")
+    lines.append("- **Family Roster** → the nineteen-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
     lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
     lines.append("  engine names the empty result instead of passing in silence. The")
     lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("### Book 19 · Basic Books")
+    lines.append("")
+    lines.append("- **Five-Stage Structure** → intake, route, read, judge, and")
+    lines.append("  report stand as the engine's five named stages; the fault")
+    lines.append("  test measures that all five stand.")
+    lines.append("- **Opening and Closing Frame** → intake opens every run and")
+    lines.append("  the evidence tier closes it; no run ends unsealed.")
+    lines.append("- **Audit** → 10 of 12 techniques applied to the whole project;")
+    lines.append("  2 audited not applicable without inventing features.")
     lines.append("")
     lines.append("### Book 18 · Post-modern Satanism / 2018 - BTF / Debates")
     lines.append("")

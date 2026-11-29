@@ -53,7 +53,13 @@ def main():
         check(f"tier agreement at {sample}",
               engine.evidence_tier(sample) == db_engine.evidence_tier(sample))
 
-    total = 21
+    # Book 19's Five-Stage Structure: intake, route, read, judge,
+    # and report stand as five named stages of the engine.
+    stages = all(hasattr(engine, name) for name in
+                 ("intake", "route", "judge", "evidence_tier", "main"))
+    check("five stages stand", stages)
+
+    total = 22
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 

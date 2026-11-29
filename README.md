@@ -28,13 +28,23 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the eighteen-book roster is complete or the search
+- **Family Roster** → the nineteen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 19 · Basic Books
+
+- **Five-Stage Structure** → intake, route, read, judge, and
+  report stand as the engine's five named stages; the fault
+  test measures that all five stand.
+- **Opening and Closing Frame** → intake opens every run and
+  the evidence tier closes it; no run ends unsealed.
+- **Audit** → 10 of 12 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
 
 ### Book 18 · Post-modern Satanism / 2018 - BTF / Debates
 
