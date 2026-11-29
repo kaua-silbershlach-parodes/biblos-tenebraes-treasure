@@ -1,9 +1,14 @@
-"""The database engine: the same techniques and the same two models as
-engine.py, searched with the database's full standard stack instead of a
-local ONNX session. The corpus is the TECHNIQUES table (the content of
-corpus.json / data/techniques.dmp); both vector columns are populated
-inside the database by VECTOR_EMBEDDING, and every search mode below is
-one of the patterns exercised by the lab test suite:
+"""The database engine: the Biblos techniques searched inside the
+database instead of a local ONNX session. The corpus is the TECHNIQUES
+table, which mirrors data/techniques.dmp (154 techniques, Books 1-11);
+corpus.json carries the full 206 techniques of Books 1-15, and the
+dump rebuild that brings the table to 206 is pending. Both vector
+columns are populated inside the database by VECTOR_EMBEDDING, with
+the same two models as engine.py (multilingual-e5-small and
+all-minilm-l12-v2). Every ranking prints its evidence tier (strong,
+moderate, weak), names a weak top score under 0.35, and names an
+empty ranking instead of passing in silence; --top is bounded
+between 1 and 15 and fails closed outside it. The modes:
 
   search   exact search: the query is embedded inside the database with
            VECTOR_EMBEDDING and ranked with VECTOR_DISTANCE (FETCH EXACT)
@@ -14,12 +19,15 @@ one of the patterns exercised by the lab test suite:
   provider the query is embedded by the Private AI container, called from
            SQL with DBMS_VECTOR.UTL_TO_EMBEDDING, then ranked exactly
            (the container serves all-minilm-l12-v2; it does not serve
-           multilingual-e5-small, so this mode is MiniLM-only)
+           multilingual-e5-small, so this mode is MiniLM-only and
+           refuses --model e5)
   rag      retrieval for RAG: exact top-2 as context, with the top text
-           split by DBMS_VECTOR_CHAIN.UTL_TO_CHUNKS (grounded generation
-           additionally needs an LLM endpoint; see the README)
+           split by DBMS_VECTOR_CHAIN.UTL_TO_CHUNKS; grounded
+           generation additionally needs an LLM endpoint, which the
+           lab host does not serve
   rest     the corpus served over ORDS REST (the TECHNIQUES table,
-           REST-enabled), no SQL connection involved
+           REST-enabled), no SQL connection involved; the only mode
+           that runs without a query
 
 Requirements: the lab schema prepared by the test suite
 (models loaded in-database, TECHNIQUES populated, indexes created,
@@ -30,11 +38,11 @@ password), ORACLE_LAB_DSN (default localhost:1521/FREEPDB1), ORDS_URL
 (default http://localhost:8080/ords/biblos/techniques/).
 
 Usage:
-  python db_engine.py "how do I refuse unknown routes by default"
-  python db_engine.py "como limitar permissoes" --model e5
-  python db_engine.py "least privilege" --mode hybrid
-  python db_engine.py "how do I refuse unknown routes by default" --mode rag
-  python db_engine.py --mode rest
+  python db_engine.py "how does the skeleton teach that rich and poor are equal in death"
+  python db_engine.py "how do compartments keep a secret from the whole system" --model minilm
+  python db_engine.py "doubt accumulated against a belief" --mode hybrid
+  python db_engine.py "how does the skeleton teach that rich and poor are equal in death" --mode rag
+  python db_engine.py --mode rest --top 5
 """
 import argparse
 import json
