@@ -146,6 +146,12 @@ def route(book_n):
         print(f"no chunks for book {book_n}")
         return None
     chunk_file = "book_chunks.json" if book_n == 1 else f"book{book_n}_chunks.json"
+    # Book 12: the pact is signed daily, not in ceremony — the routed
+    # book's chunk file is verified on every run, and a missing file
+    # is named and refused instead of abdicating the check.
+    if not os.path.exists(os.path.join(ROOT, "data", chunk_file)):
+        print(f"book {book_n} chunk file missing: data/{chunk_file}")
+        return None
     return chunk_file, BOOK_PATHS[book_n]
 
 
