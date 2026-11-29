@@ -2,9 +2,36 @@
 
 The Morningstar library of A Elite Estrangeira, turned into a searchable
 engine: **17,927 entries** across seven sectors, with **626 PDFs** (620 with
-extracted text, 6 image-only). Book names are not
-published — only the totals and the sector structure. See
-[LIBRARY_SECTORS.md](LIBRARY_SECTORS.md).
+extracted text, 6 image-only). The rest of the library:
+3,844 images, 12,857 website-mirror files, and 600 other
+files (documents, data, audio, archives, shortcuts). Book
+names are not published — only the totals and the sector
+structure. See [LIBRARY_SECTORS.md](LIBRARY_SECTORS.md).
+
+## File types
+
+Every entry in the library, by type. The PDFs are the books and
+feed the engine; the images are identified, not opened; the
+`.z` and `.html` files are a mirrored website archive; the
+remaining files are loose documents, catalog data, audio,
+archives and shortcuts, measured and left as they are.
+
+| Type | Files | Size |
+| --- | ---: | ---: |
+| `.z` (mirror data) | 6,454 | 80.8 MB |
+| `.html` (mirror pages) | 6,403 | 146.9 MB |
+| `.jpg` | 2,152 | 28.7 MB |
+| `.png` | 1,215 | 202.6 MB |
+| `.pdf` | 626 | 2,843.9 MB |
+| `.gif` | 471 | 7.5 MB |
+| `.json` | 270 | 3.1 MB |
+| `.txt` | 57 | 19.4 MB |
+| `.jfif` | 40 | 6.8 MB |
+| `.js` | 20 | 0.5 MB |
+| `.url` | 18 | 0.0 MB |
+| `.rtf` | 18 | 2.2 MB |
+| All other types (101 extensions) | 183 | 376.8 MB |
+| **Total** | **17,927** | **3,719.2 MB** |
 
 The library is read one book at a time, smallest first. Each book becomes a
 set of technique cards in `corpus.json`, and the engine ranks those cards
