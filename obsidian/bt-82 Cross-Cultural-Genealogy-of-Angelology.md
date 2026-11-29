@@ -2,7 +2,7 @@
 id: bt-82
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 72
+cluster: 90
 ---
 
 # Cross-Cultural Genealogy of Angelology

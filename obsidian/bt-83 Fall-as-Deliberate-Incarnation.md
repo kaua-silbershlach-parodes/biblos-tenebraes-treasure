@@ -2,7 +2,7 @@
 id: bt-83
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 73
+cluster: 91
 ---
 
 # Fall as Deliberate Incarnation

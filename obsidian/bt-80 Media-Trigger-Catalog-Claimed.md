@@ -11,8 +11,5 @@ cluster: 1
 
 The book catalogs films, music, contests, and cartoons as alleged carriers of cues, covers, or reinforcement. The slice offers no falsifiable test separating coincidence from signaling.
 
-## Crossing
-- [[bt-96 Plain-Sight-Signaling-Claimed]]
-
 ## Cases
 - Celebrity milieu case

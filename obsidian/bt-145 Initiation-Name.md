@@ -2,7 +2,7 @@
 id: bt-145
 book: 11
 sector: 04-post-modern-satanism/1832 - Skull and Bones/book-11
-cluster: 130
+cluster: 148
 ---
 
 # Initiation Name

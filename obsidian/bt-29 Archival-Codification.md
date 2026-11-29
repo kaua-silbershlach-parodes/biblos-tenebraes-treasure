@@ -2,7 +2,7 @@
 id: bt-29
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 27
+cluster: 45
 ---
 
 # Archival Codification

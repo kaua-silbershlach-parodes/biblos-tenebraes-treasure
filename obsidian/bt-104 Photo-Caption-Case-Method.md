@@ -2,7 +2,7 @@
 id: bt-104
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 91
+cluster: 109
 ---
 
 # Photo-Caption Case Method

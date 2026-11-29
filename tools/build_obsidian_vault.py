@@ -55,6 +55,9 @@ def main():
     by_book = {}
     for card in corpus:
         by_book.setdefault(card.get("book"), []).append(card)
+        if card.get("book") not in SECTORS:
+            sub = card.get("subfolder", "")
+            SECTORS[card.get("book")] = f"sectors/{card.get('sector', '')}/{sub}".rstrip("/")
         note = os.path.join(VAULT, f"{card['id']} {slug(card['title'])}.md")
         lines = ["---", f"id: {card['id']}", f"book: {card.get('book')}",
                  f"sector: {SECTORS.get(card.get('book'), '')}",

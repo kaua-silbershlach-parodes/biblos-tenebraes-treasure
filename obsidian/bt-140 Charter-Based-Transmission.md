@@ -2,7 +2,7 @@
 id: bt-140
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 125
+cluster: 143
 ---
 
 # Charter-Based Transmission

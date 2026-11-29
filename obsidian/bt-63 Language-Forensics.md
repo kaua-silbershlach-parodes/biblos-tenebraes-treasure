@@ -2,7 +2,7 @@
 id: bt-63
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 61
+cluster: 79
 ---
 
 # Language Forensics

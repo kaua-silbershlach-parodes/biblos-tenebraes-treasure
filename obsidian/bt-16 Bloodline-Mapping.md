@@ -2,7 +2,7 @@
 id: bt-16
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 14
+cluster: 32
 ---
 
 # Bloodline Mapping

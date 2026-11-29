@@ -2,7 +2,7 @@
 id: bt-30
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 28
+cluster: 46
 ---
 
 # Regularity as Exported Standard

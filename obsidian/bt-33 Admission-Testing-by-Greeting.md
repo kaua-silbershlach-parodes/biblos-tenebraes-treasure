@@ -2,7 +2,7 @@
 id: bt-33
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 31
+cluster: 49
 ---
 
 # Admission Testing by Greeting

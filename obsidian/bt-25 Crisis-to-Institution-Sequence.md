@@ -2,7 +2,7 @@
 id: bt-25
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 23
+cluster: 41
 ---
 
 # Crisis-to-Institution Sequence

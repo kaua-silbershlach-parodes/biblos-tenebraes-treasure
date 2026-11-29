@@ -2,7 +2,7 @@
 id: bt-18
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 16
+cluster: 34
 ---
 
 # Controlled Opposition

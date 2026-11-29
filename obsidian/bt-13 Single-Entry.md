@@ -2,7 +2,7 @@
 id: bt-13
 book: 1
 sector: 01-traditional-satanism/Demonologia/Lilith/book-1
-cluster: 12
+cluster: 30
 ---
 
 # Single Entry

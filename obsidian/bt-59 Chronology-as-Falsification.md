@@ -2,7 +2,7 @@
 id: bt-59
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 57
+cluster: 75
 ---
 
 # Chronology as Falsification

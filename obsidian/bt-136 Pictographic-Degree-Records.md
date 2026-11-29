@@ -2,7 +2,7 @@
 id: bt-136
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 122
+cluster: 140
 ---
 
 # Pictographic Degree Records

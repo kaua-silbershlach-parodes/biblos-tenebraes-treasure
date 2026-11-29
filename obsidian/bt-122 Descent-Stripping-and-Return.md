@@ -2,7 +2,7 @@
 id: bt-122
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 109
+cluster: 127
 ---
 
 # Descent Stripping and Return

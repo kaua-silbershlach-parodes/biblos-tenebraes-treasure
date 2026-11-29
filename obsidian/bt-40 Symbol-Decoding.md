@@ -2,7 +2,7 @@
 id: bt-40
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 38
+cluster: 56
 ---
 
 # Symbol Decoding

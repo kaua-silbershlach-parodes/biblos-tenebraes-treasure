@@ -2,7 +2,7 @@
 id: bt-72
 book: 7
 sector: 02-luciferianism/1995 - Iluminattis/book-7
-cluster: 68
+cluster: 86
 ---
 
 # Double-Bind Split Model (Claimed)

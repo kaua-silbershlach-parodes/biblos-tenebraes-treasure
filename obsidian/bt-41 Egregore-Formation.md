@@ -2,7 +2,7 @@
 id: bt-41
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 39
+cluster: 57
 ---
 
 # Egregore Formation

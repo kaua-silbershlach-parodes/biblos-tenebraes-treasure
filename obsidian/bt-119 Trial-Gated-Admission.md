@@ -2,7 +2,7 @@
 id: bt-119
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 106
+cluster: 124
 ---
 
 # Trial-Gated Admission

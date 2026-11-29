@@ -2,7 +2,7 @@
 id: bt-24
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 22
+cluster: 40
 ---
 
 # Institutional Capture by Funding

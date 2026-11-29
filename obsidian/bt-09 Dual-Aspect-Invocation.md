@@ -2,7 +2,7 @@
 id: bt-09
 book: 1
 sector: 01-traditional-satanism/Demonologia/Lilith/book-1
-cluster: 3
+cluster: 9
 ---
 
 # Dual-Aspect Invocation

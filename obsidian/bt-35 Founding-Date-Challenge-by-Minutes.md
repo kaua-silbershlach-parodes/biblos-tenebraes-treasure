@@ -2,7 +2,7 @@
 id: bt-35
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 33
+cluster: 51
 ---
 
 # Founding-Date Challenge by Minutes

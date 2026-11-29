@@ -2,7 +2,7 @@
 id: bt-132
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 118
+cluster: 136
 ---
 
 # Cipher Taxonomy Before Decoding

@@ -2,7 +2,7 @@
 id: bt-135
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 121
+cluster: 139
 ---
 
 # Guardian-Spirit Quest

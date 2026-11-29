@@ -2,7 +2,7 @@
 id: bt-92
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 80
+cluster: 98
 ---
 
 # Death-and-Raising Pattern

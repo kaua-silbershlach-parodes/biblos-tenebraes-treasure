@@ -11,8 +11,5 @@ cluster: 1
 
 The book claims familiar terms carry an innocent public meaning and a second insider meaning, so ordinary language activates hidden readings. Catalogued as a claim pattern.
 
-## Crossing
-- [[bt-96 Plain-Sight-Signaling-Claimed]]
-
 ## Cases
 - Evangelist case

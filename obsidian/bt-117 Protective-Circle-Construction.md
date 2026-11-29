@@ -2,7 +2,7 @@
 id: bt-117
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 104
+cluster: 122
 ---
 
 # Protective-Circle Construction

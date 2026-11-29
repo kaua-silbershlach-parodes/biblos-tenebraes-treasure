@@ -2,7 +2,7 @@
 id: bt-128
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 114
+cluster: 132
 ---
 
 # Alchemical Process Ladders

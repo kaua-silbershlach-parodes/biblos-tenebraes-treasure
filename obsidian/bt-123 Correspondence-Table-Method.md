@@ -2,7 +2,7 @@
 id: bt-123
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 5
+cluster: 11
 ---
 
 # Correspondence-Table Method

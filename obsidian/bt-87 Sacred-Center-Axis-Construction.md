@@ -2,7 +2,7 @@
 id: bt-87
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 76
+cluster: 94
 ---
 
 # Sacred-Center Axis Construction

@@ -2,7 +2,7 @@
 id: bt-111
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 98
+cluster: 116
 ---
 
 # Letter-Value Analysis

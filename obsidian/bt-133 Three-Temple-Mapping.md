@@ -2,7 +2,7 @@
 id: bt-133
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 119
+cluster: 137
 ---
 
 # Three-Temple Mapping

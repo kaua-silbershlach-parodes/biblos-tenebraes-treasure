@@ -2,7 +2,7 @@
 id: bt-142
 book: 11
 sector: 04-post-modern-satanism/1832 - Skull and Bones/book-11
-cluster: 127
+cluster: 145
 ---
 
 # Fifteen-Member Intake

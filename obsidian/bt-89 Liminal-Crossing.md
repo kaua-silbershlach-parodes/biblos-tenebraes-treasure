@@ -2,7 +2,7 @@
 id: bt-89
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 77
+cluster: 95
 ---
 
 # Liminal Crossing

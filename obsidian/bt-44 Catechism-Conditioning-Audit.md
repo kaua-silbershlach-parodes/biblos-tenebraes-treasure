@@ -2,7 +2,7 @@
 id: bt-44
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 42
+cluster: 60
 ---
 
 # Catechism Conditioning Audit

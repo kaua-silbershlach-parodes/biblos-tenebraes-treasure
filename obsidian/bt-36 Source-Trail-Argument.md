@@ -2,7 +2,7 @@
 id: bt-36
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 34
+cluster: 52
 ---
 
 # Source-Trail Argument

@@ -2,7 +2,7 @@
 id: bt-34
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 32
+cluster: 50
 ---
 
 # Degree Ladder

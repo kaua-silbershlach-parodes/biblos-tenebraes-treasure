@@ -2,7 +2,7 @@
 id: bt-57
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 55
+cluster: 73
 ---
 
 # Decalogue as Lodge Ethics

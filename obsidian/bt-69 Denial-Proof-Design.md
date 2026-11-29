@@ -2,7 +2,7 @@
 id: bt-69
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 67
+cluster: 85
 ---
 
 # Denial-Proof Design

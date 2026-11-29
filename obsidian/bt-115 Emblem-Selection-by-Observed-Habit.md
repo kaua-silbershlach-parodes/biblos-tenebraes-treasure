@@ -2,7 +2,7 @@
 id: bt-115
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 102
+cluster: 120
 ---
 
 # Emblem Selection by Observed Habit

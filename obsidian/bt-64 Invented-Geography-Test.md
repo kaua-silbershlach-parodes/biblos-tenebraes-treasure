@@ -2,7 +2,7 @@
 id: bt-64
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 62
+cluster: 80
 ---
 
 # Invented Geography Test

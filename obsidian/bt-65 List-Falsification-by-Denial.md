@@ -2,7 +2,7 @@
 id: bt-65
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 63
+cluster: 81
 ---
 
 # List Falsification by Denial

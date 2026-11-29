@@ -2,7 +2,7 @@
 id: bt-50
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 48
+cluster: 66
 ---
 
 # Third-Term Triangle Formation

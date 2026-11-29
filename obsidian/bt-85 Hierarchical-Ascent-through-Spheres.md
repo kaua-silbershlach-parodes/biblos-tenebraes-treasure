@@ -2,7 +2,7 @@
 id: bt-85
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 74
+cluster: 92
 ---
 
 # Hierarchical Ascent through Spheres

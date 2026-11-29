@@ -2,7 +2,7 @@
 id: bt-53
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 51
+cluster: 69
 ---
 
 # Four as Materialization

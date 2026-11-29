@@ -2,7 +2,7 @@
 id: bt-103
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 90
+cluster: 108
 ---
 
 # Triangle Polarity System (Claimed)

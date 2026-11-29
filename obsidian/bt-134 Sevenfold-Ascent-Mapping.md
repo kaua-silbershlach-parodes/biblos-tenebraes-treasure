@@ -2,7 +2,7 @@
 id: bt-134
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 120
+cluster: 138
 ---
 
 # Sevenfold Ascent Mapping

@@ -2,7 +2,7 @@
 id: bt-139
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 6
+cluster: 12
 ---
 
 # Durable-Media Preservation

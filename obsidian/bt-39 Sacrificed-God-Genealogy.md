@@ -2,7 +2,7 @@
 id: bt-39
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 37
+cluster: 55
 ---
 
 # Sacrificed-God Genealogy

@@ -2,7 +2,7 @@
 id: bt-54
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 52
+cluster: 70
 ---
 
 # Five as Anti-Equilibrium

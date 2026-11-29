@@ -2,7 +2,7 @@
 id: bt-126
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 112
+cluster: 130
 ---
 
 # Temple-Body Internalization

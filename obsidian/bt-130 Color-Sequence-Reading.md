@@ -2,7 +2,7 @@
 id: bt-130
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 116
+cluster: 134
 ---
 
 # Color-Sequence Reading

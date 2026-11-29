@@ -2,7 +2,7 @@
 id: bt-73
 book: 7
 sector: 02-luciferianism/1995 - Iluminattis/book-7
-cluster: 69
+cluster: 87
 ---
 
 # Layered Access Codes (Claimed)

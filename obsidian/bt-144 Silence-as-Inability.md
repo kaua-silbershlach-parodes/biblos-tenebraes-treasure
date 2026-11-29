@@ -2,7 +2,7 @@
 id: bt-144
 book: 11
 sector: 04-post-modern-satanism/1832 - Skull and Bones/book-11
-cluster: 129
+cluster: 147
 ---
 
 # Silence as Inability

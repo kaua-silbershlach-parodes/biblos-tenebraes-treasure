@@ -2,7 +2,7 @@
 id: bt-48
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 46
+cluster: 64
 ---
 
 # Involution and Evolution

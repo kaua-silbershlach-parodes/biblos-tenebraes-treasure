@@ -2,7 +2,7 @@
 id: bt-27
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 25
+cluster: 43
 ---
 
 # Wholesome-Front Deception

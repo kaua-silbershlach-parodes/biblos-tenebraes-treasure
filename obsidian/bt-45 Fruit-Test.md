@@ -2,7 +2,7 @@
 id: bt-45
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 43
+cluster: 61
 ---
 
 # Fruit Test

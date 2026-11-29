@@ -2,7 +2,7 @@
 id: bt-141
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 126
+cluster: 144
 ---
 
 # Archangel Correspondence Table

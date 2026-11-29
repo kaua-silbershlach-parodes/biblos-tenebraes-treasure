@@ -2,7 +2,7 @@
 id: bt-11
 book: 1
 sector: 01-traditional-satanism/Demonologia/Lilith/book-1
-cluster: 11
+cluster: 29
 ---
 
 # Sacred Language

@@ -2,7 +2,7 @@
 id: bt-120
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 107
+cluster: 125
 ---
 
 # Architecture as Curriculum

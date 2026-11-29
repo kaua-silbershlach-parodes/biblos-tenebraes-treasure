@@ -2,7 +2,7 @@
 id: bt-49
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 47
+cluster: 65
 ---
 
 # Polarity as Instruction

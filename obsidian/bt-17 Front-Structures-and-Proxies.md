@@ -2,7 +2,7 @@
 id: bt-17
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 15
+cluster: 33
 ---
 
 # Front Structures and Proxies

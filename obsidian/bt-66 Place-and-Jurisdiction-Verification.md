@@ -2,7 +2,7 @@
 id: bt-66
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 64
+cluster: 82
 ---
 
 # Place and Jurisdiction Verification

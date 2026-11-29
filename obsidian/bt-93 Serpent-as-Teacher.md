@@ -2,7 +2,7 @@
 id: bt-93
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 81
+cluster: 99
 ---
 
 # Serpent as Teacher

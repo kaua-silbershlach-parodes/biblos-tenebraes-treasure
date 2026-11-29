@@ -2,7 +2,7 @@
 id: bt-108
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 95
+cluster: 113
 ---
 
 # Cave-Descent Incubation

@@ -2,7 +2,7 @@
 id: bt-67
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 65
+cluster: 83
 ---
 
 # Source-Subtraction Audit

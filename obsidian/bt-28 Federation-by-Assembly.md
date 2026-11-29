@@ -2,7 +2,7 @@
 id: bt-28
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 26
+cluster: 44
 ---
 
 # Federation by Assembly

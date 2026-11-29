@@ -2,7 +2,7 @@
 id: bt-60
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 58
+cluster: 76
 ---
 
 # Plagiarism Fingerprinting

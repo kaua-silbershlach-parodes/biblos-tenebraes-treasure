@@ -2,7 +2,7 @@
 id: bt-61
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 59
+cluster: 77
 ---
 
 # Witness Credibility Audit

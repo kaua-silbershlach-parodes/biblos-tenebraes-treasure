@@ -2,7 +2,7 @@
 id: bt-105
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 92
+cluster: 110
 ---
 
 # Star Talisman System (Claimed)

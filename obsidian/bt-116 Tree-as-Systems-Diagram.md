@@ -2,7 +2,7 @@
 id: bt-116
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 103
+cluster: 121
 ---
 
 # Tree as Systems Diagram

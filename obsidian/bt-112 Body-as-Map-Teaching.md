@@ -2,7 +2,7 @@
 id: bt-112
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 99
+cluster: 117
 ---
 
 # Body-as-Map Teaching

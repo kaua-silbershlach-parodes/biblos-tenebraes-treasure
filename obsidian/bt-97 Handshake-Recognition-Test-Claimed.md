@@ -2,7 +2,7 @@
 id: bt-97
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 84
+cluster: 102
 ---
 
 # Handshake Recognition Test (Claimed)

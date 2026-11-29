@@ -2,7 +2,7 @@
 id: bt-10
 book: 1
 sector: 01-traditional-satanism/Demonologia/Lilith/book-1
-cluster: 10
+cluster: 28
 ---
 
 # Myth Study First

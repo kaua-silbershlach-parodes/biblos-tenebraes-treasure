@@ -2,7 +2,7 @@
 id: bt-84
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 5
+cluster: 11
 ---
 
 # Planetary Correspondence Mapping

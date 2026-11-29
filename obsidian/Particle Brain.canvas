@@ -3,7 +3,7 @@
   {
    "id": "c0",
    "type": "text",
-   "text": "Cluster 1: 9 techniques",
+   "text": "Cluster 1: 9 techniques \u00b7 books [7, 9]",
    "x": 0,
    "y": 0,
    "width": 280,
@@ -12,7 +12,7 @@
   {
    "id": "c1",
    "type": "text",
-   "text": "Cluster 2: 4 techniques",
+   "text": "Cluster 2: 4 techniques \u00b7 books [1]",
    "x": 320,
    "y": 0,
    "width": 280,
@@ -21,7 +21,7 @@
   {
    "id": "c2",
    "type": "text",
-   "text": "Cluster 3: 2 techniques",
+   "text": "Cluster 3: 4 techniques \u00b7 books [23]",
    "x": 640,
    "y": 0,
    "width": 280,
@@ -30,7 +30,7 @@
   {
    "id": "c3",
    "type": "text",
-   "text": "Cluster 4: 2 techniques",
+   "text": "Cluster 4: 4 techniques \u00b7 books [28, 32]",
    "x": 960,
    "y": 0,
    "width": 280,
@@ -39,7 +39,7 @@
   {
    "id": "c4",
    "type": "text",
-   "text": "Cluster 5: 2 techniques",
+   "text": "Cluster 5: 3 techniques \u00b7 books [21, 32, 34]",
    "x": 1280,
    "y": 0,
    "width": 280,
@@ -48,135 +48,135 @@
   {
    "id": "c5",
    "type": "text",
-   "text": "Cluster 6: 2 techniques",
+   "text": "Cluster 6: 3 techniques \u00b7 books [30, 31, 32]",
    "x": 0,
-   "y": 200,
+   "y": 160,
    "width": 280,
    "height": 120
   },
   {
    "id": "c6",
    "type": "text",
-   "text": "Cluster 7: 1 techniques",
+   "text": "Cluster 7: 3 techniques \u00b7 books [31, 32, 34]",
    "x": 320,
-   "y": 200,
+   "y": 160,
    "width": 280,
    "height": 120
   },
   {
    "id": "c7",
    "type": "text",
-   "text": "Cluster 8: 1 techniques",
+   "text": "Cluster 8: 2 techniques \u00b7 books [1, 19]",
    "x": 640,
-   "y": 200,
+   "y": 160,
    "width": 280,
    "height": 120
   },
   {
    "id": "c8",
    "type": "text",
-   "text": "Cluster 9: 1 techniques",
+   "text": "Cluster 9: 2 techniques \u00b7 books [1]",
    "x": 960,
-   "y": 200,
+   "y": 160,
    "width": 280,
    "height": 120
   },
   {
    "id": "c9",
    "type": "text",
-   "text": "Cluster 10: 1 techniques",
+   "text": "Cluster 10: 2 techniques \u00b7 books [1]",
    "x": 1280,
-   "y": 200,
+   "y": 160,
    "width": 280,
    "height": 120
   },
   {
    "id": "c10",
    "type": "text",
-   "text": "Cluster 11: 1 techniques",
+   "text": "Cluster 11: 2 techniques \u00b7 books [8, 10]",
    "x": 0,
-   "y": 400,
+   "y": 320,
    "width": 280,
    "height": 120
   },
   {
    "id": "c11",
    "type": "text",
-   "text": "Cluster 12: 1 techniques",
+   "text": "Cluster 12: 2 techniques \u00b7 books [8]",
    "x": 320,
-   "y": 400,
+   "y": 320,
    "width": 280,
    "height": 120
   },
   {
    "id": "c12",
    "type": "text",
-   "text": "Cluster 13: 1 techniques",
+   "text": "Cluster 13: 2 techniques \u00b7 books [12, 30]",
    "x": 640,
-   "y": 400,
+   "y": 320,
    "width": 280,
    "height": 120
   },
   {
    "id": "c13",
    "type": "text",
-   "text": "Cluster 14: 1 techniques",
+   "text": "Cluster 14: 2 techniques \u00b7 books [14, 31]",
    "x": 960,
-   "y": 400,
+   "y": 320,
    "width": 280,
    "height": 120
   },
   {
    "id": "c14",
    "type": "text",
-   "text": "Cluster 15: 1 techniques",
+   "text": "Cluster 15: 2 techniques \u00b7 books [15, 20]",
    "x": 1280,
-   "y": 400,
+   "y": 320,
    "width": 280,
    "height": 120
   },
   {
    "id": "c15",
    "type": "text",
-   "text": "Cluster 16: 1 techniques",
+   "text": "Cluster 16: 2 techniques \u00b7 books [16, 20]",
    "x": 0,
-   "y": 600,
+   "y": 480,
    "width": 280,
    "height": 120
   },
   {
    "id": "c16",
    "type": "text",
-   "text": "Cluster 17: 1 techniques",
+   "text": "Cluster 17: 2 techniques \u00b7 books [16]",
    "x": 320,
-   "y": 600,
+   "y": 480,
    "width": 280,
    "height": 120
   },
   {
    "id": "c17",
    "type": "text",
-   "text": "Cluster 18: 1 techniques",
+   "text": "Cluster 18: 2 techniques \u00b7 books [19, 31]",
    "x": 640,
-   "y": 600,
+   "y": 480,
    "width": 280,
    "height": 120
   },
   {
    "id": "c18",
    "type": "text",
-   "text": "Cluster 19: 1 techniques",
+   "text": "Cluster 19: 2 techniques \u00b7 books [21, 27]",
    "x": 960,
-   "y": 600,
+   "y": 480,
    "width": 280,
    "height": 120
   },
   {
    "id": "c19",
    "type": "text",
-   "text": "Cluster 20: 1 techniques",
+   "text": "Cluster 20: 2 techniques \u00b7 books [27]",
    "x": 1280,
-   "y": 600,
+   "y": 480,
    "width": 280,
    "height": 120
   }

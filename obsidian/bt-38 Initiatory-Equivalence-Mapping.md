@@ -2,7 +2,7 @@
 id: bt-38
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 36
+cluster: 54
 ---
 
 # Initiatory Equivalence Mapping

@@ -2,7 +2,7 @@
 id: bt-99
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 86
+cluster: 104
 ---
 
 # X as Transformation Marker (Claimed)

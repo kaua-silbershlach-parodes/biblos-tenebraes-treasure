@@ -2,7 +2,7 @@
 id: bt-31
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 29
+cluster: 47
 ---
 
 # Temple Symbolism as Moral Template

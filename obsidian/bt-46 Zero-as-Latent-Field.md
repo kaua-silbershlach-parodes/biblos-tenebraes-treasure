@@ -2,7 +2,7 @@
 id: bt-46
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 44
+cluster: 62
 ---
 
 # Zero as Latent Field

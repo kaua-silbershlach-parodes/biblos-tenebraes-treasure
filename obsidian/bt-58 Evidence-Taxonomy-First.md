@@ -2,7 +2,7 @@
 id: bt-58
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 56
+cluster: 74
 ---
 
 # Evidence Taxonomy First

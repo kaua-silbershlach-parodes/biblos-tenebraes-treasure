@@ -2,7 +2,7 @@
 id: bt-129
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 115
+cluster: 133
 ---
 
 # Operator-Qualification Rule

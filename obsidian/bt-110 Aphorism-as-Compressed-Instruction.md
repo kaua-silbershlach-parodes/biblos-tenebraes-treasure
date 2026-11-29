@@ -2,7 +2,7 @@
 id: bt-110
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 97
+cluster: 115
 ---
 
 # Aphorism as Compressed Instruction

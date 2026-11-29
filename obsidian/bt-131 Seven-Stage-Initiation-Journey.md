@@ -2,7 +2,7 @@
 id: bt-131
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 117
+cluster: 135
 ---
 
 # Seven-Stage Initiation Journey

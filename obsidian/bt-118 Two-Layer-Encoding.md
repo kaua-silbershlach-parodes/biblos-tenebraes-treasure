@@ -2,7 +2,7 @@
 id: bt-118
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 105
+cluster: 123
 ---
 
 # Two-Layer Encoding

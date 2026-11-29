@@ -2,7 +2,7 @@
 id: bt-121
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 108
+cluster: 126
 ---
 
 # Fragment Inventory and Reassembly

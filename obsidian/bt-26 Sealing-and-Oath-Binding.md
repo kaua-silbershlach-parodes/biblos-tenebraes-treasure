@@ -2,7 +2,7 @@
 id: bt-26
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 24
+cluster: 42
 ---
 
 # Sealing and Oath Binding

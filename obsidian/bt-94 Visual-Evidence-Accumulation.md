@@ -2,7 +2,7 @@
 id: bt-94
 book: 9
 sector: 02-luciferianism/1995 - Iluminattis/book-9
-cluster: 82
+cluster: 100
 ---
 
 # Visual-Evidence Accumulation

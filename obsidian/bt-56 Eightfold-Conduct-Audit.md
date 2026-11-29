@@ -2,7 +2,7 @@
 id: bt-56
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 54
+cluster: 72
 ---
 
 # Eightfold Conduct Audit

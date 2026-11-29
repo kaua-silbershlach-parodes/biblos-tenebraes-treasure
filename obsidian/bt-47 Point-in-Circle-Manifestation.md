@@ -2,7 +2,7 @@
 id: bt-47
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 45
+cluster: 63
 ---
 
 # Point in Circle Manifestation

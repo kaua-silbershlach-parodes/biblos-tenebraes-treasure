@@ -2,7 +2,7 @@
 id: bt-42
 book: 4
 sector: 01-traditional-satanism/Maçonaria/book-4
-cluster: 40
+cluster: 58
 ---
 
 # Absorption and Demonization

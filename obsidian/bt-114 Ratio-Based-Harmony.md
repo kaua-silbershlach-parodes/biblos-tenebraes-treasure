@@ -2,7 +2,7 @@
 id: bt-114
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 101
+cluster: 119
 ---
 
 # Ratio-Based Harmony

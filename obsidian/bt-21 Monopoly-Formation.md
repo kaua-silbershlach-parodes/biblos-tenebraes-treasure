@@ -2,7 +2,7 @@
 id: bt-21
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 19
+cluster: 37
 ---
 
 # Monopoly Formation

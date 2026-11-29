@@ -2,7 +2,7 @@
 id: bt-23
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 21
+cluster: 39
 ---
 
 # Private Intelligence Advantage

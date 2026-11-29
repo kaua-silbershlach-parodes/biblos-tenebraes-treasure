@@ -2,7 +2,7 @@
 id: bt-74
 book: 7
 sector: 02-luciferianism/1995 - Iluminattis/book-7
-cluster: 70
+cluster: 88
 ---
 
 # Story-Script Mapping (Claimed)

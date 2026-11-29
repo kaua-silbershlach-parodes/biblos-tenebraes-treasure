@@ -2,7 +2,7 @@
 id: bt-88
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 6
+cluster: 12
 ---
 
 # Preservation through Catastrophe

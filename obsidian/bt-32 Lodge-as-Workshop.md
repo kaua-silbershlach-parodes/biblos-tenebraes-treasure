@@ -2,7 +2,7 @@
 id: bt-32
 book: 3
 sector: 02-luciferianism/Maçonaria/book-3
-cluster: 30
+cluster: 48
 ---
 
 # Lodge as Workshop

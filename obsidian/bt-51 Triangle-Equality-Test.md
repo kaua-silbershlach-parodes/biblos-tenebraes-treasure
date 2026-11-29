@@ -2,7 +2,7 @@
 id: bt-51
 book: 5
 sector: 02-luciferianism/Maçonaria/book-5
-cluster: 49
+cluster: 67
 ---
 
 # Triangle Equality Test

@@ -2,7 +2,7 @@
 id: bt-153
 book: 11
 sector: 04-post-modern-satanism/1832 - Skull and Bones/book-11
-cluster: 138
+cluster: 156
 ---
 
 # Death-Equality Skeleton

@@ -2,7 +2,7 @@
 id: bt-86
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 75
+cluster: 93
 ---
 
 # Threefold Spiritual Typology

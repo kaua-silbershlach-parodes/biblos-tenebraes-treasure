@@ -2,7 +2,7 @@
 id: bt-12
 book: 1
 sector: 01-traditional-satanism/Demonologia/Lilith/book-1
-cluster: 4
+cluster: 10
 ---
 
 # Thanksgiving and Closure

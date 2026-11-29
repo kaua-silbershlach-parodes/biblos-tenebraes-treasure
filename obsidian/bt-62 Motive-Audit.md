@@ -2,7 +2,7 @@
 id: bt-62
 book: 6
 sector: 02-luciferianism/Maçonaria/book-6
-cluster: 60
+cluster: 78
 ---
 
 # Motive Audit

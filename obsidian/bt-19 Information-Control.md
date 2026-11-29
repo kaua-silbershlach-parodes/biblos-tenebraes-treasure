@@ -2,7 +2,7 @@
 id: bt-19
 book: 2
 sector: 02-luciferianism/1995 - Iluminattis/book-2
-cluster: 17
+cluster: 35
 ---
 
 # Information Control

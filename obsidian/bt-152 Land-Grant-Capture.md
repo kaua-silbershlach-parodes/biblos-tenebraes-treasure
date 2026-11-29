@@ -2,7 +2,7 @@
 id: bt-152
 book: 11
 sector: 04-post-modern-satanism/1832 - Skull and Bones/book-11
-cluster: 137
+cluster: 155
 ---
 
 # Land-Grant Capture

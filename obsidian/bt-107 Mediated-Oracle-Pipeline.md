@@ -2,7 +2,7 @@
 id: bt-107
 book: 10
 sector: 02-luciferianism/Maçonaria/book-10
-cluster: 94
+cluster: 112
 ---
 
 # Mediated Oracle Pipeline

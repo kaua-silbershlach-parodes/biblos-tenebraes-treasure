@@ -2,7 +2,7 @@
 id: bt-138
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 124
+cluster: 142
 ---
 
 # Lineage Preservation through Exile

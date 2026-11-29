@@ -2,7 +2,7 @@
 id: bt-90
 book: 8
 sector: 02-luciferianism/Maçonaria/book-8
-cluster: 78
+cluster: 96
 ---
 
 # Twin-Pillar Polarity Framing
