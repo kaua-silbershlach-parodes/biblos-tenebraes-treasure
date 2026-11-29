@@ -28,7 +28,7 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the thirteen-book roster is complete or the search
+- **Family Roster** → the fourteen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
@@ -36,7 +36,7 @@ book by book:
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
 
-### Book 12 · Modern Satanism / 1966 - Church Of Satan
+### Books 12–14 · Modern Satanism / 1966 - Church Of Satan
 
 - **Signed Daily, Not in Ceremony** → the routed book's chunk file is
   verified on every run, not once at setup: a missing file is named
@@ -44,14 +44,17 @@ book by book:
 - **Responsibility Not Abdicated** → the engine does its own
   checking instead of trusting that its pieces are present; no
   search runs on an unverified book.
-
-### Book 13 · Modern Satanism / 1966 - Church Of Satan
-
 - **Clear Intention** → intake admits a search only with its
   intention stated: an empty question is refused, not answered.
 - **Three Factors** → a search runs only with its factors present:
   the stated question, a chosen model, and a bounded charge
   (`--top` between 1 and 15).
+
+- **Avoidable-Fault Audit** → routing audits the routed book
+  before any reading: its chunk file must parse and every chunk
+  must belong to that book, or the search refuses.
+- **Truth and Fantasy Distinguished** → every result carries its
+  evidence tier, so a weak match is never dressed as a finding.
 
 ### The crossing between the books
 

@@ -135,6 +135,7 @@ BOOK_PATHS = {
     11: "04-post-modern-satanism/1832 - Skull and Bones/book-11",
     12: "03-modern-satanism/1966 - Church Of Satan/book-12",
     13: "03-modern-satanism/1966 - Church Of Satan/book-13",
+    14: "03-modern-satanism/1966 - Church Of Satan/book-14",
 }
 
 
@@ -144,7 +145,7 @@ def route(book_n):
     Book 11's Family Roster: the roster is complete or the search
     does not run — a book missing from the roster is named.
     """
-    roster = [n for n in range(1, 14) if n not in BOOK_PATHS]
+    roster = [n for n in range(1, 15) if n not in BOOK_PATHS]
     if roster:
         print(f"roster incomplete: book {roster[0]} has no registered path")
         return None
@@ -155,8 +156,21 @@ def route(book_n):
     # Book 12: the pact is signed daily, not in ceremony — the routed
     # book's chunk file is verified on every run, and a missing file
     # is named and refused instead of abdicating the check.
-    if not os.path.exists(os.path.join(ROOT, "data", chunk_file)):
+    chunk_full = os.path.join(ROOT, "data", chunk_file)
+    if not os.path.exists(chunk_full):
         print(f"book {book_n} chunk file missing: data/{chunk_file}")
+        return None
+    # Book 14: audit before trust — the chunk file must parse and
+    # every chunk must belong to the routed book, or the search
+    # refuses instead of ranking on a mislabeled source.
+    try:
+        with open(chunk_full, encoding="utf-8") as f:
+            book_chunks = json.load(f)
+    except (OSError, ValueError):
+        print(f"book {book_n} chunk file unreadable: data/{chunk_file}")
+        return None
+    if not book_chunks or any(c.get("book") != book_n for c in book_chunks):
+        print(f"book {book_n} chunk file fails its audit: data/{chunk_file}")
         return None
     return chunk_file, BOOK_PATHS[book_n]
 

@@ -12,10 +12,11 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "model": "e5",
- "pairs_measured": 13770,
+ "pairs_measured": 16554,
  "strongest_pairs": [
   {
    "score": 0.914,
@@ -61,6 +62,15 @@
    "b": "bt-96",
    "b_title": "Plain-Sight Signaling (Claimed)",
    "b_book": 9
+  },
+  {
+   "score": 0.898,
+   "a": "bt-167",
+   "a_title": "Doubt Dissolves Practice",
+   "a_book": 13,
+   "b": "bt-183",
+   "b_title": "Doubt Accumulation",
+   "b_book": 14
   },
   {
    "score": 0.895,
@@ -115,15 +125,6 @@
    "b": "bt-96",
    "b_title": "Plain-Sight Signaling (Claimed)",
    "b_book": 9
-  },
-  {
-   "score": 0.89,
-   "a": "bt-52",
-   "a_title": "Grade-Staged Symbol Disclosure",
-   "a_book": 5,
-   "b": "bt-91",
-   "b_title": "Graded Recognition System",
-   "b_book": 8
   }
  ],
  "bridges": [
