@@ -55,6 +55,8 @@ repels lightly, and clusters emerge from the settled positions
 (`tools/particle_brain.py`). Measured:
 
 - 154 particles, 139 clusters
+
+![Particle brain](data/particle_brain.svg)
 - the largest cluster holds 9 techniques: bt-70, bt-81, bt-78, bt-77, bt-79, bt-75
 - investigating the dissociation claims of Book 2 (page 211):
   Internal-World Structuring and Milieu Control sit inside that
