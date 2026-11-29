@@ -36,10 +36,6 @@ book by book:
   is named, not passed over in silence.
 - **Second Reading** → `--both` ranks with the second model and
   prints the disagreement.
-- **Audit** → the whole-project audit applied routing, tiers, the
-  fingerprint gate, missing-piece naming, and the second reading;
-  the remaining techniques were audited not applicable without
-  inventing features.
 
 ### Book 11 · Post-modern Satanism / 1832 - Skull and Bones
 
@@ -57,22 +53,16 @@ book by book:
 
 - **Note Every Thought** → provenance records pages and chunks
   for every card, so each claim can be examined later.
-- **Audit** → 8 of 11 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
 
 ### Book 33 · Traditional Satanism / Demonologia / Lilith
 
 - **Close And Claim** → each book is closed with its tests
   before the next one opens.
-- **Audit** → 9 of 11 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 
 ### Book 32 · Traditional Satanism / Demonologia / Belial
 
 - **Record Observations Daily** → every run records its
   measured counts in this section.
-- **Audit** → 11 of 13 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 
 ### Books 24, 26, 31 · Traditional Satanism / Demonologia
 
@@ -85,23 +75,16 @@ book by book:
   test measures it.
 - **Will Test Governs Control** (Book 24) → the reading
   control's test governs whether a card stands.
-- **Audit** → Book 31: 10 of 13 applied, 3 not applicable;
-  Book 26: 8 of 15 applied, 7 not applicable; Book 24: 11 of
-  14 applied, 3 not applicable — without inventing features.
 
 ### Book 30 · Post-modern Satanism / Chaos Magick
 
 - **Only Requirement: Works** → tests gate every claim; only
   measured results stand.
-- **Audit** → 10 of 14 techniques applied to the whole project;
-  4 audited not applicable without inventing features.
 
 ### Book 29 · Post-modern Satanism / 2018 - BTF
 
 - **Opposition From Within** → `--both` prints the disagreement
   inside the same run instead of hiding it.
-- **Audit** → 9 of 12 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
 
 ### Books 21, 22, 27, 28 · Post-modern Satanism / 1980 - O9A
 
@@ -120,10 +103,6 @@ book by book:
   fault test measures it.
 - **Reality Cannot Be Taught** (Book 21) → every claim here is
   experienced on the real engine before it is written.
-- **Audit** → Book 28: 11 of 14 applied, 3 not applicable;
-  Book 27: 12 of 14 applied, 2 not applicable; Book 22: 10
-  of 15 applied, 5 not applicable; Book 21: 12 of 15 applied,
-  3 not applicable — without inventing features.
 
 ### Books 17, 25 · Traditional Satanism / - Outros
 
@@ -138,9 +117,6 @@ book by book:
 - **Small Targets First** (Book 17) → hardening aims at the
   engine's own code first; grand objectives wait for larger
   works.
-- **Audit** → Book 25: 7 of 14 applied, 7 not applicable;
-  Book 17: 9 of 12 applied, 3 not applicable — without
-  inventing features.
 
 ### Book 23 · To Organize
 
@@ -149,8 +125,6 @@ book by book:
   test measures it.
 - **Mechanical Repetition Warned** → the reading control
   measures each card's support, so no card is mere repetition.
-- **Audit** → 10 of 12 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 
 ### Book 20 · Luciferianism / 2003 - Assembly of Light Bearers
 
@@ -158,8 +132,6 @@ book by book:
   the intake recognizes and refuses; the fault test measures it.
 - **Adversary as Friction** → fault injection is the friction
   against the engine's boundaries that drives its evolution.
-- **Audit** → 11 of 13 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 
 ### Book 19 · Basic Books
 
@@ -168,8 +140,6 @@ book by book:
   test measures that all five stand.
 - **Opening and Closing Frame** → intake opens every run and
   the evidence tier closes it; no run ends unsealed.
-- **Audit** → 10 of 12 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 
 ### Book 18 · Post-modern Satanism / 2018 - BTF / Debates
 
@@ -178,8 +148,6 @@ book by book:
   the fault test measures the agreement.
 - **Division as Growth** → the engine's compartments divide the
   work so each stage can fail closed on its own boundary.
-- **Audit** → 9 of 12 techniques applied to the whole project;
-  3 audited not applicable without inventing features.
 
 ### Book 16 · Luciferianism / Gnosticismo
 
@@ -191,8 +159,6 @@ book by book:
 - **Eye Versus Heart** → the evidence-tier edges are measured
   directly in the fault test, so deduced labels never drift
   from direct proof.
-- **Audit** → 11 of 13 techniques applied to the whole project;
-  2 audited not applicable without inventing features.
 - **Given Only to Seekers** → a search runs only for a stated
   intention; the indifferent query is refused at intake.
 
