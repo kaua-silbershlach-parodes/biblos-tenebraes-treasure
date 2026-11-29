@@ -74,6 +74,20 @@ repels lightly, and clusters emerge from the settled positions
   Book 7, where the largest cluster first reaches 8; 154
   particles and 139 clusters after Book 10, largest 9.
 
+## The full library in Oracle
+
+The whole source library was read into the database, page by
+page: 626 PDFs, 65,387 pages, 119,914,698 characters, held as
+99,257 chunks with book and page provenance. Six PDFs are
+image-only and stay identified for a later OCR choice; 3,844
+library images are identified, not opened. The full text and
+its dump stay local; only the measurements are published here.
+
+Real-time search runs inside the database: the query is
+embedded in-database and ranked over the chunk vectors.
+Measured on the first 24,800 embedded chunks (E5): top scores
+0.849 to 0.867, warm queries at 114 to 181 ms.
+
 ## Reading the books
 
 The library is read, not only ranked. Book 2, page 211, chunks
