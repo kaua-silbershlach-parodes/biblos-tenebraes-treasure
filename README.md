@@ -31,7 +31,7 @@ The same Oracle-powered engine used across A Elite Estrangeira projects:
 
 ## The crossing — what forms between the books
 
-The crossing holds 0 pairs across 6 bridges, measured from the corpus itself.
+The crossing holds 10,594 pairs across 6 bridges, measured from the corpus itself.
 
 ## Use cases — questions and results
 
@@ -56,6 +56,14 @@ repels lightly, and clusters emerge from the settled positions
 
 - 154 particles, 139 clusters
 - the largest cluster holds 9 techniques: bt-70, bt-81, bt-78, bt-77, bt-79, bt-75
+- investigating the dissociation claims of Book 2 (page 211):
+  Internal-World Structuring and Milieu Control sit inside that
+  largest cluster, while Double-Bind Split Model and Story-Script
+  Mapping stand isolated — the brain groups the compartment
+  techniques together and leaves the split techniques alone.
+  Applied to itself, the engine keeps the compartment half:
+  sealed stages, no split. The trauma half stays a catalogued
+  claim, never a method.
 
 ## Reading the books
 

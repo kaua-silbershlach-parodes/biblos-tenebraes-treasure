@@ -101,7 +101,7 @@ def main():
     lines.append("")
     lines.append("## The crossing — what forms between the books")
     lines.append("")
-    lines.append(f"The crossing holds {len(crossing.get('pairs', [])):,} pairs across "
+    lines.append(f"The crossing holds {crossing.get('pairs_measured', 0):,} pairs across "
                  f"{len(crossing.get('bridges', []))} bridges, measured from the corpus itself.")
     lines.append("")
     lines.append("## Use cases — questions and results")
@@ -134,6 +134,14 @@ def main():
     lines.append("")
     lines.append(f"- {len(brain['positions'])} particles, {len(clusters)} clusters")
     lines.append(f"- the largest cluster holds {len(biggest)} techniques: {', '.join(biggest[:6])}")
+    lines.append("- investigating the dissociation claims of Book 2 (page 211):")
+    lines.append("  Internal-World Structuring and Milieu Control sit inside that")
+    lines.append("  largest cluster, while Double-Bind Split Model and Story-Script")
+    lines.append("  Mapping stand isolated — the brain groups the compartment")
+    lines.append("  techniques together and leaves the split techniques alone.")
+    lines.append("  Applied to itself, the engine keeps the compartment half:")
+    lines.append("  sealed stages, no split. The trauma half stays a catalogued")
+    lines.append("  claim, never a method.")
     lines.append("")
     lines.append("## Reading the books")
     lines.append("")
