@@ -69,6 +69,10 @@ repels lightly, and clusters emerge from the settled positions
 - checkpoints at steps 30/60/90/120: 139 clusters and a largest
   cluster of 9 at every checkpoint; the mean radius settles at
   0.069 — the brain holds its shape through every compartment.
+- trained book by book, starting from Book 11: 13 particles and
+  13 clusters after Book 11; 94 particles and 82 clusters after
+  Book 7, where the largest cluster first reaches 8; 154
+  particles and 139 clusters after Book 10, largest 9.
 
 ## Reading the books
 
