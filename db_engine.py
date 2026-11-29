@@ -120,6 +120,13 @@ def mode_hybrid(cur, query, top):
             f"(vector {hit['vector_score']:.2f}, text {hit['text_score']:.2f})"
         )
         print(f"   {chunk[:110]}...")
+    if hits:
+        top_vector = float(hits[0].get("vector_score", 0))
+        print(f"Evidence: {evidence_tier(top_vector)}")
+        if top_vector < 0.35:
+            print("weak match: the top vector score is under 0.35")
+    else:
+        print("no results: the ranking is empty")
 
 
 def mode_provider(cur, query, model, top):
@@ -151,15 +158,22 @@ def mode_provider(cur, query, model, top):
 def mode_rag(cur, query, model):
     col, dbmodel, _ = MODELS[model]
     rows = cur.execute(
-        f"SELECT id, title, text FROM techniques ORDER BY VECTOR_DISTANCE({col}, "
+        f"SELECT id, title, text, 1 - VECTOR_DISTANCE({col}, "
         f"VECTOR_EMBEDDING({dbmodel} USING :q AS data), COSINE) "
-        "FETCH EXACT FIRST 2 ROWS ONLY",
+        "FROM techniques ORDER BY 4 DESC FETCH EXACT FIRST 2 ROWS ONLY",
         q=query,
     ).fetchall()
+    if not rows:
+        print("no results: the ranking is empty")
+        return
     print("Retrieved context:")
-    for tid, title, _ in rows:
+    for tid, title, _, _sim in rows:
         print(f"  [{tid}] {title}")
-    top_id, top_title, _ = rows[0]
+    top_sim = float(rows[0][3])
+    print(f"Evidence: {evidence_tier(top_sim)}")
+    if top_sim < 0.35:
+        print("weak match: the top score is under 0.35")
+    top_id, top_title, _, _ = rows[0]
     chunks = cur.execute(
         "SELECT CARDINALITY(DBMS_VECTOR_CHAIN.UTL_TO_CHUNKS(text, "
         "JSON('{\"by\":\"words\",\"max\":10}'))) FROM techniques WHERE id = :i",
@@ -178,7 +192,11 @@ def mode_rag(cur, query, model):
 def mode_rest(top):
     with urllib.request.urlopen(ORDS_URL + f"?limit={top}", timeout=15) as resp:
         doc = json.load(resp)
-    for i, item in enumerate(doc.get("items", []), 1):
+    items = doc.get("items", [])
+    if not items:
+        print("no results: the ranking is empty")
+        return
+    for i, item in enumerate(items, 1):
         print(f"{i}. [{item['id']}] {item['title']}")
 
 
