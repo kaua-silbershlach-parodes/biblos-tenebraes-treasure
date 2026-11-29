@@ -14,10 +14,11 @@
   12,
   13,
   14,
-  15
+  15,
+  16
  ],
  "model": "e5",
- "pairs_measured": 19594,
+ "pairs_measured": 22272,
  "strongest_pairs": [
   {
    "score": 0.914,
@@ -47,15 +48,6 @@
    "b_book": 10
   },
   {
-   "score": 0.901,
-   "a": "bt-158",
-   "a_title": "Signed Daily, Not in Ceremony",
-   "a_book": 12,
-   "b": "bt-206",
-   "b_title": "Script Permission",
-   "b_book": 15
-  },
-  {
    "score": 0.9,
    "a": "bt-22",
    "a_title": "Secrecy Discipline",
@@ -74,7 +66,16 @@
    "b_book": 9
   },
   {
-   "score": 0.898,
+   "score": 0.9,
+   "a": "bt-158",
+   "a_title": "Signed Daily, Not in Ceremony",
+   "a_book": 12,
+   "b": "bt-206",
+   "b_title": "Script Permission",
+   "b_book": 15
+  },
+  {
+   "score": 0.899,
    "a": "bt-22",
    "a_title": "Secrecy Discipline",
    "a_book": 2,
@@ -83,12 +84,12 @@
    "b_book": 15
   },
   {
-   "score": 0.896,
-   "a": "bt-182",
-   "a_title": "Privileged-Lie Excavation",
+   "score": 0.897,
+   "a": "bt-188",
+   "a_title": "Self-Inventory and Natural Fit",
    "a_book": 14,
-   "b": "bt-197",
-   "b_title": "Compartmented Local Secrecy",
+   "b": "bt-195",
+   "b_title": "Principles over Inventory",
    "b_book": 15
   },
   {
@@ -110,15 +111,6 @@
    "b_book": 14
   },
   {
-   "score": 0.894,
-   "a": "bt-188",
-   "a_title": "Self-Inventory and Natural Fit",
-   "a_book": 14,
-   "b": "bt-195",
-   "b_title": "Principles over Inventory",
-   "b_book": 15
-  },
-  {
    "score": 0.893,
    "a": "bt-70",
    "a_title": "Assessment Before Structuring (Claimed)",
@@ -126,6 +118,15 @@
    "b": "bt-96",
    "b_title": "Plain-Sight Signaling (Claimed)",
    "b_book": 9
+  },
+  {
+   "score": 0.893,
+   "a": "bt-166",
+   "a_title": "Clear Intention",
+   "a_book": 13,
+   "b": "bt-196",
+   "b_title": "Forked-Path Decision",
+   "b_book": 15
   }
  ],
  "bridges": [

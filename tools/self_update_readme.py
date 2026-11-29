@@ -36,7 +36,7 @@ def load(name):
 def measure():
     corpus = load("corpus.json")
     books = {}
-    for n in range(1, 16):
+    for n in range(1, 17):
         chunk_file = "book_chunks.json" if n == 1 else f"book{n}_chunks.json"
         chunks = load(os.path.join("data", chunk_file))
         cards = [c for c in corpus if c.get("book") == n]
@@ -98,13 +98,23 @@ def main():
     lines.append("")
     lines.append("- **Fifteen-Member Intake** → intake is bounded at fifteen results;")
     lines.append("  asking for more fails closed instead of widening the intake.")
-    lines.append("- **Family Roster** → the fifteen-book roster is complete or the search")
+    lines.append("- **Family Roster** → the sixteen-book roster is complete or the search")
     lines.append("  does not run; a missing book is named.")
     lines.append("- **Genealogical Descent** → every technique result names its")
     lines.append("  lineage: the book it descends from, beside its full sector path.")
     lines.append("- **Silence as Inability** → an empty ranking speaks: the database")
     lines.append("  engine names the empty result instead of passing in silence. The")
     lines.append("  intake bound holds there too.")
+    lines.append("")
+    lines.append("### Book 16 · Luciferianism / Gnosticismo")
+    lines.append("")
+    lines.append("- **Reaction Named** → the engine names its weak and empty results")
+    lines.append("  instead of passing them silently: an impulse is named before it")
+    lines.append("  moves the answer.")
+    lines.append("- **Direct Proof** → every claim in this section is measured on the")
+    lines.append("  real engine before it is written here.")
+    lines.append("- **Given Only to Seekers** → a search runs only for a stated")
+    lines.append("  intention; the indifferent query is refused at intake.")
     lines.append("")
     lines.append("### Books 12–15 · Modern Satanism / 1966 - Church Of Satan")
     lines.append("")

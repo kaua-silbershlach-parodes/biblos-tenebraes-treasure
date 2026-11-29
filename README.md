@@ -28,13 +28,23 @@ book by book:
 
 - **Fifteen-Member Intake** → intake is bounded at fifteen results;
   asking for more fails closed instead of widening the intake.
-- **Family Roster** → the fifteen-book roster is complete or the search
+- **Family Roster** → the sixteen-book roster is complete or the search
   does not run; a missing book is named.
 - **Genealogical Descent** → every technique result names its
   lineage: the book it descends from, beside its full sector path.
 - **Silence as Inability** → an empty ranking speaks: the database
   engine names the empty result instead of passing in silence. The
   intake bound holds there too.
+
+### Book 16 · Luciferianism / Gnosticismo
+
+- **Reaction Named** → the engine names its weak and empty results
+  instead of passing them silently: an impulse is named before it
+  moves the answer.
+- **Direct Proof** → every claim in this section is measured on the
+  real engine before it is written here.
+- **Given Only to Seekers** → a search runs only for a stated
+  intention; the indifferent query is refused at intake.
 
 ### Books 12–15 · Modern Satanism / 1966 - Church Of Satan
 
