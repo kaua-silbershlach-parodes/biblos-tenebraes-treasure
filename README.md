@@ -42,6 +42,8 @@ book by book:
   present state of every ranking, never a promised future state.
 - **One Formula Until Satisfied** → one verification per unit:
   the next unit starts only when the current one is proven.
+- **Audit** → 9 of 12 techniques applied to the whole project;
+  3 audited not applicable without inventing features.
 - **Small Targets First** → hardening aims at the engine's own
   code first; grand objectives wait for larger works.
 
@@ -52,6 +54,11 @@ book by book:
   moves the answer.
 - **Direct Proof** → every claim in this section is measured on the
   real engine before it is written here.
+- **Eye Versus Heart** → the evidence-tier edges are measured
+  directly in the fault test, so deduced labels never drift
+  from direct proof.
+- **Audit** → 11 of 13 techniques applied to the whole project;
+  2 audited not applicable without inventing features.
 - **Given Only to Seekers** → a search runs only for a stated
   intention; the indifferent query is refused at intake.
 

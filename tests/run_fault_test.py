@@ -38,7 +38,16 @@ def main():
     check("db tier strong at 0.85", db_engine.evidence_tier(0.85) == "strong")
     check("db tier weak at 0.30", db_engine.evidence_tier(0.30) == "weak")
 
-    total = 12
+    # Book 16's Eye Versus Heart: the tier edges themselves are
+    # measured, so deduced labels never drift from direct proof.
+    check("engine tier edge 0.80 strong", engine.evidence_tier(0.80) == "strong")
+    check("engine tier edge 0.50 moderate", engine.evidence_tier(0.50) == "moderate")
+    check("engine tier edge 0.499 weak", engine.evidence_tier(0.499) == "weak")
+    check("db tier edge 0.80 strong", db_engine.evidence_tier(0.80) == "strong")
+    check("db tier edge 0.50 moderate", db_engine.evidence_tier(0.50) == "moderate")
+    check("db tier edge 0.499 weak", db_engine.evidence_tier(0.499) == "weak")
+
+    total = 18
     print(f"{total - failures}/{total} boundaries held")
     return 1 if failures else 0
 
