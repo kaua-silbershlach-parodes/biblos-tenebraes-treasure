@@ -1,5 +1,8 @@
 # Biblos Tenebraes Treasure
 
+Installable internal library module of the **A Elite Estrangeira
+Institute** platform.
+
 ## The engine applied to itself
 
 The books' techniques, turned on the engine that carries them,
